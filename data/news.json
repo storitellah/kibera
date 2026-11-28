@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-28T08:01:38Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-11-28T17:39:22Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 37
+   "found": 34
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 37
+   "found": 34
   },
   {
    "name": "Bing News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -59,6 +60,30 @@
   }
  ],
  "items": [
+  {
+   "id": "e2aaeea3732d",
+   "title": "Octopizzo – Noma Ni",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3Vk1FcGVjZERUZjBEQ3hmbkZ1TVJMT0ZHNGRyY3VTcWJ5OXRFaFgxNEhla01pRmxMVTY3T1FWclJ4aWhTWENTZGkycGs2T3FBSGpWcWhpNWlZZndtb3FUajZsNjM?oc=5",
+   "source": "TrendyHipHop",
+   "via": "Google News",
+   "published": "2026-11-28T15:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-28T17:39:22Z"
+  },
+  {
+   "id": "776ac7edb89c",
+   "title": "VAYO:Nindirimbo Richard Nick yahuriyemo na Pastor Julienne Kabanda",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRE5wLWZNTERlZHdDUlJjb21SZ2dnVDMwMHdjSzlfcTRUeEhrRVBHTnFodnFoUElpelR4NGp3M09ub0duYmlLcDR2UWMyTEFPWHY0cWdIUmw3Rmc0Q0hfbXNnRmpKRGV6QjQ0UGN1X2kxRmhMQTdTZGFtd2lnMEJLMHZYb3VrRVZrQjM4U0hTZTNvX1FTUFJPQnNmeXhLcGc4cEtYQ1hPYl9CZ21SbXU2LXY0MkNHczRJTzk0Q0Jmdw?oc=5",
+   "source": "KigaliToday",
+   "via": "Google News",
+   "published": "2026-11-28T10:14:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-28T17:39:22Z"
+  },
   {
    "id": "2f5f0748826d",
    "title": "Luanda Villa vs Kibera Soccer live score, H2H and lineups",

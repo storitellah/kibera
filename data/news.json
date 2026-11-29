@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-29T07:41:12Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-11-29T17:58:35Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 19
+   "found": 20
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 19
+   "found": 20
   },
   {
    "name": "Bing News",
@@ -61,6 +61,30 @@
  ],
  "items": [
   {
+   "id": "b08be38aea04",
+   "title": "Raila Junior pledges new school, health facility upgrade in Kibra",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDdYbDM1cTJXdmotUUJzNUUwZzk5TVc4LXJWY2lxNGcwSUhQSFpDQVZhMGVjVkxLckVIMlpiOFF6YWF1OFRQVG44MG5vWjN3aTdEdy1QZW1hMEtUWTVtUzA1ZS1zQlBveTZXMV9hc2JOdE5nZ1Q2c1JFSXc5SzVQOXlHLXVSNDNteVEyQmg5eUthYmNIUkpMX1ZtZFZHZFYzT3ZpZkd0TnV5OUdw?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-29T13:37:23Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-11-29T17:58:35Z"
+  },
+  {
+   "id": "6008f91c427f",
+   "title": "Govt lists 21 Huduma Centres where Kenyans can access over 150 services for extended hours",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdk5TQ01fTk9jUUNZR1FPQm43QTZLcE1rejFEOVBKNk5yc3NsTmFaeTd1N09QZTN1Q1JjLWNaSU5rNVl2SGZMVmxZLVBMUUhpUzRDaHljMDZNVUw3eV9NZ2M0TW5NZ1R6enVaUVZ4N3RYSFFXUzgwbEJMZUhsZ2dpX1NUaElocE1wWVo3NnhWQTdiRHhESjNTVVBnYXFQQXhoV05SOWZ5XzRYYnNiR3FQRUZMZm5LcmFoZHdHcUVLZ3M?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-29T10:32:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-29T17:58:35Z"
+  },
+  {
    "id": "d22d55c99ccc",
    "title": "NSL: Six matches lined up as Nairobi City Stars return to action",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzd6UWRTS0dUVS1OQmZHUF9yemcwQnZWVlpWYWg5ZktUbjVua0l6c0ZrVERWekwyd2RUUWZFbDRPTlFaaExxX0JKU3U0eW1hc1ctNlNTcDNEbHRBVHRmN3JvcEV2Mk9OM2REb1ZTSmNQZGZUWXRkQldLMGZnbGZvcEpnd21wZUVUUEtaOTY1ZVRNaEVEa0dGRHdVRWVmYUF6c0d2MDltLXFacUVXVEE0eWNFSE4?oc=5",
@@ -83,6 +107,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-11-29T07:41:12Z"
+  },
+  {
+   "id": "eee4e6307718",
+   "title": "Sofapaka vs Kibera Black Stars - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNkZSbXlrR2JhMmpsR2FPcXFSR0lGaWtwbnlTQklpMFVxSmZCVEsxVjdyZTBnRklHUE91OExKckYtcVNrcXJMOF9xMkRsOVI2N3RPeWRvN1loVGptamZQR3k5OFNyUFFXSGtXdm1GMDVzVWJzNzhiUVJoRlM?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-11-28T23:38:46Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-29T17:58:35Z"
   },
   {
    "id": "e2aaeea3732d",

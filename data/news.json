@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-11-28T23:45:45Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-11-29T07:41:12Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 33
+   "found": 19
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 33
+   "found": 19
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -59,6 +60,30 @@
   }
  ],
  "items": [
+  {
+   "id": "d22d55c99ccc",
+   "title": "NSL: Six matches lined up as Nairobi City Stars return to action",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzd6UWRTS0dUVS1OQmZHUF9yemcwQnZWVlpWYWg5ZktUbjVua0l6c0ZrVERWekwyd2RUUWZFbDRPTlFaaExxX0JKU3U0eW1hc1ctNlNTcDNEbHRBVHRmN3JvcEV2Mk9OM2REb1ZTSmNQZGZUWXRkQldLMGZnbGZvcEpnd21wZUVUUEtaOTY1ZVRNaEVEa0dGRHdVRWVmYUF6c0d2MDltLXFacUVXVEE0eWNFSE4?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-11-29T06:24:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-29T07:41:12Z"
+  },
+  {
+   "id": "f4a8aa5b7a6c",
+   "title": "Sofapaka vs Kibera Black Stars » Best Odds and Stats (29/11)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wbkp6bFAtbS1oQnRkME1IUDZEeWF3c2YwYWRIWU0tTkstMWNUb3loc0ZtLTRYWUllNU5iOEluWWpWcU9HSWxJTVNzeWVwTzRqSkk5QlZWeE5TZ2FYcndEdWpnSDEzX1RScHMtQlVsNUw?oc=5",
+   "source": "Odds Scanner",
+   "via": "Google News",
+   "published": "2026-11-29T04:34:14Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-29T07:41:12Z"
+  },
   {
    "id": "e2aaeea3732d",
    "title": "Octopizzo – Noma Ni",

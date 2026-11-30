@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-29T17:58:35Z",
- "new_in_last_run": 3,
+ "generated_at": "2026-11-30T00:26:56Z",
+ "new_in_last_run": 11,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 20
+   "found": 40
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 20
+   "found": 40
   },
   {
    "name": "Bing News",
@@ -61,6 +61,30 @@
  ],
  "items": [
   {
+   "id": "054450ea8b5a",
+   "title": "Samburu: 20 rifles, 119 bullets recovered in major security operation",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNjNUTlNwUnlOY0ZSRTFVWHdHYlFYV1FFemV6NUtaVGYxd2IxMjBNN1J1XzZfZWxaTFpnaXA4Q1hoeFp5OURFclpTcUdNdEJkbVJub0pHVEVzM0VDd1JpVDVINnFFdGE4Y2FiSE0ydlpxeFdLU2tnYkQwanIxNG1xaTNENmJiUnBHNmRWZ3NCdlo2dVB3TWxDLXFmYjN6NDZWY0pCMQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-29T15:37:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
+   "id": "210257ae15a9",
+   "title": "Mu mafoto 50: Uko ibyamamare byaserutse mu birori ‘Kabaret Kigali’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGU1N0Fta1lRMWd5Z0ZQaFVyMlJsQ2ZrYnhwSnlwVUl2Ry1Qa2VUM1BwZDFOLTVxSjFteHlqaE92Qnh1M2t3STdKNWVOWkY0M0pKTUl1UURqbGZrWHFoM0pKaTlLUjF2VFZyUGJ4R0ozZVpyNTU1dzBIMmdFZ1VZWE5TY0lPM1EwZ0I1Vkp0UE1TOXN1Y3lydXozUzB0dw?oc=5",
+   "source": "IGIHE",
+   "via": "Google News",
+   "published": "2026-11-29T15:09:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
    "id": "b08be38aea04",
    "title": "Raila Junior pledges new school, health facility upgrade in Kibra",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDdYbDM1cTJXdmotUUJzNUUwZzk5TVc4LXJWY2lxNGcwSUhQSFpDQVZhMGVjVkxLckVIMlpiOFF6YWF1OFRQVG44MG5vWjN3aTdEdy1QZW1hMEtUWTVtUzA1ZS1zQlBveTZXMV9hc2JOdE5nZ1Q2c1JFSXc5SzVQOXlHLXVSNDNteVEyQmg5eUthYmNIUkpMX1ZtZFZHZFYzT3ZpZkd0TnV5OUdw?oc=5",
@@ -97,6 +121,18 @@
    "first_seen": "2026-11-29T07:41:12Z"
   },
   {
+   "id": "f8e02d5a1157",
+   "title": "Safaricom explains why customers’ data bundles run out quickly, issues usage tips",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTVnczJOSENkUmpwZDNoc0Y3cEE1bzRpcTJWYy0tTlh0WHBoQnFHRy1yZk1za2ItTXB3ejE1TklrOHFKZUc1Ulg4bHBTWnBfajNiMGFyUnFoM1IyOFQ0TUZ5WkF2akM3V0Rqam5tZXJ3MGhqUjJCN24xb09RWVRtODRxcXRkYUpNN0dIOVE3WTNqNHBDdUdRRzl6RVBhemZoLW1BeGp4dEh6anByV3BaaEM2RVRGMlE?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-29T04:37:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
    "id": "f4a8aa5b7a6c",
    "title": "Sofapaka vs Kibera Black Stars » Best Odds and Stats (29/11)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wbkp6bFAtbS1oQnRkME1IUDZEeWF3c2YwYWRIWU0tTkstMWNUb3loc0ZtLTRYWUllNU5iOEluWWpWcU9HSWxJTVNzeWVwTzRqSkk5QlZWeE5TZ2FYcndEdWpnSDEzX1RScHMtQlVsNUw?oc=5",
@@ -121,6 +157,30 @@
    "first_seen": "2026-11-29T17:58:35Z"
   },
   {
+   "id": "be88d4fdeac1",
+   "title": "Michael Wiking, Programme Officer with the Swedish International Development Cooperation Agency (Sida) at the Embassy of Sweden in Nairobi, during a project follow-up visit in Dandora, Nairobi, explains how young people are using art and documentary fi",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSVpaMzdPZk1SeURaQkl2ZzVCQ2dlMExLLUZyUEtCWFpEeXFDa1p0ZDQwZUd5X0JiTXQtdDVZYk9hTU1VSnB1Z2xlWU9RSkhLS0JLX2NiUHE0Qzh0d2dobHViZ1RZX2FOdDRoQmJYbTdIMzBCaEt2UUl5WFRzYnFMcWgyejc3V2d2NHB3UjRXUVZGSFY4blNvMjhyRGdyNEFRbmJhVDRxclFsNFd1cTFlSmN0LTZWVkVHdEtyWjZ5NmJKVXpidHJrQ3RjRTJoVWNXaDktcHc1OGZBR0wtQTFz?oc=5",
+   "source": "Facebook",
+   "via": "Google News",
+   "published": "2026-11-28T21:52:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
+   "id": "4d1891f5819e",
+   "title": "Justice Githua: Releasing Obado on Sharon’s family plea would set dangerous precedent",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTJfZVYyQnhiUVI5ZW9wS002enEweTZNRU40WG5fQjVwaGFIU3BxTF9xeDJRaEhDR0dCU2piSUFWQlFzWjBCZTdldmdad2N6Y3EtMGFja3pCQngzRnVGLWgtNk1nNXNGUzFCanVRV09meUljVEJfbXAwZXdSTWlXMHZCdVFESHlydDJ2bm9wSE1UencxX1pZcjI0X2VHaXJtM1NUWkxZWlp6WFlXeDBKMDdSVUZsVlE?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-28T17:42:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
    "id": "e2aaeea3732d",
    "title": "Octopizzo – Noma Ni",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3Vk1FcGVjZERUZjBEQ3hmbkZ1TVJMT0ZHNGRyY3VTcWJ5OXRFaFgxNEhla01pRmxMVTY3T1FWclJ4aWhTWENTZGkycGs2T3FBSGpWcWhpNWlZZndtb3FUajZsNjM?oc=5",
@@ -131,6 +191,42 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-11-28T17:39:22Z"
+  },
+  {
+   "id": "2b8a219e1331",
+   "title": "David Ndii explains why govt is not yet ready to introduce electric trains in Nairobi",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGxLMTdOX3lIVkVfSkZUYklmY1BPR0c4c1lpd3dWUTZBVkRxNktyUTlrZWZnU3RGTDExbUtWNEVKT3NFTjV3akUxYkFGUlFKTDkwUS00VkRKWTVIZGdVWDFHUnhqNGpxWkZkVXBMOGd4N3BNUFZlS2pOTDBWZktNeXFxbzU4cEFNWlBRVTRXRU41dzNOZmhibjNqQ2dNN2dUNXA4N2stM2ZGanFUWnRPdVFqMnp2VzVOQlE?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-28T14:32:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
+   "id": "3152bfad2bdb",
+   "title": "NTSA reveals how new app tracking motorists breaking traffic laws was built",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3F2MmRwc2t0aWxycmxKZ2lkYnNZdzI2eGRYQ2xjd0o1Ql9EeFU3aVpCdFh3cDdwd29KMWQ4VGgxTURhZFZzelpCOFZYZldnOWZvLWtLN3VDMGJndVE5d2pzcU4yeGM2ZXhxbHozTld6ZFpkRTZyRE9KWGlsaURWX2ZvVjM0bVFhaHB4amhMS2JKZFo5QjJ6S3Z0N0x1amFNazMwTXdfZXBwQ3I2?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-28T11:42:15Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
+   "id": "703e4d7d717e",
+   "title": "Del Monte pineapple theft: Police recover hundreds of stolen fruits, one arrested",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQThqdzBpeU5weHpnV2xqRmNXWEJ1ZXVPRFZZZFJMc0I4aFZ6Tm8tREZnMDkzN0E0T3ZhRmJybzBGNlNWRjRVS3Q0Q1FhczQ5ZFp5V3FFSUVzNk96UUJVTzZWQ1pfb2VNX25zVnNkUV9LWnNRd2J2SlloVGxmVi1FMUhwMVdSSG13QmtTQ2UyNGtna2lJRzJDcy1pT05nc044Zk5FOUJUOXdNdE1pbkNFelVR?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-28T10:40:49Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-11-30T00:26:56Z"
   },
   {
    "id": "776ac7edb89c",
@@ -251,6 +347,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-11-26T17:03:51Z"
+  },
+  {
+   "id": "a6ef69a73a83",
+   "title": "Kenya Red Cross: Floods submerge 6 villages, displace 600 households in Tana Delta",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEcxRmhvY1IxdVUyWTRlS2txbGdKeEM0Q2dGaTdSQXZuT0dYVnVIYkdpOHVyV2VJcF9UT21WaTFmYXAzSkRZVGtKdTJkWDhaV1RvbUN5bzBGN2VkZjk1ZFQzdXZmNjlvU2lLS1NZT2RlRjk0ckxlc1QtYnBnUU92cURRZUdrdHNTNHh3OE1PTHFxTWZPRnpQQ0FMN0szN0RsRFlCVnNJZVBjc014cmFJeDRVWQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-26T05:06:21Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Fire & Emergencies",
+   "first_seen": "2026-11-30T00:26:56Z"
   },
   {
    "id": "00c7bd2dddae",
@@ -445,6 +553,18 @@
    "first_seen": "2026-11-27T23:32:32Z"
   },
   {
+   "id": "0fef84d6f769",
+   "title": "KWS launches rhino audit at Ol Pejeta after reported deaths",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnNDV2FFRlFHTVhKRHVHNFRBcDJjSGhucm5TZXdvSGlQa1RoY3M5ZUh5OGxBaEFyTXdDRUFUMWgyQzA1MndxMm1wYjNndWV3b2pwaGNPWnRYUmFOR295Z1FaOUNJMUt6SkxhNWxfMDB1bHR5ZTJDdkpHWkRUWHY0aHp1MFZBNnJnLUZ0eW84NnFrMjI2MHdF?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-24T20:56:33Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
    "id": "79311c1af302",
    "title": "Starlets name 29-player provisional squad for Tanzania friendlies",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVZ5OWZYUVZjWFhPY09zVjFfLTh5S1V3UmRPVmUxZUlzdUtYQmNCenR5YWVrbVQ1NF9QSmUzQ2ZlcDVTaHN0VTZWY1Qwa0hZZmZTVUIzMVRHY2ZoVHg0MTZJQnJ4Wmk1X01lVktRY0JrX0dmbnBPRmYwYXk1ajYxb3FtQW1aZFp0QWdSMUYyLWVGczM4eEc4QjBSQnZUX0xaZUhaWWZYR2ExZkhRRGN6VUhYckI?oc=5",
@@ -479,6 +599,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-11-24T23:57:02Z"
+  },
+  {
+   "id": "49eaf37c68ad",
+   "title": "Ruto confirms date when Kenya will ship out first trucks of crude oil from Turkana",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3RneHFmY2Mzbm1yVmRVQTdYQ21KRGVBWDUyUWVpMDM4SVh4RmJoRk83VUxKVW43VF9RMF93ZllaOVVCdDZjeENBN1NXc29oQk1aVVVHaGdMTzU0aVd1OEQ2ajJhczZ4RGtYd2RZT21sR1djYjlPc3EyMDQydl9YdmJVdDFCSktTaTllaXQyNDhWeXc3ZmVyU004a0RZUnhUNXZpQ0tjVkVJWXFidGhfUWtqOHdCdw?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-11-24T16:26:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-11-30T00:26:56Z"
   },
   {
    "id": "12564ba64b66",

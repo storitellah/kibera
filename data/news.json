@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-30T13:58:04Z",
- "new_in_last_run": 6,
+ "generated_at": "2026-12-01T05:54:04Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 38
+   "found": 37
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 38
+   "found": 37
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
@@ -61,6 +61,42 @@
  ],
  "items": [
   {
+   "id": "2ba7535253b7",
+   "title": "Magistrate interdicted over Sh38m bribery claims seeks to block probe",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQejFYVDVpQ1c1Q1U0NlhhSDVybEVNWmFUTlkyZE9VSU1mZlFBaHBBTWdGeTZ3YzRlUDBEcktPSDRDR0pDd2hoT0s4eHJnaDBEVXRnNXJEaTExZEk4M0xEZ0VWb3ItNXpPbUd2Q1FncUFlU19zUk5SVlpPNG1IcUV2YUg2T294cy1qTzF6akRUVmhfSTY3WlR3OXhoUUNoNUdpemVsZGg1YzA0dlN2LTR3bzBQX010U0xVaWZRZjBVdHNpckZLOWl4eU11OUd2RXFHS09PdQ?oc=5",
+   "source": "The Standard",
+   "via": "Google News",
+   "published": "2026-11-30T21:01:45Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-01T05:54:04Z"
+  },
+  {
+   "id": "58875ac896f1",
+   "title": "Kibera Soccer coach Shikanda blames poor finishing for slow NSL start",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHljUmsxU0czd0kwY01ZUW4xeGlMNzNwb1E2QXBaZGxmRXdRWTZXa1NNNkVOVWJDYU9wc29ubVAzSnZFa2owbnNuYjM1VkhVZk5xOGpfWVN0NG43R0pTQmhTYUhUTXhUNWw4T05mQzdVdkIyOXhrdms5SkxoVzljd2ZLM0hGSlVfV2lxN0ZlQ0VMckNiS0dLTTRlRWpNUWRmT3A2bWRTY1lZOGs?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-11-30T16:45:49Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-01T05:54:04Z"
+  },
+  {
+   "id": "378d1973dbc7",
+   "title": "Suspended magistrate sues over Sh38m graft probe, seeks reinstatement",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQXFKWUdlallONXl1TXZFeER3a1RtTHI3b19XNjIwN2NsZENmT3BEUnZNOWRXRjNZSm51Z0RyNGMzaTZQcUk0SFhxRGdJMXl5dEZYeGNHVUdZT3NvajVYWGtQSzhqbzJKSlYxRl9MRUQ2cDM4TVVJc0FRcGd6YVkyQnlna1RnM2hRdTZCSENZRkhMWU5yOXZBcFV1cndFOHpOQk1pOHFwdmF3ZkJRdE5r?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-11-30T14:53:26Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-01T05:54:04Z"
+  },
+  {
    "id": "655784992f53",
    "title": "Kibera Magistrate Stella Atambo Clear Her Name in Sh38M Graft Probe",
    "url": "https://ghettoradio.co.ke/kibera-magistrate-stella-atambo-clear-her-name-in-sh38m-graft-probe/?utm_source=rss&utm_medium=rss&utm_campaign=kibera-magistrate-stella-atambo-clear-her-name-in-sh38m-graft-probe",
@@ -71,6 +107,18 @@
    "summary": "In Summary: Lawyer Danstan Omari clarify that the centre of Sh38 million corruption allegations against Kibera Law Court Chief Magistrate Stella sAtambo was campaign contributions from lawyers, judges and magistrates. M‎eanwhile ,Atambo has now moved to the High Court seeking to stop disciplinary…",
    "category": "Crime & Security",
    "first_seen": "2026-11-30T13:58:04Z"
+  },
+  {
+   "id": "14e47d56f3a0",
+   "title": "Chief Magistrate Stella Atambo Challenges Sh38 Million Corruption Allegations Over M-Pesa Records",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFFkS1Z5WTRLT0l6eHQtSm4yRzBXY1ZlWmxDbUx4SERscXlibFBYaFZOMktKcTRXczZOdkVScUhmVlQ3bnBNUWh2Y0hZTTZldlRiczRnRGdRUk11SC0tQVJRa2syRzVZVkx4bjQwTWxDQUhERXBzZ2Vvc3NWbWFYM2JYaDRVTS1vcDFvYVEzY1NlM2szOTFRQ2N1ajQ2NVFRek8xTWt3dUVOUExUaHZIMzVkWU56YlZwUFd6VlE2NnpNUUU?oc=5",
+   "source": "Uzalendo News",
+   "via": "Google News",
+   "published": "2026-11-30T11:32:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-01T05:54:04Z"
   },
   {
    "id": "3388071fff1e",
@@ -191,6 +239,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-11-29T07:41:12Z"
+  },
+  {
+   "id": "41cfa8f46d95",
+   "title": "Kibera Soccer vs Soy United FC live score, H2H and lineups",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnIzUEZfa0RfbmVyX2dRNllKTHAwWExQVGt6TVZDNmplQjZxdW56eFd3MDFxYTJtcXNNZGgxY194Y2tDblN2MHV1cTNHdk5qbU5teF8tSFFLUDBxU3lMQWtkUkhqVERNQXE0OXo5MVhUVU05RFI0WU5fOUtkRXpSNG9nSms?oc=5",
+   "source": "Sofascore",
+   "via": "Google News",
+   "published": "2026-11-29T06:19:29Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-01T05:54:04Z"
   },
   {
    "id": "f8e02d5a1157",

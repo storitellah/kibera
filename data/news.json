@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-01T05:54:04Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-02T03:00:36Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 37
+   "found": 20
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 37
+   "found": 20
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -56,10 +55,22 @@
   {
    "name": "Ghetto Radio",
    "ok": true,
-   "found": 2
+   "found": 1
   }
  ],
  "items": [
+  {
+   "id": "101d45fc3945",
+   "title": "CJ Koome urges court to throw out magistrate Atambo's case over interdiction",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb0k1YVI4dzZMVlZoNEk5c2JvMXVQaXZZa0xUSXNLWmMxWXVCMF95NThIcHhhTVUtbUZNYTJIeW52UkFCNGthS3AyTk9oSGpWSnRZc181M0pHc3E2RTJkUVFlT25qOG55bzd0QVpKdnN0ZS1fMnd4d0R0NlN4aUprSWpFbjJLaFVaS19Lb242Q3FoTDhwbHlDLU40cGM5b0RBUk1xR3Q3dkhaeHBFZlVXeTR2MlRXbDEyb0pjYVRmbWk4R1BLRVY4cl9fUGE4OWp4TWd6N3NTTWxaOTFacWg2RzliZVBQX2t4U2k5RmJnSmVxMHN1QWQ5TWVGYnc5NFNtLVUw?oc=5",
+   "source": "www.standardmedia.co.ke",
+   "via": "Google News",
+   "published": "2026-12-01T08:28:39Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-02T03:00:36Z"
+  },
   {
    "id": "2ba7535253b7",
    "title": "Magistrate interdicted over Sh38m bribery claims seeks to block probe",
@@ -107,6 +118,18 @@
    "summary": "In Summary: Lawyer Danstan Omari clarify that the centre of Sh38 million corruption allegations against Kibera Law Court Chief Magistrate Stella sAtambo was campaign contributions from lawyers, judges and magistrates. M‎eanwhile ,Atambo has now moved to the High Court seeking to stop disciplinary…",
    "category": "Crime & Security",
    "first_seen": "2026-11-30T13:58:04Z"
+  },
+  {
+   "id": "1c56f92810eb",
+   "title": "How Afristar's care boxes boost maternal and newborn healthcare in Kibera",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzAzZkVBR3RsUzBveTVqNG5LS0dRQktjanR5S0RENVJRZ1FMRFBKaUptTUlESi11emFpYzlqNVNYaFRiaUJiWTFBUlV0NF95bGdzb1JIdUIzaVp3RmRLYnpBZDJNZ3N1YjBRa2FhWGdtTGZnS1ZqaW51Y1hfYUI2TVk1dktNUDZZSGxnOXhOTFBnVS1uZmpBME5fVFFaMFg5dGl3aVBfMlQ1T2dmNlVNMVJtbEVPNmN4dlhZR0NNRWYwbTNuWUdveTRBSVNTelVWaUtuQWhEYWhLS1hxazUyNndHWHPSAeoBQVVfeXFMTWNFMkJacEZjV3ZBM2loZzVoSERQYkY2bTJzZVdFendndGJWeGUwOEh3T2dLd3F4Z2pka1hqZWJLUXR1NjhSdHhINVVlOU9VNTlQZzFNSUM3RWdPcTc5a040LUc3bnh5dHFvaGRrLTljM0NFVVZRa1QtTnhWamg3YXlsVXNZNXFZNGRNU2w0TllrREFocWJRU2ZCSW4tM3NPcDh4VFVIYzVzSmlKUW84X0FVbUZpTFplUmtTeFBNcHdFWi1GOXJBeW45RDZLWVVOb0JUaldtQjM4ekppR1h2ak5Ec3ZFaEhCcnFR?oc=5",
+   "source": "The Standard Media Group",
+   "via": "Google News",
+   "published": "2026-11-30T11:57:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-12-02T03:00:36Z"
   },
   {
    "id": "14e47d56f3a0",
@@ -203,6 +226,19 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-11-30T00:26:56Z"
+  },
+  {
+   "id": "297a6866bfea",
+   "title": "Martha Karua declares bid for Kenya 2027 presidency",
+   "url": "https://hapakenya.com/2026/11/29/martha-karua-declares-bid-for-kenyas-2027-presidency/",
+   "source": "hapakenya.com",
+   "via": "GDELT",
+   "published": "2026-11-29T14:15:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "language": "English",
+   "first_seen": "2026-12-02T03:00:36Z"
   },
   {
    "id": "b08be38aea04",

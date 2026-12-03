@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-02T03:00:36Z",
+ "generated_at": "2026-12-03T02:38:42Z",
  "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 20
+   "found": 19
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 20
+   "found": 19
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
@@ -59,6 +59,30 @@
   }
  ],
  "items": [
+  {
+   "id": "c549bea86a05",
+   "title": "Janet Mbugua highlights the reality facing teenage mothers in Kenya",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVllWdTR3c251UjF1dThkaFR3a2NyZzJLTlZNaDMtdmEyckNHdDlDZmlrdmhveHBCc0tyaEgwR2ttRllDalc2T2dKS08yTHVnQ08zQUZmd3F3UElteDVVLWlkcjZlRTNtZlNfT19YdUxQdFhvMkwtUjZqd1ZhZzZzYl9LSmJNb0toMlU5Ujg4Njk0bXZfWERRQWI1UnlZYWJrS3pWU0VMcXRTMFR3YjVYeg?oc=5",
+   "source": "K24 Digital",
+   "via": "Google News",
+   "published": "2026-12-02T12:11:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-03T02:38:42Z"
+  },
+  {
+   "id": "253a6457938c",
+   "title": "Jesse Were lists 2 factors making NSL a tough league after Kibera Black Stars return",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUmVVdFNlLWNBUGxvLWZrQ1VWQmt5V0h4UkpRMkVTWU95N2ZOMGYyMmJleDJ3NVpKSU9vcW0xdXp3T19mR0ZaMHRQNExyREpyYVRKeUFGc0VueEdjdUJVd1BlbXZncEFLM0lhbXkwWVN6UEZmZkxjVENCV2lXU1JhdmJQWHdJSDVwWHQyZFZ4QlRWMU80dlhVaDdldjEtdjlYTThMSkViOUdJWHQxajlZZWxHRmRETnVoZlJqUFVjWS1ER1VBb0NYZWVkYTRlSWhY?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-02T08:54:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-03T02:38:42Z"
+  },
   {
    "id": "101d45fc3945",
    "title": "CJ Koome urges court to throw out magistrate Atambo's case over interdiction",
@@ -4896,6 +4920,18 @@
    "summary": "Heha Movers, a Kibera-based moving company, steals hearts with a viral mock-interview skit blending humour and a genuine call for Nairobi’s youth to unite.",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-11-11T17:16:12Z"
+  },
+  {
+   "id": "1fec7582b6f8",
+   "title": "From trash to checkmate: How chess gives hope to Kibera kids",
+   "url": "https://www.msn.com/en-us/news/other/from-trash-to-checkmate-how-chess-gives-hope-to-kibera-kids/vi-AA28r9xh",
+   "source": "MSN",
+   "via": "Bing News",
+   "published": "2026-07-21T20:08:00Z",
+   "date_estimated": false,
+   "summary": "In Kibera, one of Nairobi's largest informal settlements, a local NGO is turning recycled plastic into chess sets that are transforming young lives. Producing more than 1,000 sets each month, the ...",
+   "category": "Community & Development",
+   "first_seen": "2026-12-03T02:38:42Z"
   },
   {
    "id": "b3ce0a0f321f",

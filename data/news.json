@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-04T04:32:37Z",
- "new_in_last_run": 17,
+ "generated_at": "2026-12-04T15:02:36Z",
+ "new_in_last_run": 6,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 36
+   "found": 39
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 36
+   "found": 39
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 10
+   "found": 12
   },
   {
    "name": "GDELT",
@@ -56,19 +56,67 @@
   {
    "name": "Ghetto Radio",
    "ok": true,
-   "found": 1
+   "found": 0
   }
  ],
  "items": [
   {
-   "id": "6d8315d540f4",
+   "id": "b7501942cb44",
+   "title": "NSL:Twago admits Sofapaka face tough test against unfamiliar BB",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVY4SGMyak5PUTlOb3hMVlRINmlWVEpBd245Y293YlhvUURGWTJJcjZ2dXhFMFFOZWRCWExDVVNQZC1CNkdNS2h0RVc1VWFJM2JBX0wwUTRfOHZOdlpVaFk3eDBvUU1jRlBVMGFTM0hFQzI3MUhBSWtKSm1zYTdra1ZtNUJnRGl0ekdJT3RLUWxmR0Z4TVNaQVBKNVc2N1ExUWJ2OE1NRVpscUhCaXdKZm5HUQ?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-04T07:00:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T15:02:36Z"
+  },
+  {
+   "id": "79ee6b0ac4e0",
+   "title": "Kisumu All Stars target MOFA in Nyanza derby",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnRXaExzTkxtbU9WTTMtYnRwT3YyeWIzZVZrRDlDN1NGTkhDWXFkd0ZhSmhaZHktWUNUTWNLcm85THZIaGNtNFpQT3lMNVQ5X3RkNXJzMUVRRm1xcmc0ckM1ZTliVGVUNTBYckoxNGpNb1lxaTI3eVphTnR3S3BKV2FwaDNMd2twRHZSZ3VIYUxtaEExcGFnOEhuN3A2UQ?oc=5",
+   "source": "The Star, Kenya",
+   "via": "Google News",
+   "published": "2026-12-04T03:30:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T15:02:36Z"
+  },
+  {
+   "id": "4da4514a7146",
+   "title": "Kamworor’s final frontier: Chasing elusive Olympic glory in LA 2028",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVVmeEtUd0NlZDMwXzV2cWZzUjVMS2tkZjI3WkdiblpFSF9SUDJHNDRJVUh2NlFnWkl1OXJtOGNPV3VyeEpKYkQ5dmR4THY5NVFKR01ESEpJcjQzSzhpNTAwZFdTWjlyd3FXMTlCejBxdDdfWmNVTnBVTW5HUnpSRlpfZUZjQVNUYWZjYUpsR3NuSEtiTE5tRGkwSVJWRmpqMTJZT3lveDZzb1ZwT0lPVG1sMnlNX1JfZEZv?oc=5",
+   "source": "The Star, Kenya",
+   "via": "Google News",
+   "published": "2026-12-04T03:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T15:02:36Z"
+  },
+  {
+   "id": "e6b76906c8ab",
+   "title": "Macharia",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EQ18xUjRYUWJSQ2tSQTNoN043RTYzckRQdksybHA0YWQ3QmljRzZVUFY5dTI2TkNxSzV2d2lNTnZGOUVaSEpzcnpSU1BvQjVfa3RZ?oc=5",
+   "source": "the-star.co.ke",
+   "via": "Google News",
+   "published": "2026-12-04T02:58:12Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T15:02:36Z"
+  },
+  {
+   "id": "b8705548375f",
    "title": "Kibera women face stern test from Zetech Sparks",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVJQUhsYnZDTlA5a05DMVBRR1BwZjN0aGdZSUVTMy12dTJXVWpOTE9YNmpIQjJvVGtDTXRJb3p5bFpHZkVwMGZCbEhQTmVQTFZka3NpLTdOdlRGQ2ltUUcwU1RVYWVCNzFMM0VKNHNmUGhPQ2N1MnZmNHY2WG81aktMZnY0NGllNUk3QjhwUmNoT1ZObGRoQW5sOTVnTHU5R3p3?oc=5",
+   "url": "https://www.msn.com/en-xl/sports/football/kibera-women-face-stern-test-from-zetech-sparks/ar-AA2iPKZz",
    "source": "The Star, Kenya",
    "via": "Google News",
    "published": "2026-12-04T02:30:00Z",
    "date_estimated": false,
-   "summary": "",
+   "summary": "Kibera Soccer Women face a stern test of their title ambitions when they take on Zetech Sparks at Dandora Stadium on Sunday, with three key players unavailable due to national team duty.The ...",
    "category": "Community & Development",
    "first_seen": "2026-12-04T04:32:37Z"
   },
@@ -251,6 +299,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "948d95a63fc6",
+   "title": "DPP approves fresh charges against Rose Mbithe Mulwa, her two children and three police officers in lawyer Kyalo Mbobu murder case",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSmRxd1ZSczhUc0hyZjE5cTJmcXJnR05fTjZzTTdoUGdMSE51ZWw0cjRhRUpjblM3d256TVQ3VFB1TWlUUWFESkc2VURRd1FqZVRXYV9KOGZ1blhRSVplODJqZ0pJdU56M2FiWTJVYi1lekVUMmVXeUNFcDMzaDFxNGFPeDFDek9CLVYzQXhTZUh1allrNDkxUlJoc29iZkZMN1l6TU5KNjRJcHU2V1U0N21aQksxQmxya1V6RjQ1aG5OTDJYVjEwMXlQVXJLczh6R1hUMWRlRnNDT2g3amdfSW40Z09vZmx1VEstRw?oc=5",
+   "source": "chagua.co.ke",
+   "via": "Google News",
+   "published": "2026-12-01T18:20:58Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-04T15:02:36Z"
   },
   {
    "id": "101d45fc3945",
@@ -516,6 +576,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-01T05:54:04Z"
+  },
+  {
+   "id": "ddd7274b89c8",
+   "title": "Aussems explains why Nairobi United remain confident of winning FKF Premier League title",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRW11T2JoZWloZGdDSURFTExKU3Y4ZlM2NWV6NFpfTUJ3N0lRYmFCMTI2X2tQMUxxQ3JnOFh6ZzhWN2xZQ1J5OXFsSzZQQjJnZF9icWg3bkZBeWFlQ0NhQVlzaFFxblBxalg2ZHY4eDdWeEQxc2R2U1FFeG13V3dIUnlrNERzVGREWldObGRXUkV5VWtocEY2bjhrRHlKYmVpMjh5ZlRnOEE3TC0wVnZESGNtLU5hQ3VDZmpfZ2Y3Rm9RdFNmVXI0R2U4SGc1RGRfYjRDbDlR?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-11-29T05:49:52Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-04T15:02:36Z"
   },
   {
    "id": "f8e02d5a1157",

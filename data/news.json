@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-04T15:02:36Z",
- "new_in_last_run": 6,
+ "generated_at": "2026-12-04T22:36:21Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 39
+   "found": 40
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 39
+   "found": 40
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 8
   },
   {
    "name": "GDELT",
@@ -60,6 +60,42 @@
   }
  ],
  "items": [
+  {
+   "id": "4fa62fbe1873",
+   "title": "Kenya Railways suspends Limuru commuter train over Nairobi–Kibera–Talanta maintenance works",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalQyMzM5NTNkc2RybUpHbW5WV0NHZW5oc2VsWXF6RUdzMFV1NDl6eXhmLU9uQkZaYnFxVm9lelU4X042QmQyRGtMZHRqLVJ1c3VMUF9nUmNfXy1ZbkdiZ0IzNXpIeW1Ua09YMGVFRjNkeGZNR0g4Z2JMS2xLVkZxeTZMU3l4WloxSGJrV0NGSWlPeWVvem92TUcxdHRSUlFyZGM3cEwzNkxfUzlMX0dWS181VUlLM3pldERBMFQxZ0VnUQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-04T20:52:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-04T22:36:21Z"
+  },
+  {
+   "id": "9b241002f260",
+   "title": "\"Strong winds\": Met warns of storms in Marsabit and Turkana",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOV8zU2dteVVGSWJ1UHNSaHhnSjRCRnFqNVN1VVVEMlk3RTZsbE9wdlQzeW80eTVCdUlzc191UWhLNEd2bkp3WVdPcG85WS1mbG9NVllQbTI2RlNMbzVtWkNmTFM1aHV1dUZnS25vcDhCTDR5Q05hUy1PamhORVVpZ0NORXBZUHFxcl8xeTR2Z3Vnd1VFemtiUFhoazB6NkdrV08zOFZQaWZrMUI1aFI5WV9XWW8?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-04T17:33:49Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T22:36:21Z"
+  },
+  {
+   "id": "6a4f4957facd",
+   "title": "Court orders Communications Authority to immediately adjust call charge rates to Ksh0.06",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1lEYzIyaGF3WE9BRzM4NmhmNnlUWVZVRFpUblBQZGR6QUFRWVU4VGFSVFQwdVVnYm54T05CcU1yTDJpU3JWOGVjQUQxVHF4T1FTRWVJYnBxWFdyR2NRbE1hTE9yRlNRT1lJSDlTLUgwN3RJMWV2b0gwWnA3SG16VnpkWXJBQmlPWmlwZm42TlA5MzNldGNZbW5YcGdyWEdrMFJNNktYZ0FtV2JHUTR3bGN5MV8xdXRTaWRINGdR?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-04T09:04:47Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-04T22:36:21Z"
+  },
   {
    "id": "b7501942cb44",
    "title": "NSL:Twago admits Sofapaka face tough test against unfamiliar BB",

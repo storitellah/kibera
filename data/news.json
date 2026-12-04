@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-03T02:38:42Z",
- "new_in_last_run": 3,
+ "generated_at": "2026-12-04T04:32:37Z",
+ "new_in_last_run": 17,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 19
+   "found": 36
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 19
+   "found": 36
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 10
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -60,6 +61,150 @@
  ],
  "items": [
   {
+   "id": "6d8315d540f4",
+   "title": "Kibera women face stern test from Zetech Sparks",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVJQUhsYnZDTlA5a05DMVBRR1BwZjN0aGdZSUVTMy12dTJXVWpOTE9YNmpIQjJvVGtDTXRJb3p5bFpHZkVwMGZCbEhQTmVQTFZka3NpLTdOdlRGQ2ltUUcwU1RVYWVCNzFMM0VKNHNmUGhPQ2N1MnZmNHY2WG81aktMZnY0NGllNUk3QjhwUmNoT1ZObGRoQW5sOTVnTHU5R3p3?oc=5",
+   "source": "The Star, Kenya",
+   "via": "Google News",
+   "published": "2026-12-04T02:30:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "eecfd60393d4",
+   "title": "Zone A table",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzRUhmTHBqSi1yZjdoSUFmWEctX3ljbWVKZGE4SDNKa3N0eW14UHRWckxnSnFMUU55YjZSVmJDMC05VjduQktJTVp4dC1zTDAxdXg5X2tFUGVXNlRKR2tCVUhxNkRRS0dUMGp4NjdqTGlCSV8zSEZKeEZ3?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-03T23:30:53Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "33f6f7e4facd",
+   "title": "UNC Chancellor Lee H. Roberts and Former Student Body President Bradley Opere Join CFK Africa Board",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMWFRY1dQYzIwVllXM0dtd280R2RLQjhLOVdKTU5DazdjZ0k3QjdJa2F0SzhZaDdRR2xTUmVSUzB6VVhjSUtVWUhyNzFreFlzaHlWTmU4RG1WZkY4TWVwb2Z4THlhQnN2ck9OdFVzaENrQy1sVVFtMmNiU0pZWWJVSFB0aWx4WXZDa1RQSWVWYThCWW1FOUZSYmt0cmhrekZGVGhPZ3oyVmZKTGRmZEZKdUpvOW5TOHVibTlDc1JiMHZYZU1pX2g0akFTS21XdVB0X2p5Y0kxMEZRTjNwSVJSVXo1Tko3T3hkQW4zTzE0ekQ?oc=5",
+   "source": "Morningstar",
+   "via": "Google News",
+   "published": "2026-12-03T21:49:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Education",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "dc9a5c7f5328",
+   "title": "DPP charges Thandie Malaika, actress Regina Re and Alton Macharia afresh",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEotOUpvMFVFc0h1VExxNWEwSmhPZENOZW80RmFFNlZkdk1jWG9EOTRHbnNSTU9fQkMteG9ZR2wzcXlfeTkxdHlCQmRrMWxscGhzeG1FNUl0NkFvakNIZzhndFlPcXNhM3RrbHpMWm1uUmlzMVZqbUpCMUd1ejNiSzJmZmpuSlhISFdfbVJGU1VzWUt5RkE1N0Fab0tUaVZUWkZxb3lrYw?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-03T20:15:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "fc22db3e8d3e",
+   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnRTYXlMS1dYbGR1WFJqY3U0ZUxsTm1XamhCc1g5bmRrVHpKZ3Fmc2hDWXJZM0docnI4Z1loTVFNX2YwR3BUV2IxcURTSDI1QmQ4TjFwUVVEVFNud3Z1X3NNZHZnb0JMSTBrNXU4MFA3VDNVRmRFaVNfdUFxWmtjZU9NRkdiNEpCeldJVnk3ZEZiMGh1UHlTVVdBcnBxU3Z2dTJrWEJxMGRJcHlzN2kyMk9sYzR1eXZCaUdXSzdFVQ?oc=5",
+   "source": "The Star, Kenya",
+   "via": "Google News",
+   "published": "2026-12-03T18:14:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "189e9efa569d",
+   "title": "Government names 21 Huduma Centres where Kenyans can access services after 5pm",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZk85TnhlZlJqbUdydGVtVDcyUmFGTVlfS2dnaXhfVkEzVDJFLWhxTmEtV2hFbVRhQ3loV0pORXBBai1RcWNPZ21vRFpVSzB0MU1hd0tuTmM3QW9uWU5MRVhFZFBJTlh5UUoxSnhrVEpYNk5XZThnVUtFbUU5cF9FSkhCX1Q3QXlGa3JBVnRTRlcxbHJqQmdsRDM4TkZXUFdGdUMtdFFwTi1fRXhubm4yTQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-03T14:31:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "5e1a2889344d",
+   "title": "Kennedy Odede",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tVzl5RkNxNVV6aENwV1I5ZVhxQ1ljdFRlcThmcGRUZ1RJUXZRaDdtVUtkN0ZCNW9pdllyMzVTVVAyMDV6OGFieVVidTdDSGdVX3JnZ2tGTjVVV29hQmdpNjNvdFBCbFNxZUxsZ3ZRbERnenJXdFdka1RDYw?oc=5",
+   "source": "Kenyans.co.ke",
+   "via": "Google News",
+   "published": "2026-12-03T09:51:33Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "11b14bc24b76",
+   "title": "DCI Conducts Nationwide Recruitment Exercise; Requirements And Who Can Join",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHAyRnNud3RqRWZlVXJLNlZNZmRXbHdRSWZWU05QOXZlXzJFMXpKMlV0WGNwNThTZzdwX0RCd0ZCRk5ndWh3anBockh5eFN4X0w0bkt1SFVDVXRTTHp3ODRReWNUazRUeThtY0NHTEZfQmNDaFdNN0UxUTdyX0F6UXplSjdDVVhjMHFNYnktYzVSMDNFRTVCM05uM2pvODlOdXB0LTFSbjk1cmdSV0J2bUVKY2prS3lZcGhYbzdNbHVBYkU?oc=5",
+   "source": "The Kenya Times",
+   "via": "Google News",
+   "published": "2026-12-03T09:29:23Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "6854f1a09bd2",
+   "title": "EACC Opposes magistrates Atambo's return to office over Sh38m corruption claims",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEJwS2NlSzFBR0U4YlNELU02TjJoLWlRYUNRUnlVRi1jUTUxbUdKQUdQcVgwLVoxck5SXzQ1MkJYQVNPWko2QXhIcTd2dzVaa2xVLVQ5T2hvX1R5U1RrR2tPQzE3NmVqdUFsOFI1eW9PUDJEQ18wTW0wX0xTZTY4ZXVUOHN1VWJtdkloem1kNk95MER5NzAzczFUMjZjQ0RLT09HUEdaTWxGNTd6UTBZek1ER3QtYkxXSng4ckZScHJjUGJBUkZucng1Y2JwVU0?oc=5",
+   "source": "www.standardmedia.co.ke",
+   "via": "Google News",
+   "published": "2026-12-03T09:19:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "ca74b4beae30",
+   "title": "Toi Market Burns Again as Nairobi Traders Count Fresh Losses",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUZOVm1FaVpZZDVFS0hMc2xwaDdyZFFqZGI0UFNWMHNCQzlvZ3BLMVZBMjJ6RHZ1dkFsZHNkTloyYjVySm44ajNtcFpkVjFsY3IxZ1A2OUxoWkFpYzA3TktWWTd2eXoydnF5cEwtemVVeWtEcHZaLVBidld5NGo4MjE0MWx6R2llT0ZsNG1YaGcyTVZNNHFranZn?oc=5",
+   "source": "https://streamlinefeed.co.ke/",
+   "via": "Google News",
+   "published": "2026-12-03T09:03:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Business & Jobs",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "95ed730c023a",
+   "title": "Rose Mbithe Seeks House Arrest, Says She Fears Dying in Custody",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1BCX2FfSTlfU0M4aUJlRjNYM19xSkZ3QzRQYW1ub2xSZnpzb0pVcEU5YTRmOFJzTUhJRHJhRVIwdkxvZjFNMGktWGNxc3YwMzEzcnUyTWloN3hfWWxELUtTaG9rSFlTanpZYXBUdTlFTXdHTEJNdXcxS1lzWTlYSnl1dw?oc=5",
+   "source": "Nairobi Wire -",
+   "via": "Google News",
+   "published": "2026-12-03T03:45:03Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "c54af75e111d",
+   "title": "Inside a Kenyan slum where people live in mud houses but buy their groceries with Bitcoin",
+   "url": "https://www.msn.com/en-us/news/other/inside-a-kenyan-slum-where-people-live-in-mud-houses-but-buy-their-groceries-with-bitcoin/vi-AA2iLrjf",
+   "source": "Indigo Traveller",
+   "via": "Bing News",
+   "published": "2026-12-03T01:01:50Z",
+   "date_estimated": false,
+   "summary": "Indigo Traveler ventures into Kibera, a sprawling informal settlement in Nairobi, Kenya, after an Uber driver requests additional payment due to concerns about the neighborhood's safety. Nick explores ...",
+   "category": "Housing & Land",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
    "id": "c549bea86a05",
    "title": "Janet Mbugua highlights the reality facing teenage mothers in Kenya",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVllWdTR3c251UjF1dThkaFR3a2NyZzJLTlZNaDMtdmEyckNHdDlDZmlrdmhveHBCc0tyaEgwR2ttRllDalc2T2dKS08yTHVnQ08zQUZmd3F3UElteDVVLWlkcjZlRTNtZlNfT19YdUxQdFhvMkwtUjZqd1ZhZzZzYl9LSmJNb0toMlU5Ujg4Njk0bXZfWERRQWI1UnlZYWJrS3pWU0VMcXRTMFR3YjVYeg?oc=5",
@@ -82,6 +227,30 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-03T02:38:42Z"
+  },
+  {
+   "id": "f8da778eb803",
+   "title": "From Ogopa Deejays to Eastleigh: How Nairobi shaped Jose Chameleone’s 25-year music empire",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHM0TlhMVXBlM0NYMzJmZFVqeWVKYXJkeFdteXBpdUVfTnA4NnpmWGlwbkZ6SVJ5N0Nfdzc1Wm9uZHNBX0k0V3lpTzE1TjFkVGtMbmtnVGRNUUpSTlowaUNOdGx3TUR3ZkdHWlZ3SXhVWTRnSzFuUGlfYnVYS2dwaUxlT3R5SWJXWDBwdEs1cG9fODRHbzA2OGpoa3F0aU9ndEc5U29iN0R4LVg3LTAzNmxIa2VOT0dBVU1CLWdJcnoyQWxYbExvbTJURS0?oc=5",
+   "source": "K24 Digital",
+   "via": "Google News",
+   "published": "2026-12-02T05:04:29Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "c8fc5233356f",
+   "title": "Rose Mbithe Mulwa, Two Children and Three Police Officers Plead Not Guilty to Kyalo Mbobu Murder Charge",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXI2R196UVh5YmlKOWFlZ1Jrck8xdW9rdjRiNmh2NWRfQ0tlTkNiQzdaTmFFR1U0LWYzTGllcVRIYlE1OFlwQ0xvN2FyTkxGbFFKY3VBeURaNjBsc0dkaFVpMHRvVTJ5NUxRMWVMR2wyXzJJeS02dHA2dEZsX0JkOE02LVFyVXNGVGVQQ01xQXRFYmVYQWpDc21vNUYtWWJraGdQSEJqUkh4OWdTZGk0ZU9jYVBtYU1ZQnJvUFlyY2tVSUVVZVozYg?oc=5",
+   "source": "Uzalendo News",
+   "via": "Google News",
+   "published": "2026-12-02T05:03:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-04T04:32:37Z"
   },
   {
    "id": "101d45fc3945",
@@ -180,6 +349,18 @@
    "first_seen": "2026-11-30T13:58:04Z"
   },
   {
+   "id": "08d5aba04615",
+   "title": "Ruto announces plans to turn sugarcane into vehicle fuel",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXMybHl2OU9YRnN6NG9SNUpCLUU3VHpFZ1Q5Nm8wMWJQTUU1WHdmOGcyenpsRFJrZEQtTUJaRXNNR0JvM0dUMTVjNVlLVlV4Z29WQ3M4bWV4V0lWMHl1bWxWMUYtYUljM2xLS25WMGgwNy1za1ZIR1dBVkZMTmR3Q1g3VmxNTnpYUlFFbklVLVVKNXM4dVFheEZETEFiaE5v?oc=5",
+   "source": "The Star, Kenya",
+   "via": "Google News",
+   "published": "2026-11-30T09:52:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
    "id": "7652a8e18231",
    "title": "Alfayo Siwo Triumphs Over Barak Jacuzzi in Thrilling Celebrity Fight Night Showdown at The Alchemist",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnA1N3d3bzFYcU91a2Z2UFNnRFNtUGVoU25CZThFYmpUWUg3enRfNmZGRkpELWduM2hlQXBYWFhaSG0yQTlHcTc5ajFGUkx3T2otZ0M4bFZtNHR5NEQyY0ZRc0lpZkhJLXUtd090bkhYSFpKclhBUk9PaWp4TndXN2xyWGdTOThUWEVVTnRnNzFfTmxwSFJBNHJsTGlLWUQ5VUlYTVBsOWNLN0JPYlZiQjlMaWZFbnQxZ0Zj?oc=5",
@@ -216,6 +397,18 @@
    "first_seen": "2026-11-30T13:58:04Z"
   },
   {
+   "id": "a2ff672e68df",
+   "title": "Bungoma trails in SHA uptake as only 58% of residents are registered",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmhIUEVxbGpBV2RKMU5PSk01aGIxNTNMR2ZMZmxBNzFFdDFLLVhQUXNSdFVGUGpjeWRpTUtYZ0dWd0NUbThqc2lKMmlURGVxMXc0dVZ3dU90ZF9SS014d1VtMkZpVWl6SUlBOTFYOGtLX1ZXQWUxYlUyNVpaRWNqeEhTZ1N2SFJudnR3ZXk3OUdqYzNLMjYxT3ZzdWFGNHlYX050M0x5NlpRTk5SeThR?oc=5",
+   "source": "www.the-star.co.ke",
+   "via": "Google News",
+   "published": "2026-11-30T05:28:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
    "id": "13abff003219",
    "title": "Kibra Pride: Alfayo Siwo Drops Barak Jacuzzi in Celebrity Fight Night Showdown",
    "url": "https://ghettoradio.co.ke/kibra-pride-alfayo-siwo-drops-barak-jacuzzi-in-celebrity-fight-night-showdown/?utm_source=rss&utm_medium=rss&utm_campaign=kibra-pride-alfayo-siwo-drops-barak-jacuzzi-in-celebrity-fight-night-showdown",
@@ -226,6 +419,18 @@
    "summary": "In Summary Kibra Pride: Alfayo Siwo Drops Barak Jacuzzi in Celebrity Fight Night Showdown. Alfayo’s wife got emotional following her husband’s triumph. Podcaster Sheila Kiguta floored internet personality Chebet Ronoh in Kenya’s first female celebrity boxing match. Fast-rising Kibra-bred boxer…",
    "category": "Sports",
    "first_seen": "2026-11-30T13:58:04Z"
+  },
+  {
+   "id": "3cd2351cf8cd",
+   "title": "Sofapaka vs Kibera Black Stars live score, H2H and lineups",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXhndlRNNlJKTTAteDNoa3pXVHE4TG5OcWpQcnhrR0lpVHZPTERubVB4YWxoUFlCRFBxRXMzMWdwbWhFY01WT3AzVVhGRWlKbWNGcjRpcGlzd09NT25JWmZWd2M2dldubEVzTjdjR1R1WlR4WmRsSE90a1RQazhSd0xCUTM?oc=5",
+   "source": "Sofascore",
+   "via": "Google News",
+   "published": "2026-11-29T16:45:46Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-04T04:32:37Z"
   },
   {
    "id": "054450ea8b5a",

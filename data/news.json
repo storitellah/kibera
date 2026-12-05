@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-05T08:01:09Z",
- "new_in_last_run": 6,
+ "generated_at": "2026-12-05T18:09:51Z",
+ "new_in_last_run": 10,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 44
+   "found": 45
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 44
+   "found": 45
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 10
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -45,8 +44,9 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
@@ -61,6 +61,78 @@
   }
  ],
  "items": [
+  {
+   "id": "95cf15cf3e2c",
+   "title": "News Comments NSL: Kibera Black Stars sink Kariobangi Sharks as MOFA claims historic derby win",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcTZJT3lPX0FSaExlOVFRRVQ0RC1oV0l3LWtFbkJTSlNIRjBKdVRKQUdmLUkyQTdaZ3c1Z2laZ2xzdjFleXpDNktCNVlqZkVwRWthYVVnLWZRUDZva3IxbzlRU0JfTG9qc0ZhaFFZdGF2T1VJazNYS01sRngwa2xOeFo3eTBNa1hYS0hxQ0hieWs0VEZ3TTJVaHotYVhvUHVKanZIbTZHUWgtS1pNblo1OXo1MHIzd0hkM0dHMGRFR0hxdEdPdDNJdklaWTJpOHdIRDBWUjdB?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-05T18:05:21Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "059306f95c96",
+   "title": "In The Key Of C: Hear Arkells, Kibra, Saukrates, Simora, Braids and more",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1FqY0F6dkdXZ2tZNEdPR2thUmZfWUtJX05ueHI5MXk3bDdlMnRET09vOUdTMk9DTE5Cd1hNaDlnOTQ0UFFkTlJrRDY3S1QxbkxOY1FCdXdmYXJkOUZ4MlY4RWxOck04aW1OT3BGVWNnaWh5enFyV2NoOVVBM0s3UmFoOFpDYlJ4RW80emlwYVRUVnFxdVpRZC1CRFN4Q2ZVbkJpaA?oc=5",
+   "source": "CBC",
+   "via": "Google News",
+   "published": "2026-12-05T18:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "eb2a9b3a5859",
+   "title": "David Kose enters Kibra MP race as Raila Odinga Jnr and others seek to unseat Orero",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXN3SHhHVW5Mb3ZEZmcxQUFxd0d6eVA3Zk1YTzBGODNZLWg2MWVWcUR5T21rN0dzS185Yjdib3A2dFpRTjFfV0xaV3c0cjdTVi02Vzh4UnlwQzk1VTZZOGRrbV9aVUNXSi1pREFJR3EyTl9zYkFnV0M2bldYaU9hLUFPU3dmd3dzSFRLN2k0SGQyelBORnh4T3BseEUteDNva3JDLVNWLVZ1cG9zYVN3Tnp3QmZsY3FvLVVFWnlKRTgweDNrN1E?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-05T14:20:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "f2ce3202ed0d",
+   "title": "Kenya Railways Suspends Nairobi-Limuru Commuter Train Until December 15",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTVctYmpFd2xFcEM0THFpc0FtSG5IV1M3R1Z4S2xDMlRudXZFVlA4clVmdTBQeW9TRlVfMllIS1Y4YzRfbVZtTnBsWURnTTBabERZRXIwQmFoTFBqVlFlUVpqM2FIa08xRVBwZktPZld2aFRBOWYxRklVN0lXRVNEN0RlNUFTdmJWQ2VFdTl6a25WejhjamIzOGFPZVJhNmlFRk5HeWgzSlc?oc=5",
+   "source": "https://streamlinefeed.co.ke/",
+   "via": "Google News",
+   "published": "2026-12-05T09:06:59Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "a813cf1b4b6c",
+   "title": "Kenya Railways Suspends Limuru Commuter Train Services Until December 15",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVnd1YmJmR1RPS0luckRPMThDTldnYWM3Z3dDazB0U3d3ZV9td1lXckhSdDNuRmZDQ2h5QmFTS3ktbnlLX19MT2t4LWR6Z19xTndZWnpvRWQ2eDNPSUQzdnlSVFY1d29iSUZFZ1RjbWtKanF0RlRxTWFjbnFxMm84ZmotZ3ZNNDRUV3N5Y2wta0pRZ3QyUUdTcV9IZmNTNi1O?oc=5",
+   "source": "Uzalendo News",
+   "via": "Google News",
+   "published": "2026-12-05T08:39:10Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "a651530b1247",
+   "title": "Limuru Commuter train service halted until mid-December for railway works",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFJvR2tRQ0JXVzBtVzRqTXNZMkF4X0U5S0dJeUZ6WTR5b05qSEV0aG9FcTFXZ3VaSlBxal9XRWhtekRuQmo2bmcxeFdrMWxtem9TWUR6RnJWWXFfamRFSUF2VmxtcFczYVFlalZDOUszMkZfaUg2TU5UZFVOaTRORkY3SWRiNnNpVEpkcHRoMUJiTFBRbG0zRVFxOHMwcWU3X1FGZmNHNmQxMjlhVGtxOUhLTDZhSkFMZXpOV2Nn?oc=5",
+   "source": "Mjengo Hub",
+   "via": "Google News",
+   "published": "2026-12-05T08:25:30Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
   {
    "id": "6b9ac196198b",
    "title": "NSL: Nyanza derby headlines Round Three as Sharks seek to maintain top spot",
@@ -110,6 +182,18 @@
    "first_seen": "2026-12-05T08:01:09Z"
   },
   {
+   "id": "fdf4b5c846c4",
+   "title": "Kibera Black Stars boss Idd Badi backs Jesse Were to fire promotion push",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8ycjlaN2d3WENXbGxKM3RKbjVpS2ViOWZCaGoxbUktek05UHRiWE9oYzNoQlJPYm9QN2lfaVhqR2E1SFpGQ2RQNEV6OV9LRzQ?oc=5",
+   "source": "懂球帝",
+   "via": "Google News",
+   "published": "2026-12-05T05:19:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Fire & Emergencies",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
    "id": "4fa62fbe1873",
    "title": "Kenya Railways suspends Limuru commuter train over Nairobi–Kibera–Talanta maintenance works",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalQyMzM5NTNkc2RybUpHbW5WV0NHZW5oc2VsWXF6RUdzMFV1NDl6eXhmLU9uQkZaYnFxVm9lelU4X042QmQyRGtMZHRqLVJ1c3VMUF9nUmNfXy1ZbkdiZ0IzNXpIeW1Ua09YMGVFRjNkeGZNR0g4Z2JMS2xLVkZxeTZMU3l4WloxSGJrV0NGSWlPeWVvem92TUcxdHRSUlFyZGM3cEwzNkxfUzlMX0dWS181VUlLM3pldERBMFQxZ0VnUQ?oc=5",
@@ -122,6 +206,18 @@
    "first_seen": "2026-12-04T22:36:21Z"
   },
   {
+   "id": "f1aed7cc4fb3",
+   "title": "Feature: Chinese martial arts bring hope to children in Kenya",
+   "url": "http://www.chinaview.cn/20261205/28cc317c9d574d1f8564bd0d8978b5ed/c.html",
+   "source": "Xinhuanet",
+   "via": "Bing News",
+   "published": "2026-12-04T20:37:00Z",
+   "date_estimated": false,
+   "summary": "NAIROBI, Dec. 5 (Xinhua) -- Located in the heart of Kibera, Nairobi's largest informal settlement, Joysprings Educational Center has been buzzing with activity during the holiday season, as youngsters ...",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
    "id": "8f680482e912",
    "title": "Black Stars turn to Were’s scoring touch in hunt for SportPesa league promotion",
    "url": "https://www.msn.com/en-xl/sports/general/black-stars-turn-to-were-s-scoring-touch-in-hunt-for-sportpesa-league-promotion/ar-AA2iTAzd",
@@ -132,6 +228,18 @@
    "summary": "Kibera Black Stars coach Idd Badi has backed veteran striker Jesse Were to spearhead the club’s promotion push to the SportPesa League, banking on his experience and goal-scoring pedigree to finally ...",
    "category": "Sports",
    "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "17ccdbfe02b0",
+   "title": "Safaricom reveals how to stop unwanted call sign texts",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHVBZnh3TmVsWFk1X1hpdl9UalhFX2lDWFBWUnBJaUVsV2hmb1dxdUlXRndVZXRqRW50bS1ScThvWlFwS2EzZFdCLTRDTDJiVVlfZVk2UmRhRmpEeDVVT0FkRnlmZlotcTVtbWtmOWhWV1RNR3JoSFVKY1gtSDlzaFBEQTJPc2R5MVVySHVSWlQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-04T18:40:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-05T18:09:51Z"
   },
   {
    "id": "9b241002f260",
@@ -348,6 +456,18 @@
    "summary": "Indigo Traveler ventures into Kibera, a sprawling informal settlement in Nairobi, Kenya, after an Uber driver requests additional payment due to concerns about the neighborhood's safety. Nick explores ...",
    "category": "Housing & Land",
    "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "135b0cf18910",
+   "title": "GSU murder: State House employee trembles on the stand",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzJZeVcxMEhUNFYxOF9oa3Jmd3JkUEFab2U4YkJRMHhPZzZ0YTdaZkFBU21RNnFDMVJaaXZpQmhDMDk4ME56UUhEUVYtUm9Tbk85Y3MzTTBTdjFoOW5kck5aMHVIT2Vta0FhMWNOQnhFTkc2Z3hNOUFEWEcxMzhhQXVsZVBOc09kVmhRNm1BUDZMb05YRTdxV3E0VQ?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-12-02T14:19:55Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-05T18:09:51Z"
   },
   {
    "id": "c549bea86a05",

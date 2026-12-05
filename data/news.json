@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-04T22:36:21Z",
- "new_in_last_run": 3,
+ "generated_at": "2026-12-05T08:01:09Z",
+ "new_in_last_run": 6,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 40
+   "found": 44
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 40
+   "found": 44
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 12
   },
   {
    "name": "GDELT",
@@ -55,11 +55,60 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ],
  "items": [
+  {
+   "id": "6b9ac196198b",
+   "title": "NSL: Nyanza derby headlines Round Three as Sharks seek to maintain top spot",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRTdMdVFRZFBEaFZqODlhVS1FZFlneXdmd0twYTlyOVAta1BSQXlaeHowWm9aeWludndQelZrTzdRN0pYMWdGYWhVYTVyOG94NkQyell6dG1tQUwydWRhN0pMQVotaG5DMi1DQ3VOd1VnMS04ZGEtS2pQMTBUZzk1SHFnTVVfLUlXblB0cjRONHJzWHYzc18tLXJkNVVNMXRhc2JVb2R1QlNma3FWTFJaZjFtRkRhSk5Nc3QwQXZBWGdUN1k?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-05T06:19:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "57a6dbc3568f",
+   "title": "Kenya Railways suspends Limuru commuter train until December 15",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaHBhLXQ2N1ljNXZocTBGcWlpY2pGSWJVU242NmFNTDNxSmpudk5XUHVhdnI2OFpfNF96YjR2a0pUMnIwTnByYnJnMlJzejg5SEZWRGlPeWh5d0o0bl9VMnFxYjhFamhDYkJTN3JQVk9UVDlzdDctSUFBdDNvNHlWOHhQZFZnMUZ1XzNrbXVNUDZleUQ4TGlldlljb1FTY0s3ZkJlR3JB?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-05T05:55:15Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "8a86cd6ab7d9",
+   "title": "Kenya Railways Announces Suspension of Key Commuter Train Service Route",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFhydzFkVC1VSmtrbE5aYXA4b3h1NWgyX2RIOVlKM0MxQ0NPN1pVQVlJVDU1RG9WZ201X1NEelZFcmlzVUJqVFFXb2ZlR1NMUmttLWhVWXNSSWt0QldfcEtQcG1UVVRuTTRoQWc1aF9lT2RQOXJqdHM2RnRoVDQxNXExdU5wRl9VUHMzVDZKaWxUc285aTAzdkM0X19rdXJIQ1FMZDlWOGZQWmdjMkE?oc=5",
+   "source": "Kenyans.co.ke",
+   "via": "Google News",
+   "published": "2026-12-05T05:30:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "e4ad77d3aeb3",
+   "title": "Kenya Railway Suspends the Nairobi-Limuru Commuter Train for 11 Days",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjV6M0wzVVJ5NEhhcWpRbjdCUDRHMW83UHJYZU9QSEVpV29vSGFQaE11YjFlbGY3Zm9peFd6YktRWFBiS0xuUVRhZGplZHBuUDB1MUVveUVrd0FwLXNPNzR1MXhYekQxRFdJaEFWODQtZjQyZFZWN3J6RnhZUmFSSjU2dVFfTEdyVDNlQU5WQkJyVjlsd05TNDUyMXFQLWJDQ1R3cXR2aDZoZVo3Y1VlTXdR?oc=5",
+   "source": "Nairobi Leo",
+   "via": "Google News",
+   "published": "2026-12-05T05:23:14Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-05T08:01:09Z"
+  },
   {
    "id": "4fa62fbe1873",
    "title": "Kenya Railways suspends Limuru commuter train over Nairobi–Kibera–Talanta maintenance works",
@@ -71,6 +120,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-04T22:36:21Z"
+  },
+  {
+   "id": "8f680482e912",
+   "title": "Black Stars turn to Were’s scoring touch in hunt for SportPesa league promotion",
+   "url": "https://www.msn.com/en-xl/sports/general/black-stars-turn-to-were-s-scoring-touch-in-hunt-for-sportpesa-league-promotion/ar-AA2iTAzd",
+   "source": "The Star",
+   "via": "Bing News",
+   "published": "2026-12-04T20:01:37Z",
+   "date_estimated": false,
+   "summary": "Kibera Black Stars coach Idd Badi has backed veteran striker Jesse Were to spearhead the club’s promotion push to the SportPesa League, banking on his experience and goal-scoring pedigree to finally ...",
+   "category": "Sports",
+   "first_seen": "2026-12-05T08:01:09Z"
   },
   {
    "id": "9b241002f260",
@@ -347,6 +408,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-04T15:02:36Z"
+  },
+  {
+   "id": "a4760605c749",
+   "title": "CJ Koome urges court to strike out Magistrate Atambo’s application challenging her interdiction",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnF3YXdZQkJQd3pMa3Nvc0UzaERCV1pnMTlYTzJkUUMxV19sWk9BNTRlaGc0NzU1b2xKNERKd3FZbmt3SFBxU2RReXFNUGZQSVVRTWpjbG82RVFTNi1aQ05RTUJDbXRlbnV2SDBMXzNIbkpHY3Q4c1FWNTNJcjZzZldLS3IxaFZDZmRuaWE0SnJJMXl5b3FDbHBCY3FUSThlNDlqakRhZDgxQlY0dVQ0WVpQNnVKNzJ5WEpXdUEwRDM2WDM4R0E?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-01T17:06:03Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-05T08:01:09Z"
   },
   {
    "id": "101d45fc3945",

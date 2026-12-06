@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-05T18:09:51Z",
- "new_in_last_run": 10,
+ "generated_at": "2026-12-06T00:14:54Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 45
+   "found": 46
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 45
+   "found": 46
   },
   {
    "name": "Bing News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -44,9 +45,8 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
@@ -74,6 +74,18 @@
    "first_seen": "2026-12-05T18:09:51Z"
   },
   {
+   "id": "417ff38ee8a3",
+   "title": "NSL: Kibera Black Stars sink Kariobangi Sharks as MOFA claims historic derby win",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZER0NUtxT3NDQXRHU1YwUWZwRTVVTnFBSS1XQUgzQURDaXBoU3otYlIyWGRzLXdHSVlVQkxTcWd0RDd6cVczdXNvLVpqWVFfdkhSNDEySGxYRTI0cVp1NlM4NGxGbzlEdDM0eGlma2c1aFl3V0ItN2gycUJmVGRfU2FLSUtrT0l4WjJUc21HWHNPZFBaTGNIeXBxMU5jVEM4a3JKTlZUVzJGeFZFNXFJOEpOcnlLOTNnSzBYeDlNX3Y5ZERGYTM5bmx3?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-05T18:04:45Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-06T00:14:54Z"
+  },
+  {
    "id": "059306f95c96",
    "title": "In The Key Of C: Hear Arkells, Kibra, Saukrates, Simora, Braids and more",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1FqY0F6dkdXZ2tZNEdPR2thUmZfWUtJX05ueHI5MXk3bDdlMnRET09vOUdTMk9DTE5Cd1hNaDlnOTQ0UFFkTlJrRDY3S1QxbkxOY1FCdXdmYXJkOUZ4MlY4RWxOck04aW1OT3BGVWNnaWh5enFyV2NoOVVBM0s3UmFoOFpDYlJ4RW80emlwYVRUVnFxdVpRZC1CRFN4Q2ZVbkJpaA?oc=5",
@@ -96,6 +108,18 @@
    "summary": "",
    "category": "Politics & Governance",
    "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "597cb654ac92",
+   "title": "WPL PREVIEW: Kayole Starlets battles winless Bungoma Queens",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRk90aFRIOUJxUzcyeW5YRjVMODZOMFVIajBpLXA5TGNXRC1wbl9sc1pmY2thZWw1bHgyV24wMlEyUEFMc0FBTGJmWUtFNFlvbmc0WjJuYVkxb3RBdS0tOWxMUEo2RHk3QjdrakJNb0lKSngxdEIzRVZYWTVtNlZ3Qnhqa2t4LW5mbUVKeElvSnp6WUVPNnhIWDlCbHpndHdOeVRLakZOcG9ZUU1vSHc?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-05T10:59:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-06T00:14:54Z"
   },
   {
    "id": "f2ce3202ed0d",
@@ -168,6 +192,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "e653065fefe7",
+   "title": "Luanda Villa - Kibera Soccer",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVhvY0dzdHNubVMxb25FYWZDWE4yZ0MyZEJNZXVQZ2lTOHBTWm12YjBSVXJTcUk5VkFZbzRtYmdZU05BR1lhWnRUWXdsMll4R01ZUGhfYWFnSEhiSC1ha2k2aEFXU3Z4Q1FQR1Z2OFB1Q3BjWllJcWp3bUc1dmpWc3Q5Zm04R29qa0pHUTRYclJiZFI2dThVRFpiYnJ1eW5kS3c?oc=5",
+   "source": "Flashscore.com",
+   "via": "Google News",
+   "published": "2026-12-05T05:27:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-06T00:14:54Z"
   },
   {
    "id": "e4ad77d3aeb3",
@@ -252,6 +288,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-04T22:36:21Z"
+  },
+  {
+   "id": "1bb7779834e6",
+   "title": "Urubyiruko rusaga 5000 rugiye guhurira mu giterane mpuzamahanga muri Restoration Church",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWVIR0I1S0R1dWN0bmZoaTd4Vlc0V3U2SndHZUJtbUQ2UEJWa1NlSDdIU0h5RW5YUnhJd3JISWNDZ2NfVEJmV0NsZTZSUTZkVVRaWHV2RFI1d2tEOGdtYU0wLU5Pb3phdFVSZWYwbUxlOGx6S3JYeWZkUGlrYmg3MTNMS3BJMWlvNmlraEFlbjdYQkZweExGVnpiU0k1VVByOHZjc19uTQ?oc=5",
+   "source": "IGIHE",
+   "via": "Google News",
+   "published": "2026-12-04T14:34:46Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-06T00:14:54Z"
   },
   {
    "id": "6a4f4957facd",
@@ -432,6 +480,18 @@
    "summary": "",
    "category": "Business & Jobs",
    "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "b60580cc3e5c",
+   "title": "Tribute Wall | Kibra Tesfu Bahta",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHE4Z1pwbnQ3MTFiY3BORDJhamdZbTMtT2hpOENCWnhhVkhLQ05yMEhqNHBzdzhua3JkM0FRUDMxWXZJUHVncFlHRnlIZFR4THRJek1kYkM3dWV4RU9zVl9FY3JsUlhLanc?oc=5",
+   "source": "Restland Funeral Home, Cemetery and Crematory",
+   "via": "Google News",
+   "published": "2026-12-03T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-06T00:14:54Z"
   },
   {
    "id": "95ed730c023a",

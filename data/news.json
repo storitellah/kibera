@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-06T00:14:54Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-06T07:49:41Z",
+ "new_in_last_run": 7,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 46
+   "found": 47
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 46
+   "found": 47
   },
   {
    "name": "Bing News",
@@ -19,9 +19,8 @@
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -61,6 +60,78 @@
   }
  ],
  "items": [
+  {
+   "id": "13b3e2ef441d",
+   "title": "Kenya Railways suspends Limuru train until December 15",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mZ0RXZC1Nc1lsZlp0a2x0MHItVmZFalBsZlFuZ3YxSWNjNWJ4bE5RaXNXZFVJeGlpRUk3MVFaRlM4U29BUUVNTUdMUW5zSy1NNWV3MkVNTWE4ZjlWLUl6S29ON0hUNDlRekcyc0ZQTmZRU1ZyZkRWaTBR?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-06T07:32:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-06T07:49:41Z"
+  },
+  {
+   "id": "3cc480bf926c",
+   "title": "WPL: Shabana, Kibera Soccer, Mathare United and Zetech in Sunday action",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdi1keVl3a0ZDTzZiTVJzVTJQLUI4V1IyNHRvbm14Zk45LS1jaTZ1QTdHT0I0bHhQUjloMml1M3NGcElXaXlCSV85RDN0bURTeDVPQnNjaVk0QmNYOXd5QWY4bDl1NGt4R2VsSG9uU3NrTUtwX1FRTEQxNUtuQ0FDb2NWUldWdkhNWFVsOURqVmxPMzNyMkFYRDdYRmtLOFNEOGlNN21HT2tmZmpCM0tLTndxMDlBTkpKVTRR?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-06T07:25:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-06T07:49:41Z"
+  },
+  {
+   "id": "d2d2fb545a25",
+   "title": "News Comments WPL: Shabana, Kibera Soccer, Mathare United and Zetech in Sunday action",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb0dELTBuTnpiUWsweVVMWGEzeG5YS0hybkZJOWZzRUE3T2xXdTlMNmpnc2NBVkwtT2tjRFg1NjNDTFN5UnN3Z3Bva3B2SGxyMkFnVG1XcjFUWG9hdjd6NklwaHMzLWc3WTl3Sk82VVFhamFrYlUyZHhud2l1SHJzQmZTcTNPcHZ1VUROYWZ1N1lYZEpiZElDTkFvSEItcWV2SU04U3FUZkVrV1hzamp0dzJaZEFwa1pIVWkzYU5mdFI1ZnRlRzJZ?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-06T07:25:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-06T07:49:41Z"
+  },
+  {
+   "id": "4879e26f832d",
+   "title": "Shabana issue update on supporters involved in Murang’a road accident",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUU5V1B3VGdWcWIzNzAtUjBxNXZ1MFBuVGdnVlJOamJfRXpyUUtublBtTXZBMk1DNmJ1bHlvcnFYZzlZWE96THZDSUN3dkxKNFVGT0RqdjVqdEswTGhFSWtwUDdvWVlDTmRpNUtyZXJjUklsTmQzRkdEVXRvREJRX0NheVRlYWIzRlM1ckpTTEVOMmVCX2wyNENBYWFpeGJBdU9kTG9Od0JieTJlYnlMMERzZGdpSjlTZU1z?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-06T07:24:48Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-06T07:49:41Z"
+  },
+  {
+   "id": "689a99b321e0",
+   "title": "NSL: Kabati Youth, Soy United target winning streaks as matchday three concludes",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNndlcTdnRlBfc0p1b05hVENWdDJUMV9LT0l6eWlQeTIzcXM0c2RtX3I2ZGZRRTJFNHZZNkxmOVcwSm5oTjFROWNFV1F0QkRnRGEyTTRjLXZDZWhKalZ3S0Zpa0lxeUI3ZUpFdjZ0X2VCV2ZmdGk2b0U2Q0hkeWEySGg0QXdXcEJsQTRJbWNtS0VrZmZEODNaOEVEdnBfYTIzYWJzMG9lcGM1UUh0RmQ4ZWRNRkdrcEUzS2E4X0xVZHlqR2t6dXRiMg?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-06T06:25:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-06T07:49:41Z"
+  },
+  {
+   "id": "442bd66a1d37",
+   "title": "Mulindi backs Leopards' house-cleaning efforts to deliver derby statement",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEtiQU8xbE9IelJaNXFZS0MwcnlKVFEteWtVTlBqbWV5ZklTeWRvZzlOR3Bmd1R1YjYzUldqd1M3ZGhoeWRrU0Vza29yUlVabmozaU5DN2d5QmFZeS1iRFlPZzJnbWRKTjJpR1ZNVDJqYkpaaHlSeVMzTE1ZTllsZXdvMjFQQ1dRaVdGbjhVZDRkRnhVU2lJeVlYazFUU3BwWmMtUUw4a3FhVXNfNTZZQWJjemxyeXpWQjVtXzBKaw?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-06T05:29:48Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-06T07:49:41Z"
+  },
   {
    "id": "95cf15cf3e2c",
    "title": "News Comments NSL: Kibera Black Stars sink Kariobangi Sharks as MOFA claims historic derby win",
@@ -324,6 +395,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-04T15:02:36Z"
+  },
+  {
+   "id": "6c8269e1a1a7",
+   "title": "5-day forecast: Nairobi to get night showers as western Kenya braces for storms",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFZWeldCcUh2MUdjTzQ5QWNOS3VNRWVuYzdnTkVockh4UExaT2VxX3hiZXBKaWFkdmZ2UnJlQmRZczVKRXVDRE9EeXNCdjcybHVxcVNKWGR6YXJmNXlrRXd5ZkItMGtPVWtkT25HcnNTaDQzN0ttVHhLVU5GN0NuRFNpUVJmVng1a29DWU1FSkhIeXFvMzVUU2MtRzlUOENqakdQdDlzaXZZeERnSHBTSmZvc1o5clMxeUc4ZHhmWDVNbHF0cE85OHZQSkg1UWN6VFE?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-04T05:44:01Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-06T07:49:41Z"
   },
   {
    "id": "79ee6b0ac4e0",

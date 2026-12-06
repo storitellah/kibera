@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-06T07:49:41Z",
+ "generated_at": "2026-12-06T17:58:51Z",
  "new_in_last_run": 7,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 47
+   "found": 48
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 47
+   "found": 48
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 10
+   "found": 12
   },
   {
    "name": "GDELT",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "Capital FM",
@@ -35,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "name": "The Standard",
@@ -60,6 +60,78 @@
   }
  ],
  "items": [
+  {
+   "id": "7bcfef98e80d",
+   "title": "Raila Junior Buses Rival Fans to Historic Mashemeji Derby",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS21QSDJwV0ZydDdUZHBOLWJSWlRvOVhrVnFxMFlVanVXNjZmdXByU0c5ZG1GMVowVjc3R0h1M1hLV3N4X0xtRTdmdGdDY0lKWGZ1SHdfaTdiR0ltUW1sNVNvd1doX3J6cUF3QnRyZ2hnUC1hZl9xbnJvUmlRNE5kUm12WDgwa2JSMmRZMTc1X0M0NTBNdUE?oc=5",
+   "source": "streamlinefeed.co.ke",
+   "via": "Google News",
+   "published": "2026-12-06T15:24:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-06T17:58:51Z"
+  },
+  {
+   "id": "b7a7ebb3dc32",
+   "title": "Raila Odinga Junior gives two buses to derby supporters",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zUTlHcEM4YnRrTmlBMmdOQ3MzbzgyVGx6dG81ODFyeWJHdXY1cWZCZXQzVHBza00wcTZZWV93UUlkZ29oMFVSODV0UXoySGdacFNxXzNXMnhaWUZLbDZTZml0TTFyeHM2Z09USXln?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-06T14:38:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-06T17:58:51Z"
+  },
+  {
+   "id": "82035c30852a",
+   "title": "AFC Leopards vs Gor Mahia: Raila Junior attends Mashemeji Derby in famous neutral split jersey",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWNEUURfa05UZDdySlBoSHdnakRZMVZlaGxTSWVBU1hrM05FamVVVXVaelVoRmNHakhnWWl0UXgxSktYLTRUbVRQZENxdVhVWmhjOWZNU3JMSHdMUldpUGZfb1p5MUV3bC1RN3RoWUd0UFFUSkh2dTNBYlQzTzYyM0M2eXdGcGJud01BUEQtVnc5QzJHNGpyZDk4MHBJOGNjV0MzUVVDNDVlZ0FxYUtjeXJzS2dSQUo3TzVjZEl0WEpudw?oc=5",
+   "source": "K24 Digital",
+   "via": "Google News",
+   "published": "2026-12-06T14:17:42Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-06T17:58:51Z"
+  },
+  {
+   "id": "203bf39fad28",
+   "title": "Mashemeji Derby: Raila Jnr donates 2 buses to Gor, AFC Leopards fans",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV01fR3NDQnNKMzNRSzBTbkUzallwVHZFZGl1Vzc4QldzNG1LRi1oeUZSZWoxUERIX0EwR2FNaFBXb01qQ1NjdDNYTlloejlzSWZHWERrVlZrLXRnYzdZSjNOTmN6X3hQRXFoLXhXVl9wb3diVVc3ajFUNElMbFJ4aWRCTG1uT0dpV2k1NktTU2JiOG12ZDhabXFSSXczT0N1U0RxZzdfb1VTQQ?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-06T13:28:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-06T17:58:51Z"
+  },
+  {
+   "id": "58b19ab66e07",
+   "title": "Raila Junior donates 2 buses to Gor, AFC fans ahead of Mashemeji Derby",
+   "url": "https://www.tuko.co.ke/sports/football/648952-raila-odinga-junior-donates-buses-gor-afc-fans-mashemeji-derby/",
+   "source": "Tuko",
+   "via": "Tuko",
+   "published": "2026-12-06T12:29:55Z",
+   "date_estimated": false,
+   "summary": "Raila Junior donated two buses to ferry fans to Nyayo stadium. He called for peace at the derby and pledged to invest in grassroots football infrastructure in Kibera",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-06T17:58:51Z"
+  },
+  {
+   "id": "2c7df1708f63",
+   "title": "Zetech Sparks vs Kibera Soccer Women FC live score, H2H and lineups",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb19LbDNnbEpmc3JBNGVVREt0S3lUWkxKY3VwTG0zZkdZRjE1MWtjUEliYVI0dEthRlBGZ0xWektKMldTRTFkeHBsdGJDb3RrQUNMUXh5VUEtNWVwMXFkVHh3QUVSVl9YMGV2Mk80NTRlTWxnTm5td20xaDBBQ2o4R2FVb2JlUnFrQndZaTJDdVA?oc=5",
+   "source": "Sofascore",
+   "via": "Google News",
+   "published": "2026-12-06T10:12:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-06T17:58:51Z"
+  },
   {
    "id": "13b3e2ef441d",
    "title": "Kenya Railways suspends Limuru train until December 15",
@@ -239,6 +311,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "7959f02eeab3",
+   "title": "Luanda Villa v KIBERA SOCCER FC | National Super League |...",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2FuNzg4MWF4UGRRc1ZVYU5uSGhUT1hiVkM0enN4WHl1Sk8yRlhtSjhNSUhUTnVsZ0lRaUlpZno1RHdpZkwzWFNyWmxHa0hWaTdaU0QzbkhkQnFqampaQWd6YlFBZHVlcU5PeHF3MjVvZ0NzYVhsZnZ1VUJ1b1hnYndtclMxMXdpWXdTelM2Q2tzcGIwZ3dVMGZn?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-05T06:05:46Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-06T17:58:51Z"
   },
   {
    "id": "57a6dbc3568f",

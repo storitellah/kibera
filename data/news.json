@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-06T17:58:51Z",
- "new_in_last_run": 7,
+ "generated_at": "2026-12-07T00:22:54Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 48
+   "found": 47
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 48
+   "found": 47
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -60,6 +61,18 @@
   }
  ],
  "items": [
+  {
+   "id": "61cf9c64ae85",
+   "title": "Zetech Sparks hand Kibera heavy defeat as Mathare United overcome Gideon Starlets",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHNhWnBXbS10LUw0VzZJMWNCM3V2dDMwRDFqdFZmUDFXdVhDdUZaNlpiR2NCTnVqZjE5a0YwUl9uOU5qajZEdFY5eGZoa3V4WW1qZkl3YkFFa2k2WE1wRVZWMkVEclJHMjBWaEpBM1daRUdWRTNRRkduWmlfalZXdGlMdXFRSmxrYUd6aXdZVndKUWRheHVKQ0lrRTNMTVJtTUNPc3RnR1lZRGllSWNzcDhnN3hwT19QeTJEUHdHdGFTM09RMVA5Z3VLM2o?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-06T18:19:51Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-07T00:22:54Z"
+  },
   {
    "id": "7bcfef98e80d",
    "title": "Raila Junior Buses Rival Fans to Historic Mashemeji Derby",
@@ -203,6 +216,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-06T07:49:41Z"
+  },
+  {
+   "id": "d753ba7de297",
+   "title": "Nzoia United vs Kibera Black Stars",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ndEl6U20xQlY5dDFYTXd4Sk1vYWsxM282WkpUZ1FxdWlUc2dFVzFKR2FLZWZ6cVZ3SXBPTDdicG5EUW1DN1d1QTRTLXZqRHdnMWtVOWs1ZW5Yc0wyTVloUkptN2pkUFkwOVlj?oc=5",
+   "source": "Elbotola",
+   "via": "Google News",
+   "published": "2026-12-05T20:39:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-07T00:22:54Z"
   },
   {
    "id": "95cf15cf3e2c",

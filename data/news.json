@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-07T00:22:54Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-07T13:48:45Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 47
+   "found": 45
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 47
+   "found": 45
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "name": "GDELT",
@@ -36,7 +36,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "The Standard",
@@ -61,6 +61,30 @@
   }
  ],
  "items": [
+  {
+   "id": "4dfb9753ab47",
+   "title": "Fakhir hails Zetech Sparks after emphatic win over Kibera",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkMzMHUzU2FiaWRUV3lIUXZSdlg5NkRvRXhoYS1BNHJkNGhycENYd1ZEQ3dmVWRFN3NxeWxqODJqU1piMnlZc2dxMXFBMzlxaXVQM2pjbUhWbHZBcXl0b2FZZEFsMmU5dVBDOGRnRFRhVUFMT3lzMHJ3UnotYTc2YVFTckg0RjZXLUxtcUVEN2FmLTNxRE5SVUFyX1hyQQ?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-07T12:39:49Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-07T13:48:45Z"
+  },
+  {
+   "id": "01030f667107",
+   "title": "Nzoia Sugar vs Kibera, 09 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzTFhJRE5IV1RDRm1UUVZ5b29iZUlOTnlfekVZWWxFRWZ4TVp1NlFEUXJnNXV2cEZKeWJzd1plaVVXejNwXzdMT3BBX0NieHpDMnJNTm5kUDdCVUVjUV9DLWtQSEo2V0stVEJiZndRQVpzZG5CaUVKWTd5NFk?oc=5",
+   "source": "Footboom",
+   "via": "Google News",
+   "published": "2026-12-07T02:54:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-07T13:48:45Z"
+  },
   {
    "id": "61cf9c64ae85",
    "title": "Zetech Sparks hand Kibera heavy defeat as Mathare United overcome Gideon Starlets",
@@ -230,6 +254,18 @@
    "first_seen": "2026-12-07T00:22:54Z"
   },
   {
+   "id": "a33d050f82b3",
+   "title": "Pochettino bags first Manchester United win in delayed clash against Coventry",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEdPTnlBWFVmOXBiS1J0bFl4SFByS3pqUUZweFA2NDdxei1QanpIRk5FRXNaelVPRkk0eDB6RWZhamxwVFVEbTJFRTYwdDJ1U3BEV0tBQlF0WEFLX2lMZnkwa2JsdHFPMlB1SmR5RFhfaVB1dFRYMlNWY091VzB0OU1jOTNJNnk5aGdVU2JTcWJEOTdCbFBnNnNoQ2FuNzdFTjBONTBtYUJZb01NSk1IVUtFS1NaVjRrSEtUWHJzQjk4NGxh?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-05T19:34:41Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-07T13:48:45Z"
+  },
+  {
    "id": "95cf15cf3e2c",
    "title": "News Comments NSL: Kibera Black Stars sink Kariobangi Sharks as MOFA claims historic derby win",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcTZJT3lPX0FSaExlOVFRRVQ0RC1oV0l3LWtFbkJTSlNIRjBKdVRKQUdmLUkyQTdaZ3c1Z2laZ2xzdjFleXpDNktCNVlqZkVwRWthYVVnLWZRUDZva3IxbzlRU0JfTG9qc0ZhaFFZdGF2T1VJazNYS01sRngwa2xOeFo3eTBNa1hYS0hxQ0hieWs0VEZ3TTJVaHotYVhvUHVKanZIbTZHUWgtS1pNblo1OXo1MHIzd0hkM0dHMGRFR0hxdEdPdDNJdklaWTJpOHdIRDBWUjdB?oc=5",
@@ -324,6 +360,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-05T18:09:51Z"
+  },
+  {
+   "id": "ae1e1ce993cf",
+   "title": "Statistics and Lineups Bungoma Queens 1-0 Kayole Starlets :: Liga Queniana Feminina 2026/27",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXppMGFIb0wzekJ0X05JUlN6bjdidVZxbUI0cy1pNjN3NHBhNmMzX0dzdEpSNlBra3hzZG9ZZEpwWGg1X1R2X09oTUt3ODYyLUp3bi1oQWY1VnhJVHkySHFMMXBQVG9XOGRHTFZPeGxzdmpLczlnYkt0ZzN0aU5hNWUyY1NwTUVqajZfWl82QWY?oc=5",
+   "source": "Playmakerstats",
+   "via": "Google News",
+   "published": "2026-12-05T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-07T13:48:45Z"
   },
   {
    "id": "6b9ac196198b",
@@ -768,6 +816,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-04T04:32:37Z"
+  },
+  {
+   "id": "e90d20048e8c",
+   "title": "Iraola hopes new routine boosts Liverpool's home form",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZneVlRNUNDaEtCb01BUDlNYWRHS3VZOUtMZk04WWlWcGZGb2FBbFZ2M3lKREx0MllaSDRIV1l5Vkk3cGxicm0wQ0tHVmlzY19ZXzlUTTZZaXI4T3dBck1wR3dSU3MtWXE1NjVkcW4zbWJRVTJaSzRweWlLR0NtdWYxRVJZYWh1UkZadTItbTdITTNV?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-01T20:35:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-07T13:48:45Z"
   },
   {
    "id": "948d95a63fc6",

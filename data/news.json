@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-08T04:28:21Z",
- "new_in_last_run": 7,
+ "generated_at": "2026-12-08T18:45:04Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 44
+   "found": 45
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 44
+   "found": 45
   },
   {
    "name": "Bing News",
@@ -35,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "The Standard",
@@ -54,12 +54,71 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
+  {
+   "id": "893e864a2da0",
+   "title": "FC Talanta vs Kibera Black Stars",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12WXhvQmdZZ3piZlBpNlBobXI4WHhVZmNLTldzNnI2M21TZHNXN2N1YjBtWE5PSHdWVXdnMmZkaTF4ZkdoMXl6bmhNalhvRDNuWTZ5R1NJNmw4MzJscTN3QjFfUGkxZVM4VGIw?oc=5",
+   "source": "Elbotola",
+   "via": "Google News",
+   "published": "2026-12-08T10:07:47Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-08T18:45:04Z"
+  },
+  {
+   "id": "d96ce6460b99",
+   "title": "Kibera residents raise alarm over police impersonation, alleged collusion with goons",
+   "url": "https://www.msn.com/en-xl/africa/top-stories/kibera-residents-raise-alarm-over-police-impersonation-alleged-collusion-with-goons/ar-AA2j6JAY",
+   "source": "Capital FM Africa",
+   "via": "Google News",
+   "published": "2026-12-08T09:57:56Z",
+   "date_estimated": false,
+   "summary": "Residents of Kibera have raised concerns over alleged police impersonation, intimidation and collusion between some law enforcement officers and criminal gangs, calling for investigations into abuses ...",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-08T18:45:04Z"
+  },
+  {
+   "id": "39a36619989a",
+   "title": "CFK Africa Releases TIFA Poll: Nine in Ten Kenyans Proud of Their Country, Say Everyday Courage Will Shape its Future",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSkRZSW9DZXY4cXpsSWdJNkpOaUFYbmFTcUtsVGpGVnNYTWt0MGN1WTdfU012U0EzdnRmWU40eHFLNkY5dWhuZllXUzRwQThDeGNpd2YzWjhrNzVJVEJ0T1lPNVhxbUFtN29HWXBIWUcxTENUWk5DZmt3ekJadktieERadzRSV2g5cGp0UnBDcEY0cjZvcmRiOXVMaktZMEktQWd4VHo4Z1VVeU93dzBMU2Y1eGItNEhzUUNOeGJPd3p5Q25ORGdNMUF5NVlVWjlteEVZYTZ4WG41M1lEcFdhZWJzaHVJQ0ViMUZvZ3JsTmFFWVBFR29DYXVvX184T0dsTVlR?oc=5",
+   "source": "PR Newswire UK",
+   "via": "Google News",
+   "published": "2026-12-08T07:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-08T18:45:04Z"
+  },
+  {
+   "id": "1a5b88501dba",
+   "title": "Talanta FC vs Kibera, 13 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HT1FZazROV2g3bmxSMG5sd1VaVVFJY0hPT1VkR213MnAtYTAyX0VfdjRnMUdMaFNDSGVydlA5d1ZyUkR2MmczbE5LalgtcV80cS05Z29tVTdfT0IySHVjRFFqQ2RLSDVBUHBleWZLVDhlbGNMY1ZtSW90VQ?oc=5",
+   "source": "Footboom",
+   "via": "Google News",
+   "published": "2026-12-08T00:43:57Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-08T18:45:04Z"
+  },
+  {
+   "id": "60d5e8592354",
+   "title": "Court orders mental tests for police officers accused of killing lawyer Kyalo Mbobu",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZXJ1eDBaRGJ0bnc4ZmQtVkc3c1RPYzBVSFJvUlJZTURrSjlETTJNZTk0OXBJSFNTS2VVV3U1RllnU1loVm1FTkUtWkVfYTdjRUZCSEY2R2N6dm5Ieno1ZDhFVm1KYWlHTTJVdkllLTJ6SXdQcEdXYjZMOVhCWWNQbzFuQ3lTbDAzWHZ5SjctSU1mZEJFcnNaYnQxamRQV3pQeTJrVjhhMjVHOVNqcTdCaVdWckJ6dmE3Y0J3Z1VsZklwYjVNV2g1ajhMUW0wem44RWFTZ2t1MWJvRDJWV1M2OFJxZTczODl5YXR1YXFBZDl3QkU?oc=5",
+   "source": "www.standardmedia.co.ke",
+   "via": "Google News",
+   "published": "2026-12-07T21:44:19Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-08T18:45:04Z"
+  },
   {
    "id": "6976467b5be1",
    "title": "Philip Aroko: Kibra MP aspirant registers his own party ahead of 2027 General Election",

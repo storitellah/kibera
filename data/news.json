@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-07T13:48:45Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-08T04:28:21Z",
+ "new_in_last_run": 7,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 45
+   "found": 44
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 45
+   "found": 44
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Capital FM",
@@ -36,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "name": "The Standard",
@@ -62,6 +61,30 @@
  ],
  "items": [
   {
+   "id": "6976467b5be1",
+   "title": "Philip Aroko: Kibra MP aspirant registers his own party ahead of 2027 General Election",
+   "url": "https://www.tuko.co.ke/politics/649064-philip-aroko-kibra-mp-aspirant-registers-party-2027-general-election/",
+   "source": "Tuko",
+   "via": "Tuko",
+   "published": "2026-12-07T17:07:12Z",
+   "date_estimated": false,
+   "summary": "Philip Aroko received the Goodlife Party certificate in Nairobi, paving the way for his Kibra MP bid under his own banner in the 2027 General Election race.",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-08T04:28:21Z"
+  },
+  {
+   "id": "397d6ebb06c0",
+   "title": "\"Welcome home\": Kibra MP aspirant registers own party, invites all 2027 hopefuls",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGMzRUQ2aVVyRC16OE9BRjFWQUotSEFRdEk4LWJ5bnpLVk9PWFJ5S2FiVV9tOEZrUU45ZXJvSGlsRE1wbE9CWGxzQlAwcUdxVkNCUU9seEE2TGdhNFNuWEJ5RXhZNWlhdVZmbjBhSWF2Z2FlUktSOWx1NDZFMDlUNHg5RzV0aUwwdXRwa1cxUjVXT20yc2MtakF6a3pudWVQVUV3d2JCQ0FldlZO?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-07T17:07:12Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-08T04:28:21Z"
+  },
+  {
    "id": "4dfb9753ab47",
    "title": "Fakhir hails Zetech Sparks after emphatic win over Kibera",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkMzMHUzU2FiaWRUV3lIUXZSdlg5NkRvRXhoYS1BNHJkNGhycENYd1ZEQ3dmVWRFN3NxeWxqODJqU1piMnlZc2dxMXFBMzlxaXVQM2pjbUhWbHZBcXl0b2FZZEFsMmU5dVBDOGRnRFRhVUFMT3lzMHJ3UnotYTc2YVFTckg0RjZXLUxtcUVEN2FmLTNxRE5SVUFyX1hyQQ?oc=5",
@@ -72,6 +95,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-07T13:48:45Z"
+  },
+  {
+   "id": "578e849a7a03",
+   "title": "Gor Mahia beat AFC Leopards 1-0 in 100th Mashemeji Derby",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UbVZFeEMycGZtdG1ibDZBNkgwREw2ZHhMemFDTUJHUE1MelgxVkI1dzlCZzR6dkFVT2o0d3NxMUdDWVBDVndvUGt3ajQ0UV9rbnFhR3FIZ0liWGtmSUtxaUxFZ2RPMF9fa1FBYg?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-07T06:23:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-08T04:28:21Z"
   },
   {
    "id": "01030f667107",
@@ -266,6 +301,18 @@
    "first_seen": "2026-12-07T13:48:45Z"
   },
   {
+   "id": "ff471bf8f623",
+   "title": "Man Utd end wait for Premier League win after fan protest delays kick-off",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2R0QlB5WUsyQkhxWTBZeURrOFBkNFhKbmxPSFNRdkVkdWhWZ1pJMXZRTnlrY2ZaVFRlM0ZpWXl4dUtrbU9iQUhvZnp6bmk0dGdWaHJ0RDlCT2ItZUVfaTN3MmFsMTdlZHczX2FNa1Z6OGRrZTBYb2ZLT2xMaWZ5Wktfdm4xV3ZQTW9POEhaVlRyWXJFVGxWY3FUOG8yUkt6RFliOXJIREEyX3NSQk5pWDN6SQ?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-05T19:11:40Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-08T04:28:21Z"
+  },
+  {
    "id": "95cf15cf3e2c",
    "title": "News Comments NSL: Kibera Black Stars sink Kariobangi Sharks as MOFA claims historic derby win",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcTZJT3lPX0FSaExlOVFRRVQ0RC1oV0l3LWtFbkJTSlNIRjBKdVRKQUdmLUkyQTdaZ3c1Z2laZ2xzdjFleXpDNktCNVlqZkVwRWthYVVnLWZRUDZva3IxbzlRU0JfTG9qc0ZhaFFZdGF2T1VJazNYS01sRngwa2xOeFo3eTBNa1hYS0hxQ0hieWs0VEZ3TTJVaHotYVhvUHVKanZIbTZHUWgtS1pNblo1OXo1MHIzd0hkM0dHMGRFR0hxdEdPdDNJdklaWTJpOHdIRDBWUjdB?oc=5",
@@ -458,6 +505,18 @@
    "first_seen": "2026-12-05T18:09:51Z"
   },
   {
+   "id": "5e065a676a2e",
+   "title": "Kenya Railways Announces Suspension Of Nairobi-Limuru Commuter Train For 11 Days",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sRUhPeTNhSkNXOVdrMTJBZmJHTzJqN0dNNUNxZkRtMnJuT0xyN0dCOGNKUkZwOGZmcmpnQ24zX1FlSk14d3A3Vm95eFAxUHhXbWpObDJJTm5CajNKNy1BdmlQQlo1dTRaTVNYRC01SEtqQUtpck1OWmNOR1hUSkU?oc=5",
+   "source": "The Kenya Times",
+   "via": "Google News",
+   "published": "2026-12-05T04:46:02Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-08T04:28:21Z"
+  },
+  {
    "id": "4fa62fbe1873",
    "title": "Kenya Railways suspends Limuru commuter train over Nairobi–Kibera–Talanta maintenance works",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalQyMzM5NTNkc2RybUpHbW5WV0NHZW5oc2VsWXF6RUdzMFV1NDl6eXhmLU9uQkZaYnFxVm9lelU4X042QmQyRGtMZHRqLVJ1c3VMUF9nUmNfXy1ZbkdiZ0IzNXpIeW1Ua09YMGVFRjNkeGZNR0g4Z2JMS2xLVkZxeTZMU3l4WloxSGJrV0NGSWlPeWVvem92TUcxdHRSUlFyZGM3cEwzNkxfUzlMX0dWS181VUlLM3pldERBMFQxZ0VnUQ?oc=5",
@@ -492,6 +551,18 @@
    "summary": "Kibera Black Stars coach Idd Badi has backed veteran striker Jesse Were to spearhead the club’s promotion push to the SportPesa League, banking on his experience and goal-scoring pedigree to finally ...",
    "category": "Sports",
    "first_seen": "2026-12-05T08:01:09Z"
+  },
+  {
+   "id": "9a47518dd7b9",
+   "title": "Haaland can teach Man City teammates 'how to win': Maresca",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFB0SG90QWdndDMtTzBtTTgyWW5qVVBQVjVIbWcxOE1ZTGVOY3Y2ZnhPaTJZMmJid3dFUVE2VXFkcnpDMzFZN0tKV3FWNU9tN2NJcGp2S19ubWVtUGlURXFKQk53bHdnWDdOLXNRUGJrR0djMEVyZXVDQktib01PUXgwcV9nOXZ2RGN4aHQzQWhXTFNmMUJYY0J2cw?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-04T18:44:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Housing & Land",
+   "first_seen": "2026-12-08T04:28:21Z"
   },
   {
    "id": "17ccdbfe02b0",
@@ -540,6 +611,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-04T22:36:21Z"
+  },
+  {
+   "id": "51c5e3658baf",
+   "title": "Liverpool captain Van Dijk hopes for more from Barcola",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdS1GbGs2LUp4M2VOeFpvcTlHM3ZVdkcwT1FTU1dSV2kxRVlCNDVmMFdCeDY1VV9TeXJuRlNjQWwyY3JhUTRqU0ZranJveGlmbnhiRVVZNklyal9JaGxpcWlfOE9mRVI4UEQwOTEtbk9HX3Q4TGpMSlZCTGZJdm9VQUZ1dkJTZ2tsMDZxWWlFMElqOHBsZmQ5Sk9n?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-04T07:21:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-08T04:28:21Z"
   },
   {
    "id": "b7501942cb44",

@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-09T05:55:18Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-09T21:20:50Z",
+ "new_in_last_run": 12,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 45
+   "found": 49
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 45
+   "found": 49
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 10
   },
   {
    "name": "GDELT",
@@ -45,13 +45,15 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "name": "Ghetto Radio",
@@ -60,6 +62,126 @@
   }
  ],
  "items": [
+  {
+   "id": "47afecc5904f",
+   "title": "Kibera Soccer vs Equity Bank - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BUmY1Rjc5TGZBOWx3MjExM01ST0NKQjBrRXdlSlJYVVIwZW9jOWswbWVEQnNocHZuN1o2WG41SV9LQTF5N1pzUm9vekg0dTVZdGhJdk5OMXNmM3ZMeDRoYUZSWjBhSkpQb0VkY0E1b3M0cDE4OHV3MkNB?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-09T16:35:50Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "24941f2cd92a",
+   "title": "EGILSON, Kibra - Kelowna Obituaries",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wVzlONTF6Nlp5NXVhd3VxX1Vqa3RfUHNjMGNjZkhYY1dZaFM3ZzFVWDNKd2VIeHVjVXN4S3BlaEN4T2VKVUVaZHZZejhaT1pVQjlqaEhIZENRQ3FBSXpuQUtlcWNVTDM1RWVR?oc=5",
+   "source": "Castanet",
+   "via": "Google News",
+   "published": "2026-12-09T16:22:40Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "68025c0366d2",
+   "title": "NPS announces last-minute changes to police recruitment venues in Nairobi, Tharaka-Nithi counties",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXhQTEE1aUZwUGlBVUtHUGU0WlJLMVdiZ3o1N1dnbzRPM0VaWG1xNVhRcG16WTBDWXhfNXZDTmlLSFpxY0dicmVKaGlsaGd0aWlxWnc5amxJWFNPN2JIcUNLelpsMHJwSHZ4RlpNTEpoZzNHNHFfeGx5aFRvTDViTW1lZ1FhRFZTazQ2WFYycm9OLWVhRzljN3lBQlVmMTE0Z0hLLVJHZVR5cE1QTFlkcTVXbTdhVk9BYUJZaVNic1NJQ3FBR3o5YVBNNlVMaENLSHRF?oc=5",
+   "source": "The Eastleigh Voice",
+   "via": "Google News",
+   "published": "2026-12-09T16:20:20Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "7c32a952058f",
+   "title": "NSL WRAP: Sharks reclaim league summit as Nzoia, Sofapaka pick points in midweek action",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNEw2TkRVVmJ4VGl1U1VmanVUR3hUWUpHaGUxamZxdmExcW5TNUY5WXZ5LWlfWVE2SjU0T0lJc0dpSG9FZk9XblcyTEI1QU9VOTZXTXBIOHdUTXkxUEJ4NzNQTkV6M1VZSERGbi1NUklLeUpiTVNudzJfZFZrN1cyNEdTZElrbG5WVGdKcXR2a1pIVFk4dzA1ZlYxblkyajFadHFXWm95ckdvcEFnRHlvVDJ6YWl2UUJUQmpGVFhsSllkZ1FiclFoX0NNYlNCVFliZUE?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-09T15:17:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "d583265604b2",
+   "title": "Spitfire FC - Kisumu All-Stars",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZG5sbXRiXzdlN01SN0NsbVl2bHM5NWs5bE9oV1lGYjd1cnZENDZscFRVbWR1RngtMXFxVEplN0N0X3ZDaG5GY0Y1WTRyQm5DUG5CTUZhbGkxOEVTc2xlOHVYODdQdkhLVzczZWpwdm4xVlVSMF94YW0yeFQyNW1TX3haWWZWYld1N2pyVnRFZVlvdzg?oc=5",
+   "source": "Flashscore.com",
+   "via": "Google News",
+   "published": "2026-12-09T13:41:02Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "8f6fa5248682",
+   "title": "Kariobangi Sharks vs BB FC » Best Odds and Stats (09/12)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMLWZodkJHZHBHN3pNeGZCX2Z4ekFHaGNjVDZ6TjBQNU1WV3VDYTdOZlE4dHlIVFBPRXpTVjBLcGlYLXpRNDZnWnM1SVJCVjNNOHBCVEdEVUVTbmc0aGJIaFNrQkJUV19kLTRj?oc=5",
+   "source": "Odds Scanner",
+   "via": "Google News",
+   "published": "2026-12-09T13:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "f5f89d41aacb",
+   "title": "Kiminini Combined vs MOFA » Best Odds and Stats (09/12)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91NXhEdXU1MTFhZW9SeTZDdzJJTWhobklUdHFkNmloU0R2bml6cF9RRXEwbVhlOUVQckcxTEZhc2pmbnNYeE5Za2RFcFp3NDV5RElqQ3BSVGhrZGZpSEdKNVJpaHF1WHBhdHc?oc=5",
+   "source": "Odds Scanner",
+   "via": "Google News",
+   "published": "2026-12-09T13:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "264b875e6b5c",
+   "title": "Nairobi Water To Ration Water Across Eight Regions From December 9",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON1U5bi11V3MxWFlnOTlubkJGN21Ma3lkcGV2cFl1UXF1MVA2aTFSNEY1djNTbEw3U1FhQjR5VHRJUGhJTy0wcHloTFZtQ2VPNkJISkRNR3hrRUNjZGF3cmFQRHBSMi1iak5DWENPS2hqUi1xYnVCWWJrc2dVZXNYM0lNck1VcmNXQ01KWTJON2R2Zkc4OTZJ?oc=5",
+   "source": "Ghafla!",
+   "via": "Google News",
+   "published": "2026-12-09T08:11:13Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "cfacdaf1bdd6",
+   "title": "News Comments Harambee Stars forward's goal advances Jordanian side to Asian Champions League round of 16",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYVFGcTIxOEVsMXZkTDVnMFRzQkNTclowUEdPTkhtS1AtdzFQYUxBRjZ0UVNmZnpoNVFfZzFUU1BFclNaTXZSeVBtUGttNjNnZUZ2a2pqLTQzSHVZZzFRMUpvZFVfUG5zdzNydUFBSC1XcXhRLU5QS042LXVlNjhhS1MwdVlvRnlIcTB2VWxPaGVWdEJ5V3Z4WC1ROFI1RUZEQmd3b1ExNC1XYlVLeVUyRU0zamZ4ZXVYTEhkMWVxcktPaTVDQzBWdTRTMVRYN25oRmw5LVRmX296WmVaV1FTRDhiTWw?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-09T07:20:29Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
+   "id": "caa7ba5dc270",
+   "title": "Nzoia Sugar vs Kibera Black Stars headline 4 Wednesday NSL fixtures",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHR6ZDdYbXhNakF3SVpjQS1QUHA3TlppWWFEZ2tyVnZaLUNrSTZyZXplZ2NwalNKLU5yTkxxYUI2dm80dmZiNWFObTZvZ1B0SnI2bmJhV0MwNDNrU3AyMFNzWlhtdTFUZWFCa255SDA5aFh4bDFYVXExLVRQSUtZQ1lYZFZfNEdqMGhkVjRySV9tUTFHTHV1M1BQVHVvYXcyYWZFS0FPdG5PQzNiV2JLdGJwZ3hDWUFaTGc?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-09T06:59:58Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
   {
    "id": "893e864a2da0",
    "title": "FC Talanta vs Kibera Black Stars",
@@ -193,6 +315,18 @@
    "first_seen": "2026-12-07T13:48:45Z"
   },
   {
+   "id": "33855886ec5b",
+   "title": "Gabriel salvages derby point but Arsenal stumble again in title race",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEJWMFlwcG9wUnlMeHJjZEcxNEZhUkR3RHQ0V2JFdVkyaEYteGk1WXZBOVZIdGFsaUZRNkJTQUpZcURfMlBmMFY0cXZYanY0dFhnZDFKVnhzWGx0aDZ4RmZkZXJ5RjhUQkVoZ1VfbHZfQTdhMm92a2hoRmdzSTFzUENhbHpUTkdEWjFIWFNGWFNySkt3MWNKaUt0a0RfZ0NqNUR2bDhxaEJhNTdm?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-06T18:31:42Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-09T21:20:50Z"
+  },
+  {
    "id": "61cf9c64ae85",
    "title": "Zetech Sparks hand Kibera heavy defeat as Mathare United overcome Gideon Starlets",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHNhWnBXbS10LUw0VzZJMWNCM3V2dDMwRDFqdFZmUDFXdVhDdUZaNlpiR2NCTnVqZjE5a0YwUl9uOU5qajZEdFY5eGZoa3V4WW1qZkl3YkFFa2k2WE1wRVZWMkVEclJHMjBWaEpBM1daRUdWRTNRRkduWmlfalZXdGlMdXFRSmxrYUd6aXdZVndKUWRheHVKQ0lrRTNMTVJtTUNPc3RnR1lZRGllSWNzcDhnN3hwT19QeTJEUHdHdGFTM09RMVA5Z3VLM2o?oc=5",
@@ -215,6 +349,18 @@
    "summary": "",
    "category": "Politics & Governance",
    "first_seen": "2026-12-06T17:58:51Z"
+  },
+  {
+   "id": "8e2f652cc27b",
+   "title": "Barcelona's Pedri out of Man City Champions League clash",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzhPekhuV3p5OWV2UmNsTm9vODRoNVZubnVWQURBWXM0Xy1OS1Y4T3RNR1VWZzF2bG1SZDByVWZEbW1BbWU2aDdTUGxTVHljY1pLVjZnSFZ0UTZlMlAzdUtoWktqdjBiMDZ5RkRoQUdjTnRISmNYWEJGMTFuWmN2T19OMzdCYlN4bDFseGlsaWJkVEtRa2duRXFVcw?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-06T14:54:37Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-09T21:20:50Z"
   },
   {
    "id": "b7a7ebb3dc32",

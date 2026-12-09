@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T18:45:04Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-09T05:55:18Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -94,6 +95,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-08T18:45:04Z"
+  },
+  {
+   "id": "098f47457d1f",
+   "title": "Nairobi Water Announces New Rationing Schedule Affecting Several City Estates",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVdLTWx0c1dwODVpY0VfWndfbF9aVWwzMm9kQXdmc29LVEdOOGtnQV9tZ2pIUHZuYzZVelEyaUhHRkVMdlZzblNhNDdNamdGVXZKc0RoeUZ6TWJxMEY3MTJmY1BwbS1xMmQyYWNYcktvMUJsREtzV0M0WFlsc1hvZ2ZIbDZ1RlYtZU5JWGNBVTRfWVF2MEU0TG16LV9qSHJwRmxzNk4wb1haMG12QTJRMjJJVE4?oc=5",
+   "source": "Kenyans.co.ke",
+   "via": "Google News",
+   "published": "2026-12-08T06:25:10Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-09T05:55:18Z"
   },
   {
    "id": "1a5b88501dba",

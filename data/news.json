@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-09T21:20:50Z",
- "new_in_last_run": 12,
+ "generated_at": "2026-12-10T14:35:43Z",
+ "new_in_last_run": 8,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 49
+   "found": 44
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 49
+   "found": 44
   },
   {
    "name": "Bing News",
@@ -53,7 +53,7 @@
    "name": "KBC",
    "ok": false,
    "found": 0,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "name": "Ghetto Radio",
@@ -62,6 +62,78 @@
   }
  ],
  "items": [
+  {
+   "id": "42239cd55fd1",
+   "title": "Kibera part of 4 fan zones to be set up in Nairobi during Bayern Munich vs Ajax clash",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaTNKaTZyNzFzVEs4N3VpWHFvczdvb1ZOSGJXRXROOHU1aVdOVFZQV3dfN0NxblY1ZjJrRFVHQUNFTWNwbk1FaHVQMnc4TWFfalJUOURMUHlid3dSTjVHUjZMRXJxTnBjMUVmUTFtWDBmeEx6R0NqYmxSY0U5U2lVWDIxd0tydUJ2WXVqZDJSbTlUYVc4TDJhNFhrdGtmZVFsMFBrRnFITHBQOWVOM1JGMFFiODVYNUFZWXY0cU1YMGhNWW5CYlFqclltSjBQNzZ3NGc?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-10T14:30:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "ec5a67111999",
+   "title": "Njeru Says Kenya's Problems Require New Leaders at All Levels",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSS1va2o4bjFQaHpubVBqY1pXZDN1cjNFTnN5X3JVbk9LYWVUTFZJOVYxMzc3Qmhld2xTUTVFYkhIM1dZRWhMUFVERXhwV1k1ZEFURmI0U3l1bkljdVNsOEtMcVNSS1JZS1FNTkdSSjdmWUt3b1NkSkw0cnNSREg0ZDZiOF9nc3hONC1fclZnNGRhZ1Fk?oc=5",
+   "source": "Dawan Africa",
+   "via": "Google News",
+   "published": "2026-12-10T14:28:13Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "ef9f02492805",
+   "title": "Kibera Soccer vs Equity live score, H2H and lineups",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zeEEyTHNyZ0lXNjkxaHJ6OU5mUmFqOWF4b210YzVuMldnZmFVclMzZUdHRHZLNGVNVnQ4bWJ0MG8ySzg5RzNRZ2tFUXdYTkRmUHh2dllLbTR2eVBCNXZfRmV3dnNtcnltWGFEeWlqemJUdkV0eVRtRkVwbw?oc=5",
+   "source": "Sofascore",
+   "via": "Google News",
+   "published": "2026-12-10T10:06:32Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "c88286d518c7",
+   "title": "National Police Service Announces Changes to Multiple 2026 Recruitment Venues",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0o3dW5RV2d1dTktd1o0VWpPckVtX2ZDWXE3aDFuSGdmemRvaC03aVVaeVFXU1RHOUd6NnpqeWhlVG4tVGhVSWM1aWJaamtzMklrR1hkUW5xbnBlMFlJSUtteVlXV0dKQ29LYTN1VnZiblQ3dDd1V19MQzlKdUNhYTJsZGI0VkJ5UGxPMGZ6T3B6Wld5ZFdwYjdTZFFkeEQ2TDg1ODBpRkFtZ0RLc2ZoN0tkc1BZV2M?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-10T07:55:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "7dc104b8876c",
+   "title": "NSL: Soy, Equity FC eye summit as round four concludes",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEpkNUdpRVdOaHpnWS1ZbzM4dkJkeGhhSjk4VHJOWlBlazU0ZlAzczkzdm9KMlFVNFhNNm5DR251anBwRS1VVUZWQUZPOVg3SWNNZlZNM2EzVm96R3hEcmt1cEFXcVMzVHNQb3phVW1ZTXQ1a1hYbmo3cXFWQXVKVkpXZGN0Nm9Ga2FRWWdzSXQ1X0p2bVhDaXhfeFJSOWRndVZrbDh3?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-10T06:31:57Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "be02bebfc5cc",
+   "title": "NPS Announces New Venues for Police Recruitment in Nairobi, Tharaka-Nithi",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMW9KWVV2aTlUODd5eGo2TzhkWFBDbnRkMWloa0hGYi1nR1djRU4xMlU0Q3VfVGtLSG03OXRDdmxZNWxOaHNJblZieHg4TGVDVVJwckZpU243N3plSXV1Y1haWUdvbU5tMWJWSldvRm9CUUswVWxuM2c0cmRUdWtvYzRQUzExTDhjQ1FhUlJ2V1ZBcXNMMlpuYnVtSGE5aGZ1c2JMdGJnLVluam5ORjhESloxckFRbzQ?oc=5",
+   "source": "Nairobi Leo",
+   "via": "Google News",
+   "published": "2026-12-10T04:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
   {
    "id": "47afecc5904f",
    "title": "Kibera Soccer vs Equity Bank - Watch Online for Free",
@@ -183,6 +255,18 @@
    "first_seen": "2026-12-09T21:20:50Z"
   },
   {
+   "id": "d6a58abd992e",
+   "title": "Kibera Black Stars vs Soy United",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUVAtNzZyTEtxMjBySEl3ZTZvbEQ2MnRvOHpLalhnb1ZfajhSVFJTcDRsTzdyb1FuR0R0c2lsTEhmc3pSZW1hY1pMWVlKTVZxTktUX1RLdkFFTEZMTlRFNGtHUEZCMGR6QkYzRg?oc=5",
+   "source": "Elbotola",
+   "via": "Google News",
+   "published": "2026-12-09T05:57:32Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
    "id": "893e864a2da0",
    "title": "FC Talanta vs Kibera Black Stars",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12WXhvQmdZZ3piZlBpNlBobXI4WHhVZmNLTldzNnI2M21TZHNXN2N1YjBtWE5PSHdWVXdnMmZkaTF4ZkdoMXl6bmhNalhvRDNuWTZ5R1NJNmw4MzJscTN3QjFfUGkxZVM4VGIw?oc=5",
@@ -289,6 +373,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-07T13:48:45Z"
+  },
+  {
+   "id": "f07ad4b9cb60",
+   "title": "Meet Commencement speaker Rye Barcott",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCTmQwaDVPQ1g2MjhlcWV6LUlEMi1Cek50eEFsenZpdkg5TFl5RmItcXZuVXlfOG5nLW40cmJkUlU0SnNmaThvTjVVaWRwa25maVpWNlNxem5hNDNvdzZmTTBkQmdpUQ?oc=5",
+   "source": "The University of North Carolina at Chapel Hill",
+   "via": "Google News",
+   "published": "2026-12-07T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-10T14:35:43Z"
   },
   {
    "id": "578e849a7a03",

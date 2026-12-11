@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-10T14:35:43Z",
- "new_in_last_run": 8,
+ "generated_at": "2026-12-11T07:40:44Z",
+ "new_in_last_run": 4,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 44
+   "found": 38
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 44
+   "found": 38
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 10
+   "found": 11
   },
   {
    "name": "GDELT",
@@ -45,15 +45,13 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
-   "ok": false,
-   "found": 0,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Ghetto Radio",
@@ -62,6 +60,54 @@
   }
  ],
  "items": [
+  {
+   "id": "05415efb9d56",
+   "title": "Government plans Bayern-Ajax fan zones across Kenya",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wTFRxMmp1ZGRGOEFtYmRMTVlJX1plcWR1aE8wcE1uVi16TzAxcDFFQmVCU2xGX0dWRUxiVmRMSFhKcVpmdlY1a19MSnBFSElPd3NyNHBhVWcyaG9lcDVENVVuYUNXLXRpNmZz?oc=5",
+   "source": "5050 Markets Kenya",
+   "via": "Google News",
+   "published": "2026-12-11T02:07:47Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-11T07:40:44Z"
+  },
+  {
+   "id": "7520a2df3f41",
+   "title": "Police shift recruitment venues in four counties before 2026 intake",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XdHdEVTVVMkMwV3BhVTdtRUdPamdBa2lvVkxUcV9INFhRelNHWWdlNVg2Q08yMUhkVEU5R2RldlJEdmFFUDlMa3pDaFRlWXdqaS16TnRnbkJZYUJnR3p6MlBJTVQ5NzdYNnlKRW9Ha2ticVpYM19R?oc=5",
+   "source": "5050 Markets Kenya",
+   "via": "Google News",
+   "published": "2026-12-10T21:27:03Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-11T07:40:44Z"
+  },
+  {
+   "id": "1043f2b23a4e",
+   "title": "Ndakaini falls to 47.5pc as Nairobi rations water",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IbEotdnpUYmd0M1hDNEVhbDl3T0t6TDRzY0lRTERvREVQbkQtZkRtZm00cUpkVEs4WWdUZ1RFNWswOE5OaGlDOGFTMEJHZExub1YycE1VZU1JS2JmX1YteHRQY09jcVZiVFIwWHlZYklqaW8?oc=5",
+   "source": "5050 Markets Kenya",
+   "via": "Google News",
+   "published": "2026-12-10T21:25:04Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-11T07:40:44Z"
+  },
+  {
+   "id": "eb2812e4afd1",
+   "title": "\"I don't have tribalism\": Junior calls for a joined-up Kibra plan amid MP bid",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXZTQTUxX19wQU9NTl84YmZOdEhTQTZUeWlpSS1QY3pUaUNXSWYtS2FQMlRNbDMzN0xLaGo3STU5di1IOUdDeTV1amxVTHdTWVNieE04WE5FMlRHWVRzWk04RlNYTEFnOEVLX1Q2UkprOWNqZHROSHgtV3Uxc3BsaHFISDZIc0xvMWRacmVsZnY3TmZ1WEZEYlo0SnltbU5CU2lsY2t5WkZBVE90SmNCMEFrb2RUUWFF?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-10T15:52:07Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-11T07:40:44Z"
+  },
   {
    "id": "42239cd55fd1",
    "title": "Kibera part of 4 fan zones to be set up in Nairobi during Bayern Munich vs Ajax clash",

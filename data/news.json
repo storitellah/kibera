@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-12T02:36:21Z",
- "new_in_last_run": 6,
+ "generated_at": "2026-12-12T18:32:14Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 39
+   "found": 38
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 39
+   "found": 38
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 10
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Capital FM",
@@ -36,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "The Standard",
@@ -45,9 +44,8 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
@@ -61,6 +59,54 @@
   }
  ],
  "items": [
+  {
+   "id": "e20a2d8e676e",
+   "title": "Nairobi water rationing: Estates at risk as typhoid and cholera fears grow",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTA1NjV0ODk4Y3FJblRzaVJWaXhKYm9xM2RORzlSb3NGUkZObG5jTzExdWVrWXh5WWhIZFg3bVRoRUszSnpsTU9tNFVZWVVvY29QUlVEeUJWcE8zZ2JUZHhVcEQ0dnNvaERGbXFDWnVRbXFlU3JwcDBuV2w3UFlwMzJmUmRCeDVSQ2NhTWctNjVpX2R2X2tUU1RDM1BVVnJGRUhwNHVrTjU0Zw?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-12T11:14:30Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-12-12T18:32:14Z"
+  },
+  {
+   "id": "cbd75af6b759",
+   "title": "Kenyan teacher inspires young people with kung fu",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFY3R2VjhsTG4wX2RGNGs4elRMMFduaER0NVhXV21DTWtQN1BNbzRRVWRmcHo5VTlLWGJhWDFjckx0XzYwT3FtOTB2bkNMdm93M2sxSnlwbkMwWXc5Zmx4SHBQRFVldWN2REdidEp6bm9BTk5rQUVuTVEwLVVwUQ?oc=5",
+   "source": "China Daily",
+   "via": "Google News",
+   "published": "2026-12-12T09:03:21Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Education",
+   "first_seen": "2026-12-12T18:32:14Z"
+  },
+  {
+   "id": "6bf96b83ce90",
+   "title": "Mombasa businessman loses Ksh. 22.9 million in fake currency exchange deal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclFURjJXd2oyZll1Y2hKQWtjWVpBMkZyU0t3M1BCQnJSM2dhNnBrNjAwZ1dEbm11aXZDUWhiWk5tRF9sNXZVY0Uyc0h6Qmw2UzZ4OEZBR3FPdlJsZWotZ2c5M21VcUtNUTBiY0prT0t5dXZsZlhaWG9wU1d6WTI1aGUzWnRzSEMwMG9xVmVpbzkzX3RLUzdkLURHQmcybVNta21JMXk4dDZaZ29LbzVyUS1n?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-12T08:27:12Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Business & Jobs",
+   "first_seen": "2026-12-12T18:32:14Z"
+  },
+  {
+   "id": "19b488cf86bd",
+   "title": "How Kibera taught US Marine the true meaning of courage",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjA2Z1JsdjVFUWJGMURMQUdCbEtYNUhtUEJPTzNqbEtlajZoZ3hJQWtyMmxMRldvdXZwRXpfOFFKVkk4aldsLW41eXZQM2hPbVhJS3pZeUthOENQMlhfdGhFU3dXTlNQa3UzejVsbzdSdFZ1T09LbkZSdlBHRVBFanpmY0pLYnk5OVZuZ0F0YjVabGNXMllvbG93VmFPSjJQMUFBUmVyQ0lxa3pGR01LOElSMUpmQQ?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-12-12T03:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-12T18:32:14Z"
+  },
   {
    "id": "f66b0a9ecb34",
    "title": "Why Safaricom is testing KSh10-an-hour Wi-Fi in Kibera and Kawangware",
@@ -552,6 +598,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-07T00:22:54Z"
+  },
+  {
+   "id": "45cd24bfaede",
+   "title": "Sofapaka - Kabati",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUEx1YW4zMThsa2RTTHFJa1dYb2I3UU94bTZnOUFMNENfS1VwdjlNbkhndTR2azZiamZ0MS1vRnJBOFRfLWlsMXRLZnAwMy1Ockp4Ul8xNV9hWlBjOXgyT2FlMjNCMnJFMERRY1hidVZRaWh3Q3NsbnRpRW03Qzg1Vm9B?oc=5",
+   "source": "Flashscore.com",
+   "via": "Google News",
+   "published": "2026-12-06T15:49:55Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-12T18:32:14Z"
   },
   {
    "id": "7bcfef98e80d",

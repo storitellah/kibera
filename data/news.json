@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-11T07:40:44Z",
- "new_in_last_run": 4,
+ "generated_at": "2026-12-12T02:36:21Z",
+ "new_in_last_run": 6,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 38
+   "found": 39
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 38
+   "found": 39
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 10
   },
   {
    "name": "GDELT",
@@ -36,7 +36,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "name": "The Standard",
@@ -45,8 +45,9 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
@@ -60,6 +61,66 @@
   }
  ],
  "items": [
+  {
+   "id": "f66b0a9ecb34",
+   "title": "Why Safaricom is testing KSh10-an-hour Wi-Fi in Kibera and Kawangware",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mUWxRQUgtMHNTbVpFMWo3ZWp5bEZjUjFqZHRXTDJRWURNTTVWSDBzUG1iOFVQWFMwRDhFNXJCdkRSVXRwTVhYZFRoY1pwcDJiZXo3OFcxZVJHY1ZyU0FDajFZay1XVDByNTlsdkdxV2F6dw?oc=5",
+   "source": "The Mt Kenya Times",
+   "via": "Google News",
+   "published": "2026-12-11T21:13:12Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-12T02:36:21Z"
+  },
+  {
+   "id": "ab147f4a70e5",
+   "title": "Raila Odinga Junior presents Kibra development priorities to Mudavadi",
+   "url": "https://www.tuko.co.ke/politics/649611-raila-odinga-junior-presents-kibra-development-priorities-mudavadi/",
+   "source": "Tuko",
+   "via": "Tuko",
+   "published": "2026-12-11T16:55:32Z",
+   "date_estimated": false,
+   "summary": "Kibra’s development agenda took centre stage during a meeting between Kibra political leader Raila Odinga Junior and Prime Cabinet Secretary Musalia Mudavadi.",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-12T02:36:21Z"
+  },
+  {
+   "id": "5b57f67d38c6",
+   "title": "Kibra: Raila Odinga Junior Takes Kibra Development Priorities to Mudavadi",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU5iX1ZaMHNzYmlsUnRleDd4YnNOSHFRNHh6eFk5dnZSaVR3TmVxTXFDbjVsTkk5V2MweElZNmV1M1RQZlBLdGVOWjE1YWVEeW1tblJSdGxWTVktQTJ3a2paaXlxeTFhZk1tZl9aR01XalpUZzZXdTJ6OWZscTF0R1NGRWlwV1lKbllLQV9nVHV6TUl0Vlc4Y2JxRW1OZ3E3?oc=5",
+   "source": "chagua.co.ke",
+   "via": "Google News",
+   "published": "2026-12-11T13:20:31Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-12T02:36:21Z"
+  },
+  {
+   "id": "7e09477b5262",
+   "title": "𝐁𝐑𝐄𝐀𝐊𝐈𝐍𝐆: 𝗥𝗮𝗻𝗴𝘄𝗲 𝗢𝗖𝗦 𝗔𝗿𝗿𝗲𝘀𝘁𝗲𝗱 𝗢𝘃𝗲𝗿 𝗦𝗵𝟱 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗥𝗲𝗰𝗿𝘂𝗶𝘁𝗺𝗲𝗻𝘁 𝗕𝗿𝗶𝗯𝗲𝗿𝘆 𝗦𝘆𝗻𝗱𝗶𝗰𝗮𝘁𝗲 The Ethics and Anti-Corruption Commission officers have arrested the Rangwe Officer Commanding Station (OCS) over an alleged Sh 5 million police recruitment bribe scheme. Chief Inspector Daniel Ochieng Nyakako (right) was arrested on Thursday following allegations that he solicited and received bribes from members of the public in exchange for purportedly facilitating the recruitment of the National Police Service. He is currently being processed and recording a statement at the EACC South Nyanza Regional Office in Kisii.",
+   "url": "https://news.google.com/rss/articles/CBMipwlBVV95cUxPSDlwbDRfSFJWbGRFS2luMjRmZ2RHcFdNdUtycUxWM2cxR2xvcVd5MGc2ekYtRzl1Mjl2dTFKbEJTZDV3c0dBNUxOeERicjlUYnpiV013Q0h5MGZqV1A1TmJFYjlRSElDQWhPRkloVWEySExIeGlrS1gwOERXY2VOLXRKNHpIN1BrQkZfdldtWlhpbTRJbDJOUGUwQmNfVXNTMWZ4enNPVkpLM1BRVXkzQV9vcDlaSFNSQUI1UUtSOG9nNlpxYjlqUVZYeFFQa0tZbEtuYXBzbFlPUlhfT193eklWTDQ2VkRWVVdmQk80ejNhWWNra3dkN3pHbDdQSE8tRi1iR1psLVF2U2wzc25GWF9kWVpqY0FBTTBwWk01bHRocTZxb2l1UUZBVmZYY05saVFrU19nSERSRWtHQmktYUdKOFNtVEpEcTVGeFZObWJIQU01SkdncnJqQ1hRdG1RY1lYaDc0Umt4SXlMby0xWEZzMWhPWVJfZE1Eb1VTRHdINmVoUDdfUFJhM0NzMUdyV2dVMk11ekpoMTIwNnFWQmMzRXlCVDh2RkoybFhmY1ZjTWRoZlhSb19BQ0hUVlF2UmpPb0FQRmdkMmp6RVlucHh4R25hZDJ0LXgxamtfV2Zjel9FRTFuWDc3NjRCSjFab0lqamFObEhZYnBFdU9fRjQ2ZWhjZVlFS1A2ZDFzRUJkeDViNzNuUXZWVFV0VDk3QVVLTjNRRHN2SEdFV1BXZExieUZDTWtSVWNQQzRILTNBWkRmOGtfOGtXMFRBNkpZTjl2SXdaWWhIaC1yeEVLZXA4X3Z4blpVM3JOdUxJRWw1SDFTN3pyNmxkNWhMeGRRWmNhUHc3SlhEekZzMzdURUxNMHRCZmpua0luUGxIalpuWTJUT19pRHNESUJyR0dVY2dHZnRqUFdLYlVuVWFLYnlUN2VwNHByb0hTTmVlUm96aHI5dWp2TFdwY1dSWVpYVWZRc0p1S2NjWU52VGZYYmF5UEg0dklneGdobjBvcWFra0lPTlpwWll1SXEtdkMtVTdNMTA4OEVzcFpqSFFEMXlHZ3VNZzF4TlJfX3dtR3VxZElSb0RJblpWWGM4cDAybHdfejRfMzhfVFl4bmFaOWN6OXZuUm93WTBUSnVFRVVTN3VDQ3dMT19WNDJtRi1xMmR4WkxMTW1DbkVPOU9Pd2EyZ2k2Rm5OVlpsekFFWGo1anVjVUl4ZTE3QVhQb2FHalVNQm5GZEx1VjVLb056eDVyS1Y5TENfQ2tQa3FOajRYYVBLX2MybGhJcTd1Y0ZGNmx5RTA1YnlGYmVMc1VKVHlrSmhuaWEySzVwV0hYblV5U1dHWVlCRmYwRFZEdEZNd1lDS3BIX1JVNzVNQzdLeGNYbjBZc0wzVmFpYm5GS0wwd1hYYnEzUk1kWU9vWnpGbUhYYnM4ZUFTWVc4bnlydktXRHpEV1hldEVVaVhTWlFUbnI5M0UzSXFPWjJGaUxKdElXcnR0T2FSenI0WmxoY2ZXNlB4QUxOSUJOdXZFanZxSmRqejg5ZTFwSS1OMEtVUmNFU0pmNFVaOFAxZzBneGhQdll0Slk?oc=5",
+   "source": "Facebook",
+   "via": "Google News",
+   "published": "2026-12-11T08:18:28Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-12T02:36:21Z"
+  },
+  {
+   "id": "9f85aaed7b7f",
+   "title": "OCS linked to Ksh. 5 Million police recruitment bribery scheme arrested",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeW1taHR1Skt3NUpSODhOemRXczY1bldKd0NzLUVWTHpqUDBNaXNkazdRdENUTGtaSlY4b083SGRPV0ljODZVUjRDZHJvdkRpalpKRWowUFlfVkJKT0JPSURPbmtRcFBfWDJ6N0NuTDA0Y25LcUd2STQ4cUVlSVZoNk8wVnZfeWxDa29JWVBrTEd0YVRxRVk0SnFUdnFSblNobFQySl9n?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-11T07:58:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-12T02:36:21Z"
+  },
   {
    "id": "05415efb9d56",
    "title": "Government plans Bayern-Ajax fan zones across Kenya",
@@ -107,6 +168,18 @@
    "summary": "",
    "category": "Politics & Governance",
    "first_seen": "2026-12-11T07:40:44Z"
+  },
+  {
+   "id": "a3a274cbc150",
+   "title": "NSL Wrap: Majabe's hat trick sees Mfalme FC whitewash Luanda as Fortune stun Soy",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWNpZkpmNndsUnZ0LUVGRjh0dXZvc0kxTDRFUU9ZdTZza3ViOFk1VXBIUF9laVZ5LW9aSkhDOGlLVnFhX0VHaXVUaGVlZFVBX3Z3VWkzNlRUUVlBYjF2ZER6SXlJQXJiLXZXc2pKX2tJdnhjQjMyZ1R5SXVzN2RZT092ajRVeUF5dmhlbjg5amF5Z1ZNSmtNcGFkcDBlYV9oWF9SZUo5R1dWSk16aUNMd0Zjei1OVjdHOGdYM2FQWWlNVFV4S2VmTQ?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-10T15:50:39Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-12T02:36:21Z"
   },
   {
    "id": "42239cd55fd1",

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-12T18:32:14Z",
+ "generated_at": "2026-12-13T09:10:49Z",
  "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 38
+   "found": 36
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 38
+   "found": 36
   },
   {
    "name": "Bing News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -49,8 +50,9 @@
   },
   {
    "name": "KBC",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "name": "Ghetto Radio",
@@ -59,6 +61,66 @@
   }
  ],
  "items": [
+  {
+   "id": "1026fbca2d28",
+   "title": "WPL: Shabana Starlets host Kibera as Elim face Bungoma",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWdEUElld2lvYlVOcEVrOUlaWWJ6VTNldkJKSWxUc0hoT29CbFB3OW5BbzdoVW4tZTFuYTFOMl9CaWQzYTZXN1RKS21kVVV6eFY3ejdtMlBtVVJWbHpDLU55V0VUTnNHRTdlQ0JWemdSYjZKT1RiaEtLMmtDVGcwcTZHSmYtbS1EV0x3N2lEWkdjbXNqbjV3YVcwdlgzdmVPUXdvRjN1QQ?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-13T07:35:01Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-13T09:10:49Z"
+  },
+  {
+   "id": "c4a450b839f2",
+   "title": "News Comments WPL: Shabana Starlets host Kibera as Elim face Bungoma",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWJjLVliRnNTTXV6OXdNWm00bVBDSER1d29Sc3FmZFVENkVMaEVTVzhlbVZsVk9yelk4VHl5c1FObFltNVRoWW41VHBzcmtYY0hDUF9USGhnZlBSd1VrSi1MeDEwcXQ3TFZBNGxEa3NPcjNsWDQ3M3BBcmgxMTBCQVlpZk1FZTR6WThtbFliTG9DdU9qTTQwbGd5X1E1Nlk2YW5YTTNHZFR5Nm1xa0w1S05BMA?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-13T07:34:59Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-13T09:10:49Z"
+  },
+  {
+   "id": "bf6f6061d58a",
+   "title": "Talanta vs Kibera Black Stars - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90bGxKLUsyYk5keWxRZ01LelFIVEw3alpqcjBva2RlUDV0RXVES290M2FxamVCbEczalI2eWZWOUpSYzZVZ0ZnV0E5QUJ3OHZYRjRMQzRTYVlsSU5FbEh1RjZUYkhWSDFXMkNlaTlYRVJIZ1E4UFVvbkt2RQ?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-13T06:56:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-13T09:10:49Z"
+  },
+  {
+   "id": "482333840223",
+   "title": "Kibra “If The Skies Close”: A Soulful R&B Reflection",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15NTZ3dlhtaEJpN2ZuMzItZmhfUFV3WjBrck5tRVJSdEpXTmNxVHdnMWVRMzJQRWE0YXpTLVhXNmVfVDRBY1pqWWlsWTQtMzBUQUVnX1JET1piWW9BWTVicEItVlF5ZFVDUjBOeg?oc=5",
+   "source": "Bong Mines Entertainment",
+   "via": "Google News",
+   "published": "2026-12-12T22:30:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-13T09:10:49Z"
+  },
+  {
+   "id": "4c4af7365dbb",
+   "title": "How Kibra youth are turning trash into treasure",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLXBBNUNXU3RhUzJJWFV2Mi1SdTBuVnhvV21iRmlQM1lhVzhpdlhWeFRSOUdaVC02MGdudFRqcDBmY1hON0J1YWVDWUFVd0k2eGF0cXFkOGE5OTRQNzBZY19MY0VIUVZRZHFYYXFZNHNrU08wSUNmSEZmVWZJRDJBNWdVZWJSNWJJQzNQbDZPejFrRWJ4U2Y2dzFleXFlc0dJbTJLQjdCdVh0OERNMVFZRjMteUIxNm5E?oc=5",
+   "source": "www.standardmedia.co.ke",
+   "via": "Google News",
+   "published": "2026-12-12T20:47:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-13T09:10:49Z"
+  },
   {
    "id": "e20a2d8e676e",
    "title": "Nairobi water rationing: Estates at risk as typhoid and cholera fears grow",

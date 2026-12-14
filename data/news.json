@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-14T01:06:37Z",
- "new_in_last_run": 12,
+ "generated_at": "2026-12-14T19:37:58Z",
+ "new_in_last_run": 7,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 35
+   "found": 37
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 35
+   "found": 37
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -35,7 +36,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "The Standard",
@@ -50,15 +51,87 @@
   {
    "name": "KBC",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "Ghetto Radio",
    "ok": true,
-   "found": 0
+   "found": 1
   }
  ],
  "items": [
+  {
+   "id": "b67919905879",
+   "title": "Too Young to Become Mothers: The Struggles of Adolescent Girls in Kibera",
+   "url": "https://ghettoradio.co.ke/too-young-to-become-mothers-the-struggles-of-adolescent-girls-in-kibera/?utm_source=rss&utm_medium=rss&utm_campaign=too-young-to-become-mothers-the-struggles-of-adolescent-girls-in-kibera",
+   "source": "Ghetto Radio",
+   "via": "Ghetto Radio",
+   "published": "2026-12-14T18:53:40Z",
+   "date_estimated": false,
+   "summary": "In Summary Adolescent mothers in Kibera face stigma, discrimination and humiliation when seeking maternal and child healthcare. Lack of identification documents, health insurance and financial support pushes some young mothers towards unsafe deliveries and unqualified healthcare providers. Family…",
+   "category": "Community & Development",
+   "first_seen": "2026-12-14T19:37:58Z"
+  },
+  {
+   "id": "cfd11aefeed3",
+   "title": "Kiminini Combined - Kibera Soccer 0-0",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTd2Mng4WWVITWw1ekFvNVNVNk9UQUlENzA1aTBOeEVzV2psSU50R0hINUZmWFlGZmRGUDRUOVFhczhrVkg2SnBtQ1Ftckw5YmxET0Z3VkxqNWZrVFN2T2dFcHg0MHlXWTJabVNrMWh3c2wxb0V1djNmSkFVdkUwejZUTUhhdmg0N1dBbjA5bnRSQktXWlRZ?oc=5",
+   "source": "Flashscore.com",
+   "via": "Google News",
+   "published": "2026-12-14T17:05:30Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-14T19:37:58Z"
+  },
+  {
+   "id": "d31da93c823e",
+   "title": "NSL WRAP: Equity FC edge Mfalme as Soy, Kibera drop points",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGNDN0hKM050bXN2QXNYUjVYcXJLT3ZCbjdJMXRCekFLaTZNMHVrMWEtZTE5T0RVMk94RUMwNnJrTUxCRXdLX2VWTEFsekd0Y2o3Y2hHX3BXOVZXVXpaSF9LZjhOUXV3anYzNkVZenZWMmNOX2pMZDdCNWdybW9FRUYtR2NTaVhvSEpYd0YzOVhiYThac2h6TWh5YmRpYTc4RkxwYjl6VUt3dEE?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-14T17:00:04Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-14T19:37:58Z"
+  },
+  {
+   "id": "bc221363c6fa",
+   "title": "Equity Bank - Mfalme 1-0",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjN2dHRSSXBCN3VmZnFhSGlMXzF5aGRXQzU1MTZIaGdleUg0b0ZUYnI1blRXV0lEZE5janFKQjVsWUw5SUR4bG91VTNOQVIzMkZLZDBOdDE1TGFhUzJKY3dkLTItcmhoUjNVdlE3U1lhZG1tSW9mSXRYbHdoa0JHdTNPQms5QQ?oc=5",
+   "source": "Flashscore.com",
+   "via": "Google News",
+   "published": "2026-12-14T16:07:02Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-14T19:37:58Z"
+  },
+  {
+   "id": "aa84544f2e2a",
+   "title": "NSL: Equity, Mfalme eye second spot as round five concludes",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGd3dk8yemdMUTBERkJETVMtTWFrRXlzWXlYck9lR0FUTWVtTE50aXhudnZFb3k2QndCYk8wdzZacmlvQ08zOW10UEN3LTVQdTlSTFA2MzJYbDZvOUltRDNUbEV5cWFSRjdaUThlM1VCTWo2aTJDcUE5YWg0OFdYQ1NDbWpLaVJ6eGhOczBCTno4aU1JVnZLWEJrZm04TnNPcTMxdVRlb0xEZ3Zj?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-14T06:19:50Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-14T19:37:58Z"
+  },
+  {
+   "id": "c06f85e0a2f1",
+   "title": "Kibera vs Soy United, 20 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUMXFrbWFtcjF3d3BsUS16RVRGcjFBN3RtY0VyNm5DeU5wZGxKZGw5dHVRNlZpTlRKMnFFakVGTnBRWGZPZEpqU2M3V1JhNXB6SDdvZm00WGZ4V0tRNlNJN3dlR3VyM2RnRTJxZVgzc2cyeEtTSEEwNXB3TQ?oc=5",
+   "source": "Footboom",
+   "via": "Google News",
+   "published": "2026-12-14T02:50:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-14T19:37:58Z"
+  },
   {
    "id": "33d760d4d2fe",
    "title": "Raila Odinga Junior pledges Kibera water fix in 2027 MP bid",
@@ -358,6 +431,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-12T02:36:21Z"
+  },
+  {
+   "id": "75f13636d219",
+   "title": "Kiminini Combined vs Kibera Soccer » Best Odds and Stats (14/12)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MdjZ5T2xDRlZSRnZ2TzV6RlF3LTJ5NUF4MWJIZ0ZrVEsyYkdCeHFoR3FNX2xxcGZsOERDclplNzhXSG16ejQ3aDBfUlhZYlpuUXZoX25wRm9TdmNlVEdUVkVZc3VyTzlaUmNZQjR4WnpMaENQVGl3?oc=5",
+   "source": "Odds Scanner",
+   "via": "Google News",
+   "published": "2026-12-11T02:22:10Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-14T19:37:58Z"
   },
   {
    "id": "05415efb9d56",

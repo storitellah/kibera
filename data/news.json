@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-13T09:10:49Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-14T01:06:37Z",
+ "new_in_last_run": 12,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 36
+   "found": 35
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 36
+   "found": 35
   },
   {
    "name": "Bing News",
@@ -19,9 +19,8 @@
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Capital FM",
@@ -36,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "name": "The Standard",
@@ -50,9 +49,8 @@
   },
   {
    "name": "KBC",
-   "ok": false,
-   "found": 0,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Ghetto Radio",
@@ -61,6 +59,90 @@
   }
  ],
  "items": [
+  {
+   "id": "33d760d4d2fe",
+   "title": "Raila Odinga Junior pledges Kibera water fix in 2027 MP bid",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QcGs4cDduTUJiMEZnZlc4WGJ2YVRWZkp2cGVRS1VlQndFYi1kLXJYMGNySEw4ZHlSYTFTdG5KZWlGdjdlbmp2VlZOclFMSnFzdDBPeUhiVW93VVlHNVpja3VJRFc3cTJYVUpsSDRaOA?oc=5",
+   "source": "5050 Markets Kenya",
+   "via": "Google News",
+   "published": "2026-12-13T21:46:51Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "ba140577af7f",
+   "title": "Kibera soccer and Shabana share spoils as Bungoma Queens humiliate Elim",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzRnc3Y0VXVIajg5aVprZE40VHFRSmZxM2JoaVpGTXZKUlMzZXkxTzEtcW9RdnlDV0hqY3NnUDl2eUNKVnMyZzJubHh1RTN4aU1MZ2pvSTQwdjdQSmxwSXRDWG1kMDh5OGM5UEhSZ1lEdG10cW9GNU54UnpkSlFvM0xYaHlJOTBJLUV5eW11SmcwWGNWY01wRVVRaUY5MTBBSzVXR2p4VUEwSDR4RVJNQjhfaE5zNHF4bDhZMDVRRQ?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-13T19:19:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "f27609ab0b16",
+   "title": "Kiminini Combined vs Kibera Soccer - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUt3YklNdS1fNHlMTDhIbmw3UkRLS3psblRLZWlEWkpSd2tmeFl4S2M4dVNuWjNnN1lOdFBkWXRLM0R0c1d0bm5oZGgxVXFDNWZ3TUI4ajBwNERTZWtENjZFTkVKYi1WSXAxMXRubGYwY2JNTklhNWR2eHNBbXdGMENR?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-13T18:27:23Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "006d4ff682e0",
+   "title": "Raila Junior pledges to end Kibera water crisis if elected MP in 2027",
+   "url": "https://www.tuko.co.ke/politics/649730-raila-odinga-junior-pledges-kibera-water-crisis-elected-mp-2027/",
+   "source": "Tuko",
+   "via": "Tuko",
+   "published": "2026-12-13T15:22:16Z",
+   "date_estimated": false,
+   "summary": "Raila Junior outlined his 2027 Kibera MP bid, pledging to tackle water shortages, secure bursaries for all Kibera learners, and uphold his ODM loyalty.",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "6576a30707cf",
+   "title": "\"It's about action\": Raila Junior invokes late father's legacy, makes 3 promises",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWg1R3dsalRZRk5UWmFPMkhpbHl2X2hQeUdEOGNNMElHNW1HYnQzVEVzUlptVS1yX2dUU04wbVZhSmJtOVR0LTBqX1E2TlY3QXM1Y0hwRFV5UEV0RDAzeUUzQndaeDhlU2RpWHU1MjEtV0RsMU1KM21TSVlRbnhVN3UwUW1ZWFNjY1NhOTBUMTgtSzNqeGVEcTBkbm1PWWppcmNqQS1n?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-13T15:22:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "8b07aa6c5091",
+   "title": "Raila Junior pledges to end Kibera water crisis, provide bursaries to all parents",
+   "url": "https://www.kbc.co.ke/raila-junior-pledges-to-end-kibera-water-crisis-provide-bursaries-to-all-parents/",
+   "source": "KBC",
+   "via": "KBC",
+   "published": "2026-12-13T14:13:45Z",
+   "date_estimated": false,
+   "summary": "Raila Odinga Junior has pledged to prioritise access to water, education and affordable electricity in Kibera if elected Member of Parliament in the 2027 General Election. Speaking at Bukhungu Grounds in Kibera on Sunday, after attending a church service at Friends Church Makina, Raila Junior said…",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "48fe771a87fa",
+   "title": "Raila Junior pledges to end Kibera water crisis, promises bursaries for all",
+   "url": "https://www.msn.com/en-xl/news/other/raila-junior-pledges-to-end-kibera-water-crisis-promises-bursaries-for-all/ar-AA2jtDIS",
+   "source": "The Star",
+   "via": "Bing News",
+   "published": "2026-12-13T12:02:08Z",
+   "date_estimated": false,
+   "summary": "Raila Odinga Junior has pledged to prioritise access to water, education and affordable electricity in Kibera if elected Member of Parliament in the 2027 General Election.Speaking at Bukhungu Grounds ...",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
   {
    "id": "1026fbca2d28",
    "title": "WPL: Shabana Starlets host Kibera as Elim face Bungoma",
@@ -86,6 +168,18 @@
    "first_seen": "2026-12-13T09:10:49Z"
   },
   {
+   "id": "f73b79003cd3",
+   "title": "Raila Odinga Junior pledges to end Kibera water crisis if elected MP in 2027",
+   "url": "https://www.msn.com/en-xl/news/other/raila-odinga-junior-pledges-to-end-kibera-water-crisis-if-elected-mp-in-2027/ar-AA2jss3J",
+   "source": "Tuko News",
+   "via": "Bing News",
+   "published": "2026-12-13T07:22:16Z",
+   "date_estimated": false,
+   "summary": "Raila Odinga Junior outlined his 2027 Kibera MP bid, pledging to tackle water shortages, secure bursaries for all Kibera learners, and uphold his ODM loyalty.",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
    "id": "bf6f6061d58a",
    "title": "Talanta vs Kibera Black Stars - Watch Online for Free",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90bGxKLUsyYk5keWxRZ01LelFIVEw3alpqcjBva2RlUDV0RXVES290M2FxamVCbEczalI2eWZWOUpSYzZVZ0ZnV0E5QUJ3OHZYRjRMQzRTYVlsSU5FbEh1RjZUYkhWSDFXMkNlaTlYRVJIZ1E4UFVvbkt2RQ?oc=5",
@@ -96,6 +190,30 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-13T09:10:49Z"
+  },
+  {
+   "id": "1523d4e5df0e",
+   "title": "Coronavirus hairstyle turns heads in Kenya",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHphU2t3aXFxUXpobG94bDhrVkZ2ZmlEalV2VThSVjhEV2VSMUI0eWRUZVQyZHd6X3hlanU0dXhHMU1aU0k3S1JNU1lFT1ozODlCYTg3QkNmZlhGaWgtYlFzcmJxNHE2ekE2YzhBenF6U0VpSlhCWnFaTG5VUW52Wg?oc=5",
+   "source": "DW.com",
+   "via": "Google News",
+   "published": "2026-12-13T05:18:14Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "3544f2a91486",
+   "title": "Robert Alai bashed for defending Kibra MP caught overlapping, insulting Larry Madowo: 'Takataka'",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYnZiWDc5cEx6RUgwYXRmMHZKUjZmdlJjNDk5R014RGZoV0pVZWpqemhpZjF0SzBkNEhjVGN1bFMwSmY2c0ctYVI1UmhTQksxRE1QV2RUX1pzVHJaSVk2SWhlQnZ1OVllWDBqRmp3SlFYOWRfdFdEV2dIV1pnN3ZrSmRjTmlMMTF3eEgyTkRSVm5kYXlRX1JNeDQxN0JBb0hZQVdnRHh5bktrRi1uMzBqQ3Q4MlBhaTk4T3ZJYmNHeXBHT2ZZdzBIV2VBdXFtSW1jUThWRHlKUHc0RmJWV3VNVDRyazNCU3lneWdN?oc=5",
+   "source": "www.standardmedia.co.ke",
+   "via": "Google News",
+   "published": "2026-12-12T23:48:51Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-14T01:06:37Z"
   },
   {
    "id": "482333840223",
@@ -156,6 +274,18 @@
    "summary": "",
    "category": "Business & Jobs",
    "first_seen": "2026-12-12T18:32:14Z"
+  },
+  {
+   "id": "c00f0861a5eb",
+   "title": "News Comments Kibera soccer and Shabana share spoils as Bungoma Queens humiliate Elim",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRkdabjZBNDgzSWh3UUdwQ09Db3Q1UWtxT0p4ZlVTZV9OSk92UVhLQngyVVh1WTJ1dE01UWxfaHJUdTF2MkFndFlQemFVMmNabF83SGExa0owV2RwODlYeElIcjNMTDd1UU1mWnFuNkRmZVNYNjFCRi11czN5NU1WQ3BIZEJVbG40bGdNaTAtaUNCSlFDeDJqVy1iMm5oWURxQ2Q3bVpWdFk3Yl8zT1FqZWtXUDVsdUg2Y0lzYWhkakRYZG5LTXBqU3Vmbw?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-12T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-14T01:06:37Z"
   },
   {
    "id": "19b488cf86bd",
@@ -612,6 +742,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "998d48ebcb5b",
+   "title": "Nairobi: Residents want garbage menace addressed",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmhNQ3hoWG1JVExBTVJRY3NNRU10dG1HR0dzMm9ZNkZLa0FaNkdWUU1hVFpwZEJrWV9md05tUVZxaE5hTDk2Z2JLTlhaYWN1NFUya2JTdGVTUkY1ZFA0cDViU1liY0JNX280eHVhTVYtYl83NTk5S3RNRTdIdXRRVkNleE14VGNEcVRwN3U2ckM?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-07T07:00:12Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-14T01:06:37Z"
   },
   {
    "id": "578e849a7a03",

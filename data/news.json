@@ -1,21 +1,23 @@
 {
- "generated_at": "2026-12-14T19:37:58Z",
- "new_in_last_run": 7,
+ "generated_at": "2026-12-15T15:29:46Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
-   "ok": true,
-   "found": 37
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Google News (Swahili)",
-   "ok": true,
-   "found": 37
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
@@ -36,7 +38,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "name": "The Standard",
@@ -55,11 +57,24 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "e2044435d4c2",
+   "title": "Kibera to Abu Dhabi: SHOFCO founder challenges leaders at 2026 UN Water Conference",
+   "url": "https://www.tuko.co.ke/kenya/649943-kibera-abu-dhabi-shofco-founder-challenges-leaders-2026-water-conference/",
+   "source": "Tuko",
+   "via": "Tuko",
+   "published": "2026-12-15T12:43:20Z",
+   "date_estimated": false,
+   "summary": "SHOFCO's Kennedy Odede addressed the 2026 UN Water Conference in Abu Dhabi, drawing on life in Kibera to argue communities must shape global water solutions.",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-15T15:29:46Z"
+  },
   {
    "id": "b67919905879",
    "title": "Too Young to Become Mothers: The Struggles of Adolescent Girls in Kibera",

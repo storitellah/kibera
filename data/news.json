@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T08:41:49Z",
- "new_in_last_run": 21,
+ "generated_at": "2026-12-16T19:31:30Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 47
+   "found": 45
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 47
+   "found": 45
   },
   {
    "name": "Bing News",
@@ -44,8 +44,9 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
@@ -54,11 +55,72 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "1c3e3c4583ed",
+   "title": "High Court Rules in Botched Lucy Wambui Cosmetic Surgery Case",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQnJzSjl4Tm9EenpyTEpuTjNmN0ZicGFBWDdreV9xazZGZ01TdnE5RVlrWHBfc05mNEdVNmRuVExyOEFTUEV3QndjbWNSVmZCSk9aOHJiSFRUdHAwYlJxeUpOYmFDelVIY1FxV0JDQ0l3dGtrclVuXzc5MmgxUlAwdVVwUl90RmE2NE1YTU9MTDc4bjBMMGtRa2pfWlhGemdGN3BMSg?oc=5",
+   "source": "Kenyans.co.ke",
+   "via": "Google News",
+   "published": "2026-12-16T17:00:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-16T19:31:30Z"
+  },
+  {
+   "id": "628bac34cb08",
+   "title": "Court rejects application to quash manslaughter charges against Body by Design officials",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14VlIyYnAxVmFkZS1WV05tdHh2ejhLa2FFZ2dPQURYb2I4d1A2VENDWFVIS1dmQm5XZDE0?oc=5",
+   "source": "Howl.Link",
+   "via": "Google News",
+   "published": "2026-12-16T17:00:14Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-16T19:31:30Z"
+  },
+  {
+   "id": "1bed6320c85a",
+   "title": "Cosmetic surgery death: Court upholds manslaughter charges against Body by Design owners",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdDlqWHo3ZkwtLUtvLXZlWFdGbkloYXFfLU9jMEUtM0VGX1NmMUFoZmQzMEQ1S3JiUWR4NzBIY0R4Z2dJRmQ1WnFkMlVMWlpKSFhNa1R1WnJjYXR0UERFajRMRXpsVkxpbTdPTWkxdGkwaVo2MVYyS25pRFMyTGVLMklXOUF5dkJ1S013TFRUR0NOdnFZaU83cGRNaEstc2RjNmZzZE5ycjhzQ2NQSW50MEFJbk5GdWNOLTVfcmJhTHJkRlhQTWN1Vg?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-12-16T16:30:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-16T19:31:30Z"
+  },
+  {
+   "id": "004b06787301",
+   "title": "Body by Design surgeon, two directors to face manslaughter charges over patient's death",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeU1vTFdLb3RrZFFaeDBwdkFfbEtfaGJweHE3Ym9PTE9KQlU0WGpzb1kzbm1iLVppb21UcWxGTjNMTjFvN1lfcGZsWnQxRzNOMHIxaUNFREY3YjUtcjU0YXpUS1VYMnZ6bmhISENFQzJJcm9mZnBHRWZHTmFUNkQtRmMxQjNQU2tjRWhSMVhyN2hOOHRpSDhwdXZpTHBXdnloRHZJU3BpNTUzMEwtTjhSbGZNbDYyMDh6V2FZQ2R5WjR1SVk?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-16T15:04:53Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-16T19:31:30Z"
+  },
+  {
+   "id": "4a5de4a1fb69",
+   "title": "Kenya Plans Nationwide Fan Zones for Bayern-Ajax Stadium Opener",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNBdkMzYk4yNnk3R2V6TmZJNzFXeXNoY0hpX1l0LVBQcVN2R3hXSzktLW01cm9hVFBDN2JzdncxTERaQ3UwWXVKM0VjbWoyeER1R0Q3Y0hDdTUzMHptczR0TGp2dktVa2JSb1dndjlDbE54OUNyaXJja0NxM2w4eXVfZElvZ2xJenVTekt2UG1GNm8?oc=5",
+   "source": "https://streamlinefeed.co.ke/",
+   "via": "Google News",
+   "published": "2026-12-16T11:40:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-16T19:31:30Z"
+  },
   {
    "id": "a5fd4e9d309b",
    "title": "Nairobi Study Finds Gender Gaps in Food Vendors’ Hygiene Practices",

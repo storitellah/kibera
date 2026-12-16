@@ -1,18 +1,16 @@
 {
- "generated_at": "2026-12-15T15:29:46Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-16T08:41:49Z",
+ "new_in_last_run": 21,
  "sources": [
   {
    "name": "Google News",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "found": 47
   },
   {
    "name": "Google News (Swahili)",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "found": 47
   },
   {
    "name": "Bing News",
@@ -21,9 +19,8 @@
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -38,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "The Standard",
@@ -57,12 +54,120 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
+  {
+   "id": "a5fd4e9d309b",
+   "title": "Nairobi Study Finds Gender Gaps in Food Vendors’ Hygiene Practices",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbDJ0REhuZ0pLeW8yS1VLU0RRWVlPOVpHOVU1MHdVOEgxa1VPLVFmVEtOR25VMHhiTnN6Y0U2QVRpcC1zOUFSXzlMcl9uVHh2eWNlb2h2UGJhZWhCT2NCSkZYcmZ1Z3M2VHhkRHRUMzZicnlOLURYQ0doUDNkVElRaXdsWFNhazR4TENIcFBsMlN4Mzg4?oc=5",
+   "source": "Bioengineer.org",
+   "via": "Google News",
+   "published": "2026-12-16T07:26:54Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "1716261c326b",
+   "title": "Ballet helps children in Nairobi biggest slum leap towards their dreams",
+   "url": "https://www.aol.com/articles/ballet-helps-children-nairobis-biggest-002547000.html",
+   "source": "aol.com",
+   "via": "GDELT",
+   "published": "2026-12-16T05:30:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "language": "English",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "8142a625d494",
+   "title": "Ballet helps children in Kenya's Kibera slum build a future",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95UEc2MHZpeTJKQ2wxT3Zac25jcnl5NGNOa2FaNFdLTTE0VS00VGNMcXdqeFN0ZFIydDBoaVFvdW9mNmtYRnBxellkRHBzYVNKcHFWUmMyX3FBMms?oc=5",
+   "source": "BBC",
+   "via": "Google News",
+   "published": "2026-12-16T00:25:42Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "c6b4ddfb9e7e",
+   "title": "Families oppose plea bargain as court sets February 2 deadline in Utumishi Girls fire case",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2d6bm1wTG9QNUFBS0dmMnBlMmRRaENYek1ILXRVWnZTeHpVcnhEU1d3WjNyejBJX0lsNkhCbTJWdER1dVJpZlZGYWxycDkzRWo2WHRRYkF2NVJGM3NWRGRsWVptZWFiaWhIV2l5TFd0dEhoeUpVMm0ydTIyekNNUnVodGU1UHc5OXR0LVRvQUItZlp1QU5ILUJkNnZqU215U2w1WkpTc19xMVQzNXhSREZnLVpoV25veDJMMGFobS1mVm12VnI0N2NnWQ?oc=5",
+   "source": "The Eastleigh Voice",
+   "via": "Google News",
+   "published": "2026-12-15T19:34:48Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Fire & Emergencies",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "7d4918a89511",
+   "title": "Nairobi City Stars v Sofapaka | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbi1EMkNBWEIwSmFmWmdNaXNhMGIzSGxMdDQ0V2xibkRKSmFlaTFpUXlWWkR1RnR3Z08xcmh2d1JGeWMxOG1VZm5tTjE5SkszOGVRVm9Ca2hBcHE2ZThtSU5DaExoeERZVTRPY3ZjT3VXc1JqMHNZeWg2Vk1WQUY1S3hYdk41bmdlWEcwZVFlbVBFUjlrM21r?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-15T18:51:34Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "7506423dc893",
+   "title": "Equity Bank v MFALME FC | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnhGZWQ0VnJVU21SZjdzazZnak5VWEJCRV9OU0gzNi1ZUTQyckhwWFIyTzRidmhodnlXX1V1dGRQWHRRUlNaVXFJMlF2Y1A3RlRJcXJsV2htN1Y2R1R3SVRqVTdYdWlILXg2QnAtTkFjdGI2SEkydTJycUp4S3VXUlpFMWVoVTZLSmE5VG1OMA?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-15T18:51:33Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "47d87a1a11de",
+   "title": "Over 100 families displaced as goons torch homes, loot property in Kibra",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmE2RE0yN0RmRFQxbnhPNmZKdERWWUtnTGt0UlhLOFlsY0NwYUpiQlFCUzlBa1k5VUxPdUhHaTNDY09Xc1dTOUFONkpZSWQtaGI4RnRWb21CNWxGYkFOX1JqY3c0aUl0SU5rQ2RDNkNoQkFwSG5kRHdrWEQ5YkplNnpaNy1Nelg4LWZlLWR2VUtUN0NaUVVKUlQ3T0k3YUR2ZHZDTmN3OUFxUml1eUM5Tg?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-15T17:07:14Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "9bccf753760f",
+   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "url": "https://www.msn.com/en-us/entertainment/general/ballet-helps-children-in-nairobi-s-biggest-slum-leap-towards-their-dreams/ar-AA2jDgj2",
+   "source": "BBC",
+   "via": "Bing News",
+   "published": "2026-12-15T16:24:55Z",
+   "date_estimated": false,
+   "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+   "category": "Community & Development",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "31fd7141f283",
+   "title": "Kibra Tesfu Bahta Obituary (1941-2026) | Dallas, TX",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VV0NRU2ZidUpWYkV5ZDh5RGg1SE9mTC1Ec2doek5tRDJUZ2ZHRXNrRk5IUGFQSkpmYWF4M3BNc3JNemI4dDQyeXVhUHFMZ2R0eVRla3FBdFdtQ1JjX3FRX2ZIb2pzdkNHaDljWFgwRk5fZ0dlX2xleQ?oc=5",
+   "source": "Echovita",
+   "via": "Google News",
+   "published": "2026-12-15T13:26:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
   {
    "id": "e2044435d4c2",
    "title": "Kibera to Abu Dhabi: SHOFCO founder challenges leaders at 2026 UN Water Conference",
@@ -74,6 +179,54 @@
    "summary": "SHOFCO's Kennedy Odede addressed the 2026 UN Water Conference in Abu Dhabi, drawing on life in Kibera to argue communities must shape global water solutions.",
    "category": "Water & Sanitation",
    "first_seen": "2026-12-15T15:29:46Z"
+  },
+  {
+   "id": "408df7280adb",
+   "title": "\"Listen to the communities\": SHOFCO's Odede speaks at UN Water Conference",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWXVXdEZKb1VmLWk0S19wZUxFVEhacDFTUlpPZXo3bEhXMlgyRzZ4SWgtRS0wTVFVWkxQZlAyeG1DWHR5UkZRZUticG9OSGhBS1JidHRDcWtlNWJTWTlmYlJSb1ZEQmpQMk9mRC1GQ3ZPdmZyUFp6bDFNYWkwSzhvZjNrYXFwcXV3Q0V3c0c3eEVuS0ktWWJiTzZxRm5TWTlsV0RETkUwQVFDRk5BbGc?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-15T12:43:20Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "37258c1f1bba",
+   "title": "Families of Utumishi Girls Fire Victims Reject Deal to Drop Murder Charges against 8 Minors",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDBGTnR1TzJTNkFpbmJQWVpPMDNMaU0zdlY0SUdCLURBQk8ta1NGRGMxQVMydDlQY0hBVnJ2ZzE5a0NSY1VERy1HanFSRkRPRkt3Z0hWeW5qY21vMG9nOWlvZk45eVQtVnN1ajhTOGhJeFNzcmJiSTFOUXRQR01qYkUxSE9yLWlWcWx2YlhGNElJeDVrTXZjLTN1OHk4QlFUY2VWWU1FZzRZSXZqc2lld29HWVE?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-15T11:23:02Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Fire & Emergencies",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "c73102ea77dd",
+   "title": "UN internet talks open in Kenya with most Africans still offline",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFZGX0U5NWlaXzdUZUl0eEh0eHJpemQ0YkM4NTdoaVlsaGc3M1hKTXhSM3NrdWZablpqelFTUS1pNmpVSThMbFZiaWpMX3FSWEtYSU9ObzF2NjdTbjNDajZiMmYxM09zbmQ2bU16OHhZeHJJQmlrWDA0UzBSaEhrZWZ3Z2hVTF90dXMyY2p6X0gzc2FiM2hRaVJnVEZ6SlFMMzNNVzBfYXUzUmtzWWlr?oc=5",
+   "source": "RFI",
+   "via": "Google News",
+   "published": "2026-12-15T07:05:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "5c6eba61c883",
+   "title": "Safaricom prepares token-based Wi-Fi for pay-as-you-go users",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GUWRKeDVYa255czRqandldXhHcWFuTEdDd3hTcFBNZVBVZER5VXVpQ2FzbEs2YTFrcWdsbUFuaS1TdHVOUC1iOTZsUkQ2aWFjdzVJR1pBNF9pR2hPRGJhS2toOW5Gd3ljcC1ySDB4MFhFQQ?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-14T21:25:10Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-16T08:41:49Z"
   },
   {
    "id": "b67919905879",
@@ -124,6 +277,30 @@
    "first_seen": "2026-12-14T19:37:58Z"
   },
   {
+   "id": "aa4774d54ebf",
+   "title": "Wananchi: Hope for needy students as hundreds celebrate graduation",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEhfSDZKMV9QeGxva0JIOHBoUnN5enN2Vm5EMG41dHJJZ1lLTEdGRmhPTDNMR2ZkdlpiX28yVzlFVWMyVHNJYmJxRzJEa2NyYjFMS3RoWHc0RkVXelM3WktpaDdMS3hud0lwVUE1RjQyWXhSblBCd1ZIS09rcUhnRG9KMFlySHdyUk5ZU0x1OXBTY0lNd3VYYnNwUzZfN3FDSzJfWmhDLWw?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-14T16:03:49Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Education",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "87664e374bc5",
+   "title": "KIMININI COMBINED FC v KIBERA SOCCER FC | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFlYcEU0N2F5S2RpNU4wYV9OOTFjWFNIMUpNZ1VSLU51eWszb2pJVFZETlZBTGotOGtESlNIVlNHM1RmQkppRGFaTkdJd1ZwcmpvZV9CWkEzdE44RTdrUnF0SmNmM3ltUFpRQTNPTFdnYjZ3ZTZuSWp0Zi15d1VLeHZpTFdvRUk3ZmJYcE9pVnFTRHA3NE5ZM29VMXlSbEhEZXprQg?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-14T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
    "id": "aa84544f2e2a",
    "title": "NSL: Equity, Mfalme eye second spot as round five concludes",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGd3dk8yemdMUTBERkJETVMtTWFrRXlzWXlYck9lR0FUTWVtTE50aXhudnZFb3k2QndCYk8wdzZacmlvQ08zOW10UEN3LTVQdTlSTFA2MzJYbDZvOUltRDNUbEV5cWFSRjdaUThlM1VCTWo2aTJDcUE5YWg0OFdYQ1NDbWpLaVJ6eGhOczBCTno4aU1JVnZLWEJrZm04TnNPcTMxdVRlb0xEZ3Zj?oc=5",
@@ -148,6 +325,18 @@
    "first_seen": "2026-12-14T19:37:58Z"
   },
   {
+   "id": "f6e3635adb7b",
+   "title": "Listen to communities to address global water crisis, Odede urges world leaders",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLV9neGVNaU15cVdrOG55cjRTX2IycVUtRXgwcXplU2pzWXhUODBOZmFZZ0FlSnJhUjhQODdxVWtrQ0Ewa3F5OEx2Rm9nTlJrNE9ERy11LXAzVmhkUHlCZ3Fpam01U183MmZNdXJaWkp0amh2ZnhPUUVLdmVSVUF3MVA3blRJS0ZmSVZPbC1NbXBwWV91LVlCcHRyTzNOOEtGR2lXbTdJeExfUTVrMS1ocVRhbjhWRFdpWEE?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-14T01:31:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
    "id": "33d760d4d2fe",
    "title": "Raila Odinga Junior pledges Kibera water fix in 2027 MP bid",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QcGs4cDduTUJiMEZnZlc4WGJ2YVRWZkp2cGVRS1VlQndFYi1kLXJYMGNySEw4ZHlSYTFTdG5KZWlGdjdlbmp2VlZOclFMSnFzdDBPeUhiVW93VVlHNVpja3VJRFc3cTJYVUpsSDRaOA?oc=5",
@@ -170,6 +359,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "3ebc1219099d",
+   "title": "Naivas vs Spitfire FC » Best Odds and Stats (19/12)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CMXdpR1hGM041OWRPYVhhSThuOVZNQzBxVXlpUm5ZS0VMdGVNaWhueThfNmR5MVlfd3JNS2FjN2J2cVJZSmxxRUdSV2czOTRucGRVWS1MYjdaYmRnVFRrX1JaVGo?oc=5",
+   "source": "Odds Scanner",
+   "via": "Google News",
+   "published": "2026-12-13T19:00:07Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-16T08:41:49Z"
   },
   {
    "id": "f27609ab0b16",
@@ -230,6 +431,30 @@
    "summary": "Raila Odinga Junior has pledged to prioritise access to water, education and affordable electricity in Kibera if elected Member of Parliament in the 2027 General Election.Speaking at Bukhungu Grounds ...",
    "category": "Water & Sanitation",
    "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "4ade797132df",
+   "title": "Raila Odinga Junior Pledges to End Kibera Water Crisis, Promises Bursaries for Every Parent",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDZjeDB2WTRCcWlOc014U21lbElnX3BCUWFYT18yWGk3aVpJTC1LRnJFanBQZmhUZk5LcWhrQkV3NGR6UGtNRDlJZ3VBcFh6T01qOU96eUFuNzZPbURpb2FxZjBIV1V4TFI2S2U3SkZjM0VBTmxUdHRpRDV2RFB3X19BcC1pOEg1N2UtLXRlWWlNVHZoTkJ4ZjN5X3FEc0p3Y2RqT01ybVZXc0l6cXptekQ4c2FJQVNY?oc=5",
+   "source": "chagua.co.ke",
+   "via": "Google News",
+   "published": "2026-12-13T10:55:04Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Housing & Land",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "13e502911ee5",
+   "title": "Talanta v Kibera Black Stars | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUtSend4WWo2X1ZCT25LUWdFcWlkcnlIRnJkb3h4R1VkbnhjMTJWQ0EzMExiajRpQXh1djJfWDZtcTJuN3pWd25CeFlPOFRKRC1MSHR4cl9QcTM0RVZMMG9RUkU1VGw0eW1HcWx4QzVDYy1GZWhMeTVqMFlNYnNhb3FZamZKcTMtTjladnFwNkU4d2QwM3c?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-13T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-16T08:41:49Z"
   },
   {
    "id": "1026fbca2d28",
@@ -590,6 +815,30 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-10T14:35:43Z"
+  },
+  {
+   "id": "f1c6ec69b8cc",
+   "title": "Print Obituary for EGILSON, Kibra",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SZFFtT3R1NkxxOGZqUm1UUV9IRk5Ud21hZ214SmJzai11Y292U2IxMG5YdV92TGYzb1o2YUZfSTJtb3VhRVUxN2lMUzhkaU5yNENkbFBuRFlOSlJGeF9pT3I5aVljTDlYNDZyUm9yajBudw?oc=5",
+   "source": "Castanet",
+   "via": "Google News",
+   "published": "2026-12-09T20:18:30Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "3727d7ba614e",
+   "title": "PS Omollo explains why suspected chief goon Sebo was seen with Murkomen, Wanga",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS29lZnV0YUVZeTJGX2M2YUZIYk5uWHVTaGJ3OHpNNGRkRElOQ3VJQXBXcWhNbVlHUW5oU3FvUXUtY2IyS0xMVlJjVmhHMFBXdlZMTUphVWozUXRJYU5yWmhhUDU4Y2V5dExHZy1jM1Q5VUFac1ljWGE1enBvSXJhakltMmhyV2VFQm9fYmpvTEhSbGp5M0dVTW1sNWRja1NXdUY0SG5NUlBJdUhrQ2h2MW1HZWNrRXR4?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-09T17:21:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-16T08:41:49Z"
   },
   {
    "id": "47afecc5904f",

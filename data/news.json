@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T19:31:30Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-17T01:49:46Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 45
+   "found": 46
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 45
+   "found": 46
   },
   {
    "name": "Bing News",
@@ -61,6 +61,30 @@
   }
  ],
  "items": [
+  {
+   "id": "b29528c0c4aa",
+   "title": "High Court clears way for Body by Design manslaughter trial",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81ekQzeUdtTEJ0eTJQdERBLVExdzFYdnotdnhfNEN1WWNSR1VzbXMtRXVXcmIzVWR1ZzlfWUNlU0hYdGNRRVJQTHlVb2xNLXYwLUxRWGtHSDlHRzFMT3pMdmhFLUJ0SzVnNXZqdUJ1dUtWNERTdDZjNQ?oc=5",
+   "source": "The Mt Kenya Times",
+   "via": "Google News",
+   "published": "2026-12-17T01:01:20Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T01:49:46Z"
+  },
+  {
+   "id": "d4e885c47af4",
+   "title": "Goons raid Kibra homes on disputed three-acre land",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEt4akZXYUlTT2hlWmpLM2tMSEY1NDE3TG9aeFYwM1MxQ08zWUlfWTJ2Q2NkZ0RFVDMtUXYzQUlrUHByZE9uUm93TnZEUC1jTDNhOVBuR196eFJhZ3VtV3l4dGxtMzNOS3Fsb1ZNeHFaZXpXS2RWd0FwaTQ0T0ozdVlCVXRYOHhWbnlFNngzWU1aQjI2VkFhb2paS1VfX2JtQkNsWUR0N04xS3hzaHc?oc=5",
+   "source": "The Standard",
+   "via": "Google News",
+   "published": "2026-12-16T21:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Housing & Land",
+   "first_seen": "2026-12-17T01:49:46Z"
+  },
   {
    "id": "1c3e3c4583ed",
    "title": "High Court Rules in Botched Lucy Wambui Cosmetic Surgery Case",

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T10:04:09Z",
- "new_in_last_run": 4,
+ "generated_at": "2026-12-17T17:58:10Z",
+ "new_in_last_run": 6,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 46
+   "found": 47
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 46
+   "found": 47
   },
   {
    "name": "Bing News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -60,6 +61,66 @@
  ],
  "items": [
   {
+   "id": "9feecff931f9",
+   "title": "Court Sets Strict Conditions as Actress Regina Re’s Daughter Gets Bail",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR0NUTmRKLWtrN21xUmVuRTdfeXk5RkxHSkF3SjBDVUlTZ1FodDZDZWtkUWsxbGpiSGNtYlNpU1k5cTdVQi1BZzFEU0lSVW1oNENkZ2R6aVljS29mMm5SbmgtaVI2d281NlRLOVkxckZ3bzJFVDIwd2FJTklDckNWQ3ltRDRPdGU5MGVxaU1iLUJ2MnRvUC1VU3ktektSeGNFSFNoV1QtQi1iaGtkY25uaFZxQQ?oc=5",
+   "source": "Nairobi Leo",
+   "via": "Google News",
+   "published": "2026-12-17T14:54:04Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T17:58:10Z"
+  },
+  {
+   "id": "80385537fbb2",
+   "title": "Raila Junior Makes Demands to Kenya Power Over Some Electricity Prices",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQU1RUnZBZXlhNzBRcTE4NVFkUUo4WVkwemlhVG9KNm05VWFqVnU4VHl1bXl6TENTNkhsWWJqWHZUQUFmcGl5VS1HZDRnV2VYcXIwb0hnY2NfV1RzZHg0R0lzQVdPalhhZjU3WnZhLWhaeGlpSm96SHp5eTZsTTdKcGZLVExYZnR2YUpNVm9rTkwyckpMMF8wdER6QVpQd2xHU0NlcG5CNnljV0RVN3hmLWd6SlVYeHM?oc=5",
+   "source": "Kenyans.co.ke",
+   "via": "Google News",
+   "published": "2026-12-17T14:45:06Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-17T17:58:10Z"
+  },
+  {
+   "id": "644b3ca678f3",
+   "title": "\"You take your daughter\": Judge sets bail terms for Regina's daughter's release",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOazBhaV83VmZZcUxhY2hqa1pQaHAxWEFPbWZTVndzT0JydmgyMWlTTS1NTWRtRnBRVml6ZWNmWDVIbm1feUxOYlVpS1hqRGJDTVhkdlV5dzZyaGFJajZCUmFUVklqdGg2dXBsZUFDcVlFRm5Jc3RmaEtaRWVBSU5Nc1ZLT1M5QlNtWW51SnZ2WF8wOEtiRXJaZ0Z2al9EVU9xemF2TnNZZUwyUWJmWkNuZExJNjZQNXQ1OGZEYTRWWGFOQQ?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-17T12:06:38Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-17T17:58:10Z"
+  },
+  {
+   "id": "6b51c6fb469a",
+   "title": "Body by Design Directors to Face Manslaughter Trial as High Court Rejects Bid to Quash Charges",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEZMUWcydU9NN19oSkpUYmdZNFVocUkyb3RMTGlEdHFCRkcyUFU4WjhGZThpSGM3LVZObGRqTTZnRlFNcjNIZWR5SnpBWDhyYmxsQjA1SFhhd2oxUDVUX1hlelhZbmRaQzVSbXRydm1aMXVrMVk2UXVFckxBSVZEbG5zbHI2ck9Sa3hFTU84bmtNN1QxbWEtVGItYVJUZjFkVVp3THhqQjVvMnRPY1dmYnRqMWVSa3k4cnRzQnR3?oc=5",
+   "source": "Uzalendo News",
+   "via": "Google News",
+   "published": "2026-12-17T11:54:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T17:58:10Z"
+  },
+  {
+   "id": "c976697c13cf",
+   "title": "Kibera Court releases Thandie Gitao on Sh100,000 bail but imposes strict restrictions on her movements and communication",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM2xOVkYtV1Y0b0ZkWHQtMURKZXpGeUJPV1B5azdJLUJQYkdnamRtc0tGblQ5allhTTRJSGVSZk40TW15eFpYSFhUcG1GWU4zb012ZDZaWnNUX3Zmdnc3VDVlX21fVVl4QU9lZEg0dlZURUZlcXZ1RHl3RTlJZUNsOFZZdnhFSGc1UXpvbGFISF9xV0ZlQlFLWUZjUTdiNFZ2ZHdPVmNXc2NYcTNKaXlzNERKTE02d0I3WWFpUkstSXZ6YmhYUy0wdzRscjZHTGxBT1Nrc0E2VVBlWDhmSU92aV9lWGRYakhILVd3?oc=5",
+   "source": "Nyakundi Report",
+   "via": "Google News",
+   "published": "2026-12-17T10:46:27Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T17:58:10Z"
+  },
+  {
    "id": "f20d1c973917",
    "title": "Dorita Macharia murder case: Court frees Thandie Malaika on Ksh100k cash bail",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmlNMVB3ZTVZUEtRWVRCajhMb1oyOGhDSHZnMUdHNnRwdHZjcHc2eUhBeDQyN0dUc0xJZmlybTE5Ukh6QnluMXo2bmFmUWJzWURIVW92VW5WbWt5cFlEQi1TLW96bGdDNjRLb1pBYlAydG52NlZVbW9Fem1TZ0RiNEdaTm5RTWV0eUExSXJqZzdDRXM0OUNjYUZ1a21mZWNJa1dtY3lCV25BcW95Snc?oc=5",
@@ -82,6 +143,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-17T10:04:09Z"
+  },
+  {
+   "id": "b39445b2e59d",
+   "title": "SIMON KIBERA",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoajNVU3JwcVJ6UmZNVnNsMENpaHVWUElac2xHcTVDQWltTlFJLU5oaDl2UW5pX1l2MlZBWHZocmlkREl1MjFzY1RraE5UNTVZNDBTV2hnVGs?oc=5",
+   "source": "https://ripkenya.co.ke/",
+   "via": "Google News",
+   "published": "2026-12-17T08:51:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-17T17:58:10Z"
   },
   {
    "id": "4da9c5336772",

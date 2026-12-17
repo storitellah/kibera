@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T17:58:10Z",
- "new_in_last_run": 6,
+ "generated_at": "2026-12-17T22:15:06Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
@@ -19,9 +19,8 @@
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -55,11 +54,24 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "6c8277dd892e",
+   "title": "The all-seeing eyes: How John Odhiambo paints human emotions",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbjVVQ3R6MzRjQkR4cGhyd0NhMFZYamRiczR5aFJtbWJPXzNlc2hKaWtSYzgwQlVJSkd5R3JGOEJXWC1MeExEY1M1ZmtPQndwNjR1cW1DLXRNdTQ5NHV2cHhXajBKdDdvTk14SUpSSERSSU94Mnp1U0I3NXNWejFVeEFUV213Y3hkSUR3a0VuMEtGVWhyS3NCYlIxR3FoeUk4bW5GRjV6RU1OR0ltWWtmQ0FJazN5Z2I3eWFvb2lrRkZLeDBMSkdqOGE4S3hRdw?oc=5",
+   "source": "Business Daily",
+   "via": "Google News",
+   "published": "2026-12-17T17:45:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-17T22:15:06Z"
+  },
   {
    "id": "9feecff931f9",
    "title": "Court Sets Strict Conditions as Actress Regina Re’s Daughter Gets Bail",
@@ -143,6 +155,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-17T10:04:09Z"
+  },
+  {
+   "id": "a6cf8024670d",
+   "title": "High Court declines to halt manslaughter trial over woman's death after cosmetic surgery",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObGJOY1V1UFhNTzV4czBiWEgyd0w2UW8wRzdKNFNVa3puOGpuUnlFdlBBX0tmeG1aSkg4azNISF9uX00xUlQtSmpPenRZbWlIYjRYSDNkaElmZDV6Qk5wbEhwTjNzekR0ZU0tYW1LWDdhbjYyMlpqNUkyZ0ZOdzNhZ0tUSG0zUW5EdkppdTdYd0M5X2g3MWZBeEpGM2JkRzI5U0hVUTVpaGZVNjBHNDlRdGtxMkVRRmRfeWJMMU1TUEt0My1ELXRr?oc=5",
+   "source": "The Eastleigh Voice",
+   "via": "Google News",
+   "published": "2026-12-17T09:02:14Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T22:15:06Z"
   },
   {
    "id": "b39445b2e59d",

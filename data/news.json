@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T01:49:46Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-17T10:04:09Z",
+ "new_in_last_run": 4,
  "sources": [
   {
    "name": "Google News",
@@ -44,9 +44,8 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
@@ -55,12 +54,47 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
+  {
+   "id": "f20d1c973917",
+   "title": "Dorita Macharia murder case: Court frees Thandie Malaika on Ksh100k cash bail",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmlNMVB3ZTVZUEtRWVRCajhMb1oyOGhDSHZnMUdHNnRwdHZjcHc2eUhBeDQyN0dUc0xJZmlybTE5Ukh6QnluMXo2bmFmUWJzWURIVW92VW5WbWt5cFlEQi1TLW96bGdDNjRLb1pBYlAydG52NlZVbW9Fem1TZ0RiNEdaTm5RTWV0eUExSXJqZzdDRXM0OUNjYUZ1a21mZWNJa1dtY3lCV25BcW95Snc?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-17T09:49:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T10:04:09Z"
+  },
+  {
+   "id": "046ed11b275d",
+   "title": "Malaika Freed on KSh 100,000 Cash Bail in Grandmother Murder Case",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNFJKQmFTQlZmRVdwRU9JZi1uVXQ1MnBSWkRRUDZZTXRkYk5BTWpHMzZ6azc2ckJBWHdBVUNoSzBnQklvaHBRdFdMdTFWYzd6c3VRQVpKNFBQT0t2aHRRa1M5SVg5cDZNSURDTTd5c1dxTUplSGJMMmF2NDZMUUozZnIxeU01QXBFYTE4UzlPdndOMlBfQXVNcVlB?oc=5",
+   "source": "Dawan Africa",
+   "via": "Google News",
+   "published": "2026-12-17T09:10:04Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T10:04:09Z"
+  },
+  {
+   "id": "4da9c5336772",
+   "title": "High Court Rules on Body by Design Case Over Lucy Wambui Kamau’s Death",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGFFeEtGQmtoMm5WblNoXzhXVEJ5X3JpSnZYWHAwLVV4SlRPWF9Ja3dCZ0d0eGxQWmY3SjZSS3kxemZVNnJRYm5vMHFsaGVHQS1UV24yV25sdGlIQ3ZrWUNDNXhIdVBDdUpMVHRpanBKNmotbG8xa3RibnJBREszdkJ3VEpJaC0wUlU0?oc=5",
+   "source": "Nairobi Wire -",
+   "via": "Google News",
+   "published": "2026-12-17T03:44:54Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-17T10:04:09Z"
+  },
   {
    "id": "b29528c0c4aa",
    "title": "High Court clears way for Body by Design manslaughter trial",
@@ -144,6 +178,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-16T19:31:30Z"
+  },
+  {
+   "id": "71c0d989e68a",
+   "title": "Abavukira mu mahanga barahabwa inyigisho ko ‘utamenya iyo ava atamenya n'iyo ajya‘",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVF3TVRMTDYzaEFwdnJKdkd1U0ppc3J1eGN4c1c5WThqdlV4VTVMVHJPNTdxWWw0dnJCbnNiZXAyZTNZLVR1cTNYTndNcXlPLTRmelNSSXNidEFGNUhWOXZNbGRJYjJRRG9kRmRJcDFfMVdWaWFUTGczMXkxSmo4TFFZZFJfZkZ1azZLb3EyLS1tTHJ6Nng4eE8zMGNCTHl0cWNJa3RiZ2ZVSDg1a0N3OQ?oc=5",
+   "source": "IGIHE",
+   "via": "Google News",
+   "published": "2026-12-16T10:57:20Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-17T10:04:09Z"
   },
   {
    "id": "a5fd4e9d309b",

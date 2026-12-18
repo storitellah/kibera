@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-18T12:59:28Z",
- "new_in_last_run": 6,
+ "generated_at": "2026-12-18T19:49:54Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 51
+   "found": 49
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 51
+   "found": 49
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 7
+   "found": 8
   },
   {
    "name": "GDELT",
@@ -54,12 +54,23 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 1
   }
  ],
  "items": [
+  {
+   "id": "f74c04c3c427",
+   "title": "Raila Junior Storms Mathare to Launch Odalo’s Campaign",
+   "url": "https://ghettoradio.co.ke/raila-junior-storms-mathare-to-launch-odalos-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=raila-junior-storms-mathare-to-launch-odalos-campaign",
+   "source": "Ghetto Radio",
+   "via": "Ghetto Radio",
+   "published": "2026-12-18T11:32:39Z",
+   "date_estimated": false,
+   "summary": "Mathare woke up to orange on Thursday. From early morning, women in ODM lesos, youth on motorbikes, and elders from Mabatini, Huruma, Ngei, Mlango Kubwa, Kiamaiko and Mathare North were already gathering, waiting for one man: Raila Amolo Odinga Junior. He did not come alone, and he did not come for…",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-18T19:49:54Z"
+  },
   {
    "id": "76897b9bd450",
    "title": "Court releases Regina Re’s daughter on Sh100,000 cash bail",

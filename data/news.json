@@ -1,28 +1,26 @@
 {
- "generated_at": "2026-12-18T05:36:42Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-18T12:59:28Z",
+ "new_in_last_run": 6,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 48
+   "found": 51
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 48
+   "found": 51
   },
   {
    "name": "Bing News",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "found": 7
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -56,8 +54,9 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
@@ -194,6 +193,18 @@
    "first_seen": "2026-12-17T17:58:10Z"
   },
   {
+   "id": "88da81bba069",
+   "title": "Latifa Akumu murder: Taxi driver, boyfriend to spend Christmas behind bars",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVU5HWGtPdFVEWHJJTkh0dDQwd3dLeXdpVUZtVXFZZ05jUlRvb0gtX1I2UnBJRHE4Ukd6UDE1NlJSSlg2WHVJSlZ4RTJJNjltUDFDWWpJY3lOZFRHcEJMY1V1WkRoV0VwSGlCUjh0UHFMT01NejBabUxoUEF5R1NqZi11amgwcDJITmIzRDVDWWdaWElXT2pmOFdaYVdWWThGcTZvbXgyajd3VnktX0lxcDFwbmw?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-12-17T08:26:49Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-18T12:59:28Z"
+  },
+  {
    "id": "4da9c5336772",
    "title": "High Court Rules on Body by Design Case Over Lucy Wambui Kamau’s Death",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGFFeEtGQmtoMm5WblNoXzhXVEJ5X3JpSnZYWHAwLVV4SlRPWF9Ja3dCZ0d0eGxQWmY3SjZSS3kxemZVNnJRYm5vMHFsaGVHQS1UV24yV25sdGlIQ3ZrWUNDNXhIdVBDdUpMVHRpanBKNmotbG8xa3RibnJBREszdkJ3VEpJaC0wUlU0?oc=5",
@@ -278,6 +289,18 @@
    "first_seen": "2026-12-16T19:31:30Z"
   },
   {
+   "id": "6fd7ec2dd0a7",
+   "title": "Cosmetic surgery death: Court declines to stop charges against Body by Design owners",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFlPY3ZBeFBDNHdXcTlNRGpYS090d3F1STJaaHIxN21lXzRhN056WEZCSC1TdTRRUXo4b0JJRUM4SzNXZW54azlJX3dDTUROQmxuMWxmVjJTRFdXdzZielV0a3ZmNWRpb3NxRThJc3dtVnk0VzJmZkhQT1ltSUc0dkU4RTc0aWJ2RzdyblV2bGZ5ajV2dDFrWTNjNlVrZ3RRbGx2cEh3OHdPUWFLTEJrd0ExZmt1TUgybldPbkhleU12cjN2?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-12-16T16:19:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-18T12:59:28Z"
+  },
+  {
    "id": "004b06787301",
    "title": "Body by Design surgeon, two directors to face manslaughter charges over patient's death",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeU1vTFdLb3RrZFFaeDBwdkFfbEtfaGJweHE3Ym9PTE9KQlU0WGpzb1kzbm1iLVppb21UcWxGTjNMTjFvN1lfcGZsWnQxRzNOMHIxaUNFREY3YjUtcjU0YXpUS1VYMnZ6bmhISENFQzJJcm9mZnBHRWZHTmFUNkQtRmMxQjNQU2tjRWhSMVhyN2hOOHRpSDhwdXZpTHBXdnloRHZJU3BpNTUzMEwtTjhSbGZNbDYyMDh6V2FZQ2R5WjR1SVk?oc=5",
@@ -337,6 +360,18 @@
    "category": "Community & Development",
    "language": "English",
    "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "a55996b2a5be",
+   "title": "YE Africa Top 2026 Photo Gallery",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHQ4WnBoRlpTLXdEUXJBd2QxOWt6RnhocDFnd1BfekhGbWI4VUxQbFYyR0JtTXVYTlNQWlhUVl9QblRpUDN1TDlrbWFtM05CVkFqbDhyM0JvVEt3U1laV2JNemNwQkxOS2RGZFJ4YUVNZnR1dXpLaWxBUG5jUDdhMjlGendfVV9WcW9HcWIxU3pxMWVOMi1xV2dnd1Axc19vSmZrOHdBem0xcFJGOWNsMk9hc3IwREpzMWZ0VU43YmxESkJEOXM4OWNDaVFDMU9TMWdz?oc=5",
+   "source": "Daily News-Record",
+   "via": "Google News",
+   "published": "2026-12-16T05:02:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-18T12:59:28Z"
   },
   {
    "id": "8142a625d494",
@@ -543,6 +578,18 @@
    "first_seen": "2026-12-16T08:41:49Z"
   },
   {
+   "id": "272796f9e0e4",
+   "title": "Diana Kavedza: Judge who jailed Mackenzie now handling 8 other murder cases",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGkyczU4Z0JSZjRJTGNmbW1rYzBoN282WC1hWjEzNXJRYnNkalpzLVBVejZzd2VhSVYzMkxTWFRmcEwySVlScVVVaWNXSkF5b2N0WXVnZXRMU28ycW9Jb0NRRkZyZkhPTVM2RWxtalJTRW5oQlY1ZHpyTm1QNmNzVE8yUFZJSFpCczdXNUhEdV9rVFdlR1owS0UxTS0zbGxCYkRnaFVDdmxQT3lNOU9LT012cENOM2U5VnVMQXR3?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-14T10:02:13Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-18T12:59:28Z"
+  },
+  {
    "id": "87664e374bc5",
    "title": "KIMININI COMBINED FC v KIBERA SOCCER FC | National Super League",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFlYcEU0N2F5S2RpNU4wYV9OOTFjWFNIMUpNZ1VSLU51eWszb2pJVFZETlZBTGotOGtESlNIVlNHM1RmQkppRGFaTkdJd1ZwcmpvZV9CWkEzdE44RTdrUnF0SmNmM3ltUFpRQTNPTFdnYjZ3ZTZuSWp0Zi15d1VLeHZpTFdvRUk3ZmJYcE9pVnFTRHA3NE5ZM29VMXlSbEhEZXprQg?oc=5",
@@ -565,6 +612,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-14T19:37:58Z"
+  },
+  {
+   "id": "c544b5cc7e72",
+   "title": "IEBC boss search clouded by legal, integrity questions",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTZReE8tV0xvUnJ2SUFpMl9MaGRvcWRaZF84dWw3NkFOMEg1TWNQNXlxMkYyV3ptdC1fcjd0dkpSaS1PbWFUS1J0c3lSaVJpSU1jd1YyVDdfU3BjUmVHM2g1WHVnWE5OSTl5Y01oTzRUcjZiWU5PNEFQS0FNX0JDMWZhWmpRZ2FfdFo0RFdwbEtFc2dvZkRmeTUzOVIwZEN0NzEyMW5qTmJ2OE94MGNCQ0FfQQ?oc=5",
+   "source": "The Standard",
+   "via": "Google News",
+   "published": "2026-12-14T03:00:12Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-18T12:59:28Z"
   },
   {
    "id": "c06f85e0a2f1",
@@ -709,6 +768,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "f07ea02732e7",
+   "title": "MOFA v SPITFIRE FC | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekE0Wjh3Q3lXQWt0ZVVWOExaenJEVHJEVGRzN3FaN1V0azVUWEZxaW1oNEdCdllpN3Z2T1E3dWpBemZJUDdFaFJBTW55bUxoTFNwSnR5VGpkUkw0R0hHSTlWcmZlVFpHeENWMjllVDNZWDhPVHZ1aXdzZHIzd1BjeWVfaC1lSnEy?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-13T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-18T12:59:28Z"
   },
   {
    "id": "1026fbca2d28",

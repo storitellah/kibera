@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-19T17:12:00Z",
- "new_in_last_run": 10,
+ "generated_at": "2026-12-19T21:28:51Z",
+ "new_in_last_run": 5,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 53
+   "found": 51
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 53
+   "found": 51
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 7
+   "found": 6
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -55,12 +54,47 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 1
   }
  ],
  "items": [
+  {
+   "id": "1b50e461d3a3",
+   "title": "Kenya Railways suspends Nairobi commuter train services on 5 routes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjNkQmhxRXViRXFMcDdDbFlyaUh5aUxmTGtxUFg4azhUZmw3QTRhcjJNc2VVT3VtQlFLZzNwalh6NS1yTF9zY3BCUEd5Nzlld2VqRGhLRnJucTRwTWtiM2NYYU9LQnRjRUY2ZkZxYjJQQUs1LS1jZ3RYMzBRSEpocXV5alRFSWg3cW1KR3JaZUROUkpIRHg2ZzlDN3V1bWh3a2c?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-19T19:14:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T21:28:51Z"
+  },
+  {
+   "id": "c02bbfd8326f",
+   "title": "Talanta vs BB Bread - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUTEpLM2k2T1dXc08xMWV3WlM0TFNqeUFvcTd5QjhRNGJZa3VyM2ROQ0Z0OXFHWW1SMEs0OWhWM0pSbEROUC1wY0thcWpzRDFQOHlLY3cxdjRuTGlHZTlzb01mLTdmZHU5SGgyaDNn?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-19T18:43:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T21:28:51Z"
+  },
+  {
+   "id": "44eb833387e0",
+   "title": "Kibera Black Stars vs Soy United - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WF9pVHZHNEMyV1BFdUxPYW04cTdSMXhHZWpSQWFXZFpMNEtMUURYMGdDMW1ZaU1BdkItLUhBVU84Yjh3ZTVlZ1FNa3R0aG8ycHdwWDRva1prSmVIT1dZZW12cmEyS055WVZZcVBOel8zbERUYXJXeE9QQUdBaWc?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-19T18:43:35Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T21:28:51Z"
+  },
   {
    "id": "8acc2e640c66",
    "title": "NSL: Kibera Soccer piles more misery on MOFA with historic win as Equity stumble against Fortune",
@@ -7457,6 +7491,18 @@
    "first_seen": "2026-11-11T17:16:12Z"
   },
   {
+   "id": "5c191e8c43c7",
+   "title": "Adongo eyeing Premier League promotion with Kibera Black Stars",
+   "url": "https://citizen.digital/article/adongo-eyeing-premier-league-promotion-with-kibera-black-stars-n387634",
+   "source": "Citizen Digital",
+   "via": "Bing News",
+   "published": "2026-08-02T20:54:00Z",
+   "date_estimated": false,
+   "summary": "Kibera Black Stars team manager Kevin Adongo has set his sights firmly on guiding the side to the FKF Premier League ahead of the upcoming FKF National Super League (FKF NSL) season. Speaking to ...",
+   "category": "Sports",
+   "first_seen": "2026-12-19T21:28:51Z"
+  },
+  {
    "id": "1fec7582b6f8",
    "title": "From trash to checkmate: How chess gives hope to Kibera kids",
    "url": "https://www.msn.com/en-us/news/other/from-trash-to-checkmate-how-chess-gives-hope-to-kibera-kids/vi-AA28r9xh",
@@ -7467,6 +7513,18 @@
    "summary": "In Kibera, one of Nairobi's largest informal settlements, a local NGO is turning recycled plastic into chess sets that are transforming young lives. Producing more than 1,000 sets each month, the ...",
    "category": "Community & Development",
    "first_seen": "2026-12-03T02:38:42Z"
+  },
+  {
+   "id": "0ae7b24abc61",
+   "title": "‎Badi blames poor home form for Kibera Black Stars' mid-table finish, calls for NSL sponsorship",
+   "url": "https://citizen.digital/article/badi-blames-poor-home-form-for-kibera-black-stars-mid-table-finish-calls-for-nsl-sponsorship-n384664",
+   "source": "Citizen Digital",
+   "via": "Bing News",
+   "published": "2026-06-15T01:00:00Z",
+   "date_estimated": false,
+   "summary": "Kibera Black Stars head coach Iddi Badi has attributed his team's ninth-place finish in the National Super League (NSL) to their poor home record and inability to sustain winning runs throughout the ...",
+   "category": "Sports",
+   "first_seen": "2026-12-19T21:28:51Z"
   },
   {
    "id": "c56fc74ddb77",

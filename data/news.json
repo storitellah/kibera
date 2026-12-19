@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-18T19:49:54Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-19T00:40:28Z",
+ "new_in_last_run": 0,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 49
+   "found": 47
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 49
+   "found": 47
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",

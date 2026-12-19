@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-19T09:25:41Z",
- "new_in_last_run": 12,
+ "generated_at": "2026-12-19T17:12:00Z",
+ "new_in_last_run": 10,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 50
+   "found": 53
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 50
+   "found": 53
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 7
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -35,7 +36,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "name": "The Standard",
@@ -49,17 +50,125 @@
   },
   {
    "name": "KBC",
-   "ok": false,
-   "found": 0,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "8acc2e640c66",
+   "title": "NSL: Kibera Soccer piles more misery on MOFA with historic win as Equity stumble against Fortune",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb3ZsSnZDazFLMm1YdlF0eXotaUJsNmV3X3AzY3M5bUtfSS1haE1FMXcyOUdIaUtneUZaT2txcVJaRHY5Q3hMZjk3VU5rdC15Wm1ucVN3Z0dHZ1BtWFY5SEZxUmRrV2dYRW1vbVZkSlFraTgyamVhQzdBcVpXYjhkTTJpZ1NlcHJrSG1wbDQwZ0xiMmJ4SXZQZVQ1MHlYUFJNYXdhS3MwWTFZQVcxTHFVQkRJT0lrV19aTmZCcnhLVUNTdVVpUnZNRklhMUJrYmFZQVVwRjVqTXZUTGFUWTJN?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-19T15:42:37Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "2a7e97a0d8f9",
+   "title": "Kenya Railways restarts Kisumu Safari Train from Kibera for festive season",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOE1lUi1KMVBodnFvaXB2UWxTVGoyeEx1SUNMU3VNV3ZaSlBBd0UtV0lqRU9GcFR5clB3aFhkMzkyQ0JuWjlvS19zaDd6aEFLalotekl2cGFsT1FDVkNrZGVZeXBqNW9hNmRCYUVsNktjYWQ1SWZpcUJPMmFLYVRHcHBydlFldEctOUlveG9WM0ppMi03NTNNWUw0bk83eVZFYmRXZmZoYUdOSWhVOWE3VEQwWnBzdnp1TW5HQV9oZw?oc=5",
+   "source": "Mjengo Hub",
+   "via": "Google News",
+   "published": "2026-12-19T13:05:58Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "1d33c5b64f08",
+   "title": "Kenya Railways reintroduces Kibera-Kisumu train: How to book, fares and schedule",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-19T12:14:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "ccd5c1eba81f",
+   "title": "Nairobi-Kisumu train: How to travel to Kisumu for only Ksh900 this Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHRjREZTQjROWHB6bVVMVzUwWExtMG40U0liR3VORjNyMzhUYVFhX3NTRGIyLUNUZzdDOTVyMzdrMkpVRFdBd3FlcTdiS2hqUUp6OFlhdnVkU3ZkZTdUXzZSUWZwTUhEekFiTlNwLUVLX0tCSk13SVpQM0dJNVBCWHlGQTItU2VKMDdkQk1BY2phQW12Rk45NEFVLU81QWRUY2txLUtTYURsQ1hLcmpfWTcySEJ0Q2lTdGd0dExNSmNZdw?oc=5",
+   "source": "K24 Digital",
+   "via": "Google News",
+   "published": "2026-12-19T11:56:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "90c96fc4dfcc",
+   "title": "Kisumu Safari Train returns with Nairobi departures from Kibera",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qSlF5UDZUcnZyNWlrTy1rUHU2S09jWHptQUVGUll2YjZ4Mk9OT3ZsMEpFeXdWUUJjQVVFenJSQzh3bEVzMU9zdkFEOFI4d240MlNOYnpUSG5xX3hmbUdWS2pDUXZqR0ZZRjRXMVZjMTB1TktXUklfMQ?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-19T10:05:32Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "6f43a167d0be",
+   "title": "Kenya Railways sets Sh900 fare for festive season Kisumu safari train",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXc1UTJXRVdiUWw2VHdCZF9qb0RNNGQ1TmFvc0VtY0dha29Rd0dveGZkQ0d5akk1bHVhQVJqandOcWxXZ2xJMjNLVl9sYzI2WGxiWDNVanVvdUEzek1Ka0wxLTduNklWUDhpWkMtMFdiSHlXZDlEaWVmNll4WXg4NW03UEd2R1EwUVJOY3JkdTg4QU51V0hOOUNZWQ?oc=5",
+   "source": "Capital FM Africa",
+   "via": "Google News",
+   "published": "2026-12-19T09:58:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "89d0d9afd6a2",
+   "title": "Kenya Railways Brings Back Kisumu Safari Train, Announces New Fares",
+   "url": "https://www.tuko.co.ke/kenya/650373-kenya-railways-brings-kisumu-safari-train-announces-fares/",
+   "source": "Tuko",
+   "via": "Tuko",
+   "published": "2026-12-19T09:56:52Z",
+   "date_estimated": false,
+   "summary": "Kenya Railways revives the Kisumu Safari Train for 14 festive trips, with fares from KSh 900 and Nairobi boarding at Kibera due to construction work in 2026.",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "789bef3fbc60",
+   "title": "Missed a bus?: Kenya Railways revives Kisumu safari train, updates fares, time",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXd3a3pjcGVsaE9Dd3NRQTBPcTJJUnRDMVVCaDFWNXp2TjlmbmlQU3pGNjNXUXlkaVc4SVZiT3RKU1dKVkNQdWp4SUxLYVoycTFrLTkxMzFuUVZJSjluRHl5RnRONXl6YWtuV1IwdklOeEc3OFQ4N3RtS2RnVjgxXzhDNVF3dkdvN2NJdVFUdlFqeExoa1VDVlpB?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-19T09:56:52Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "1017e77c8baa",
+   "title": "UK-based Kenyan councillor invites diaspora to share Christmas joy with street families in Kibera",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdlkzTWZDTHpqQWs0QTE0Wnh4ZzJGWXp4TkdlZU56V0toUXFMN2ZkaEZFT3ZJakZSVkdkMER1bFFBQUc5eDFGM25LVnlMUHgtcG1kOXR5VG10VzBXTkk0bWZHbUg0eEV4VGMtS2NhWWZQdWFfdmZFTXExU0dOdkpZQTA3TE5ONXdoME5kNUp1bTZWQXJoOFlWMkcycDVDMFd5TEFhQ3o5ZkdiNW1LT2M3eXkwRk5reGVPR0tJTDdpRTY2bWlYLXB3d2RHOHZ3LWhrQlJqU2ptZGI?oc=5",
+   "source": "The Kenyan Diaspora Media",
+   "via": "Google News",
+   "published": "2026-12-19T09:32:58Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T17:12:00Z"
+  },
   {
    "id": "42fc4aac170a",
    "title": "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera",
@@ -83,6 +192,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "abc698dc3e9e",
+   "title": "Kenya Railways announces return of Kisumu Safari Train, fares starting at Sh900",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0VNYjRlbnFBSHp3a2pTYnFsMTRsU2JDdEs4aGt2QVJxek1qLWtXdER5VGxOeF95ZnlzcFN4NFcxUXZielg5cUJ5X2ticnF6TTItdFhPLUI1Q3FlRldGblFBcHhFemR0SHpDTHpiYlgzVzdmdjRyelB2VXc2dTc1bmtsblJoRHVHc2w0c28yazVCclZqaTBobl9JcDctT2x4WXpHRDJPZFlPb1Y2RTQyMnJudlpYVldmdktB?oc=5",
+   "source": "The Eastleigh Voice",
+   "via": "Google News",
+   "published": "2026-12-19T08:18:05Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T17:12:00Z"
   },
   {
    "id": "87303c641ca4",

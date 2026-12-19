@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-19T00:40:28Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-19T09:25:41Z",
+ "new_in_last_run": 12,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 47
+   "found": 50
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 47
+   "found": 50
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 8
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -50,8 +49,9 @@
   },
   {
    "name": "KBC",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "name": "Ghetto Radio",
@@ -60,6 +60,126 @@
   }
  ],
  "items": [
+  {
+   "id": "42fc4aac170a",
+   "title": "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lZFhfRTk5MlZsQTJsYW9QV1dSbnlKLU44VUxaMmdlbEQ3SG9yWmFRSFJRS0dsRHRDd1pabmltNS1mTHAyYjYwa1ljS1JwS3FDTlBEZTdROHFoOC1OZ0ZieXZwSTE0UWlaUEhucHYyMGZEdzU4aE5RUQ?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-19T09:07:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "650943ffc9a3",
+   "title": "News Comments NSL: Equity eye league summit as Kibera Soccer seek maiden win",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWRyX3FWQ2FLX3hxNXdSczdKYnppd3ZXMTlZU3N3cGFjcWFXSThqRTIyNk1rNnpiZk9hd0VoRi1VZThMaTJDOEFaY0x1TDVLc2Vic3hHcVcyNkZuS1EyLUVMZU1QUHROSENaejlRbnNBR1JOZ3BBSy1mV3ptVk5GT0JZMEZsUW9RN253YTl6MTZ5NkJaNTBXNEM4UTBwSnJLZTRVdkJydER0aVNzU3hCVjNKYi0zbWpZMVA3SlZB?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-19T08:18:21Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "87303c641ca4",
+   "title": "NSL: Equity eye league summit as Kibera Soccer seek maiden win",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmhwM0IyOXNIZVZFM2JZdUllc1hBcnA1Nk5YeHN1dWk4c0NlU2V0cDNFODZjNHF6czRlRFI2YjYyYnd1TlBQMXFrZ3d0VGFVUmRmQWRGeUVMZl9GLXJrQWNhd2hnNGlHUlZEWkgwaU1renE2cGN5NkV3SmUwcjVpeWswUmY4VTFwd0RxZy14MTY2dFk5Z0F1OUZoekZGNWxZUjM5dG9uaGJONlF0WGVaaGNB?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-19T08:17:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "975f16c6b7fa",
+   "title": "Kenya Railways announces Kisumu safari train return for Christmas holidays",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96dWw4RnJDZkI2V1VmcUQxY1Z4b1Z6VGFSNjRDWkgyUmZSTUo4WFdVVXotUzQ3eGhhQW9F?oc=5",
+   "source": "Howl.link",
+   "via": "Google News",
+   "published": "2026-12-19T08:00:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "3e7720fd237d",
+   "title": "Kibera Soccer vs MOFA - Watch Online for Free",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12VFpFWVJsenBVNHBLNGpGUlhNcEpUV2ltWEdkQldHSXY3NW0wd05HcTVMT1VhYkhWVWtBNWFNSVh3MjU5TTFIamt0T25zb3BleFdzOElZcldUcmNTOVZQbGM1VWdOWDhvajFoU2FIWmo?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-19T07:43:03Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "ba5ddca4952f",
+   "title": "Nairobi-Nakuru traffic madness and high fares: How to save time and money by taking Kisumu train",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWhEbnJxM0ZEWjNybmg3NEVWcDBUWFF6MFM4OUlPMnhtRU94QzhhWWZaeWVQd3JiUFdxTGZVSlUyOEtGSWxOYi1oU1hncThMUF91TFhibTg3NnREZFNJcTIxc1RnZk9FdmJXWWZyNW9STll5NjJlSWw4YjBYWUlaUl9PVTc1aUlnWXl6RE1COU9rekRPdnp6dHNRdkxabE5vRU5SbWpEeWpaNjF2UTR2eC1od3RQdTlLOHZaTGxTem5NdUpjdEZpM0s1YUc1Q19kVi1NajNuZTNvS2o3?oc=5",
+   "source": "K24 Digital",
+   "via": "Google News",
+   "published": "2026-12-19T07:36:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "d2b9590379b9",
+   "title": "Kisumu Safari Train returns with Kibera departures",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UTmlnVnBHdHlwdjZnakZJbHp6WFhBeV9iQ0tsRHptZHZRMVZqYkRPZVllQzREeTN3M001RmQ4YzlUTGlIdDNMb1VvcjVWRVQ1cXVrUUNOTTlEQjY0a0hYd0NjQjB2WkhMMjJWd1lUOVhCcXE5T1E?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-19T07:24:47Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "e2e7052f6e10",
+   "title": "Kenya Railways Returns Kisumu Safari Train, Sets Fares and Schedule",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGJzTk9tZ1llQU0yTnluY3Q2elFYNU5MLXVDN0pxaENKWHJyMmVYV2tHY05DSnhRbVNSNGpCU0IxNERJMWhCUndITVNGZGluSmxZdXVpMG1kT1MzelotdVBxNEtGYlB1TjBoV1lvc2oyN3ZVclNDaU9ZM25vSGhsdjZMbmI4Wm5FN3ZUS0xyQnducTRYNVVjZ2NYSQ?oc=5",
+   "source": "Kenyans.co.ke",
+   "via": "Google News",
+   "published": "2026-12-19T07:12:26Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "47997899bc3c",
+   "title": "Kenya Railways Announces Return of Kisumu Safari Train",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDRvV25ET2FJTGZsUjRETVRSam53R0hWTWU1eWdNVGpaZjNvZ0x3dk1uVmJzZWxCWUVUckdpeGhFdmF1NjJlTGltcFowaW5IM0NaVUpSVmlvWmJ3cktWNi1faVNtX0VuQ3ROWmJSY0F0Vk1YcUxlUlV2MHdGVHFIOGJHaVhYbE4zZHJaVzFZNTRfdUM2SG5Wa3JvR0dWVUpiSDNJNQ?oc=5",
+   "source": "Nairobi Leo",
+   "via": "Google News",
+   "published": "2026-12-19T06:50:28Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "b37fb6116b6e",
+   "title": "Kenya Railways reveals Kisumu Safari Train dates, fares for festive season",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmZoN1ppV1EzRTdRalhSNVdCWjRaVFdFOE1kcTk0RUhSYXFmVmxIY1o2bGNhWDdhRnVtRVlkeG5aZkVrdTlOZ2hHT0ZFR252eEFfNEdDUllMZTZSZmxScjNaSXlBdXhmOTlHdm5rX0pQRW1NZ2hTTENablJTM1E0OVFoZjdwLWdFV3llRUlsRGtESFNKNmxySFFOa2YzTnZNX2dJQkE2LVQyUQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-19T06:48:47Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-19T09:25:41Z"
+  },
   {
    "id": "f74c04c3c427",
    "title": "Raila Junior Storms Mathare to Launch Odalo’s Campaign",
@@ -744,6 +864,18 @@
    "summary": "Raila Odinga Junior has pledged to prioritise access to water, education and affordable electricity in Kibera if elected Member of Parliament in the 2027 General Election. Speaking at Bukhungu Grounds in Kibera on Sunday, after attending a church service at Friends Church Makina, Raila Junior said…",
    "category": "Water & Sanitation",
    "first_seen": "2026-12-14T01:06:37Z"
+  },
+  {
+   "id": "5d220bfa84ed",
+   "title": "Kibera residents in jubilation",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbVI4dlVNT2VGcmlEYi1EM2ZJUDRYYTFwMmdCWEVkbmhubGRVa2poZDk5Qm9JdkpQYUJ1OVVVbU1JcnB2MUFhVk9fYm1IQVpieFhFRVpubS1xQzdzRkRBVENZc1BuTVotZWpoc2NLcG5CNDVFWnY1dm1sM18xdnVHcWFSUEp0ejNBVkkwRWhINkpxdE1BTUxZRC1hNmJkd3B6SW9kLUVraVBxZ2pWME5sOE5ISl80T2FJcGxHclpaYjNRRlBMTHZxX1B3?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-13T13:55:04Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-19T09:25:41Z"
   },
   {
    "id": "48fe771a87fa",
@@ -7214,6 +7346,18 @@
    "summary": "In Kibera, one of Nairobi's largest informal settlements, a local NGO is turning recycled plastic into chess sets that are transforming young lives. Producing more than 1,000 sets each month, the ...",
    "category": "Community & Development",
    "first_seen": "2026-12-03T02:38:42Z"
+  },
+  {
+   "id": "c56fc74ddb77",
+   "title": "Three people dead, six rescued after building collapses in Kibera",
+   "url": "https://citizen.digital/article/four-people-rescued-after-building-collapses-in-kibera-n380389",
+   "source": "Citizen Digital",
+   "via": "Bing News",
+   "published": "2026-04-07T21:42:00Z",
+   "date_estimated": false,
+   "summary": "Three people have been killed as six others were rescued following the collapse of a building in the Highrise area of Kibera, Nairobi County.",
+   "category": "Fire & Emergencies",
+   "first_seen": "2026-12-19T09:25:41Z"
   },
   {
    "id": "b3ce0a0f321f",

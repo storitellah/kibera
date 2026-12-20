@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-19T21:28:51Z",
- "new_in_last_run": 5,
+ "generated_at": "2026-12-20T05:16:50Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 51
+   "found": 49
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 51
+   "found": 49
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 6
+   "found": 4
   },
   {
    "name": "GDELT",
@@ -59,6 +59,18 @@
   }
  ],
  "items": [
+  {
+   "id": "e3dd5fdb2c3e",
+   "title": "Kenya Railways Announces Two-Week Suspension of 5 Nairobi Commuter Train Routes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlBGeTFZN3Z0RlJLeTM0MkNYeWdVTkk4VWxmMjBKQ2tCaGtfSFlUOGV4SFZORnJIWXY3a05jQnU1Tm9fVkJfSkM0N2NTZHNMSXFFZV9xeHVKM1FDNUctSlJLQzRZVXN0U1BDSzJwWE84ZkhMX1lvWTZYbnZnWktaQ3o4UzJNWWQ0YzVyaUFpM1JjMXpLRGI3aG01TkUzT0o2VEpNcnJMTEtVY0dlZGFKamZRT2p3R1FKNWNkeVJPdE0?oc=5",
+   "source": "Nairobi Leo",
+   "via": "Google News",
+   "published": "2026-12-20T04:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-20T05:16:50Z"
+  },
   {
    "id": "1b50e461d3a3",
    "title": "Kenya Railways suspends Nairobi commuter train services on 5 routes",
@@ -142,6 +154,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "3c4a0b656d62",
+   "title": "Kenyans in Diaspora Mobilise Christmas Support for Vulnerable Families in Kibera",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZXFSYnBUaG9WNHZCXzVjTGdMS2lkRjRWZUttRTRtR0RIMGdSM2RiOUtuYmw0aTVtM2JCbmhuam0zODRvaS1EODVsSll4Sjh2RzBQb2xZSGhLOEliZXpyQ0Z5ZDFLUUUyNzJOR0dRbnhUYWFvZFR0VG4yOHliei1WWDkzUGZWU1Y1ckF4RlBGRDUyU3pVMFpUY2ctaE5sQnBwQkpmWEVwdnRTZ0dXaGRYaWdDSHhLYnBRQ2hR?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-19T11:06:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-20T05:16:50Z"
   },
   {
    "id": "90c96fc4dfcc",
@@ -779,6 +803,18 @@
    "summary": "",
    "category": "Fire & Emergencies",
    "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "cb4c1a7e557e",
+   "title": "Nairobi rail upgrade targets December 15 completion",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjQnFyZy1SSlEyRTVGZlVncHpwbmZRN3AtRWhEdGtXODJ3TTlDX1prYV9QSVhPc1dTSDBTRVdNRzdxX21iNlBmVUJ1ZEE0U2tQS0JXbmNMc0VGOHktY1dmZ2dabjlfNGE4Tlkwd185c29IeWNrZ1luOQ?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-15T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-20T05:16:50Z"
   },
   {
    "id": "c73102ea77dd",

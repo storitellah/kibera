@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-20T05:16:50Z",
- "new_in_last_run": 3,
+ "generated_at": "2026-12-20T12:36:35Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 49
+   "found": 48
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 49
+   "found": 48
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 4
+   "found": 9
   },
   {
    "name": "GDELT",
@@ -35,7 +35,7 @@
   {
    "name": "Tuko",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "name": "The Standard",
@@ -59,6 +59,30 @@
   }
  ],
  "items": [
+  {
+   "id": "24002c440776",
+   "title": "Nairobi-Kisumu Safari Train: 25 stations where passengers will board and alight",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRF9VUXZuVVEwTWM0ZnRTQUt1VVVFZlVFdUcxMzM4MGs5dHBPOVN2OXg3V0t3LVVBaXN5YmlNLVdaNEpHbU5CcFhRRGw4UkRBdXhTQzlWUkt6YUx3dWxDUFpTMG5Yd0x1Q0Z3WUFGUUdwXzcxa2NuU2hvT0R6UkZRT1IxWFE0eGJBYjVGYVVNNUxuQ3BCVVZXc2YwT2NSY2xYZFBiMXRZaUJTQXdZcFY3SVlKemFQUQ?oc=5",
+   "source": "People Daily",
+   "via": "Google News",
+   "published": "2026-12-20T06:49:20Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-20T12:36:35Z"
+  },
+  {
+   "id": "216a3f1cd3f4",
+   "title": "Kenya Railways suspends commuter trains on five routes",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMEJLR3huMTZ2ZFBTNl9aVmRaVkR4dnJWaURTZThaTG92ZnI3OFQ4LTVncnZsUkJ5Z3BXaEEwa1NlQlN0VDVDTmd4Q0lSZ281YlVUQ21LeUZBSy1EM3ZUVTZCOEc5dEtteW5YLUlhd3VoLXNwalVqeDdMU3dvQk0?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-20T06:29:51Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-20T12:36:35Z"
+  },
   {
    "id": "e3dd5fdb2c3e",
    "title": "Kenya Railways Announces Two-Week Suspension of 5 Nairobi Commuter Train Routes",

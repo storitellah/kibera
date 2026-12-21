@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-21T10:52:30Z",
- "new_in_last_run": 4,
+ "generated_at": "2026-12-21T21:09:22Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 45
+   "found": 44
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 45
+   "found": 44
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 7
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -55,12 +54,23 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
+  {
+   "id": "8bad13d64b4d",
+   "title": "The Mwananchi Party's First Major Courtroom Intervention?",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tbnZXcFJzN2ZKRGVCRm9mMTZ3Ym9XamloQTNWTTBPMDRQUGdrTC11Mk42dkJ0NzBVcEFB?oc=5",
+   "source": "Howl.link",
+   "via": "Google News",
+   "published": "2026-12-21T14:28:25Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-21T21:09:22Z"
+  },
   {
    "id": "ee791116ac4f",
    "title": "From KSh 900: 24 stopovers Kenyans can travel to in new Nairobi-Kisumu train",

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T19:24:31Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-21T00:29:30Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
@@ -15,7 +15,7 @@
   {
    "name": "Bing News",
    "ok": true,
-   "found": 6
+   "found": 8
   },
   {
    "name": "GDELT",
@@ -44,9 +44,8 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
@@ -7622,6 +7621,18 @@
    "summary": "Isabella Juma did what every doting mother would do when pushed to the wall: brace the Middle East dream to fend for her children With the father of her children abandoning them at the hour of need, ...",
    "category": "Community & Development",
    "first_seen": "2026-11-03T02:58:00Z"
+  },
+  {
+   "id": "a583f546d4f4",
+   "title": "NSL: Badi rues missed chances as Kibera Black Stars held by Naivas",
+   "url": "https://citizen.digital/article/nsl-badi-rues-missed-chances-as-kibera-black-stars-held-by-naivas-n376371",
+   "source": "Citizen Digital",
+   "via": "Bing News",
+   "published": "2026-01-26T04:27:00Z",
+   "date_estimated": false,
+   "summary": "Kibera Black Stars head coach Iddi Badi has attributed his side’s 1-1 draw against Naivas to poor finishing, despite what he described as a “dominant performance” from his team in a National Super ...",
+   "category": "Sports",
+   "first_seen": "2026-12-21T00:29:30Z"
   }
  ]
 }

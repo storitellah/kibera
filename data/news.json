@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T00:29:30Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-21T10:52:30Z",
+ "new_in_last_run": 4,
  "sources": [
   {
    "name": "Google News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -54,11 +55,60 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "ee791116ac4f",
+   "title": "From KSh 900: 24 stopovers Kenyans can travel to in new Nairobi-Kisumu train",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRUVCQ3BHU25tNndOQmpVV0c3MUJBb0FkSlJkbFJPdXVXUGNyQzVaaXdJam5qZ0xNLUtXVlZ6dHVWcHJOcGI0VUtTc2toQVVUOHZnZWZqc0k2cmNaOTQzZHdmZlRhQ21BV1haMEF1eG9zdUtTcy1JalJ0UGZXU0poYWxyNlJYVEJWTGVkc0R4ZC1LeXdqLVFNbTZGU0V0cm5UeEhhbXRtc0N4S09yVFhBdXdYYmdJNklTNzZUekVKT2R0NkVObUxFSg?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-21T05:30:15Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-21T10:52:30Z"
+  },
+  {
+   "id": "abe686c382b9",
+   "title": "Kenya Railways Suspends 5 Nairobi Commuter Train Routes for Two Weeks",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkdRb25lQWF3cGZLdndOMFZrRFZ3Z185cDVJWkhSUXkwUjI1cTdsaGNibEhhZU5oQURZUnU1UWxSVlBhZ2ZTemlNSHJETjVOWVp3ekdGanFpeERMNG1jdDdnNEt4RncxcU80Vi05dDFrOFpmTVh1RnpsdkxLeUMwR3hJZjBqQ2JuRi1xRmlEdVN5NG5PS3NtSA?oc=5",
+   "source": "Nairobi Wire -",
+   "via": "Google News",
+   "published": "2026-12-21T03:57:57Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-21T10:52:30Z"
+  },
+  {
+   "id": "3699013b2a89",
+   "title": "Nairobi-Kisumu new safari train: All 24 areas and stopovers Kenyans can travel to across 4 counties",
+   "url": "https://www.msn.com/en-xl/news/other/nairobi-kisumu-new-safari-train-all-24-areas-and-stopovers-kenyans-can-travel-to-across-4-counties/ar-AA2k1vqO",
+   "source": "Tuko News",
+   "via": "Bing News",
+   "published": "2026-12-20T21:30:15Z",
+   "date_estimated": false,
+   "summary": "Kenya Railways revives the overnight Kisumu Safari Train, with 24 stopovers, seven round trips and fares from KSh 900. Nairobi boarding moves to Kibera this year.",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-21T10:52:30Z"
+  },
+  {
+   "id": "b029d627ee65",
+   "title": "Sharks whip City Stars to remain on top of NSL table",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWN4YVpMYjdHc1hjeWFfZGZMdkRSS3pmWTFpRnVjd2lCYVFqMzdXc3p6cXltaGhCZ0tQV2dnSHhXNjE2R1p4MFd1MkVjYVhnOHFDSWNaRXdjRmJBVmxGSGtxbVJ3Q1JRUElVRFdxNDJVSVJOVmNTSExfUURNSkZZZzRnN2Y?oc=5",
+   "source": "dailysport.co.ke",
+   "via": "Google News",
+   "published": "2026-12-20T20:57:53Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-21T10:52:30Z"
+  },
   {
    "id": "24002c440776",
    "title": "Nairobi-Kisumu Safari Train: 25 stations where passengers will board and alight",

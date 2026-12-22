@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-22T02:44:06Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-22T10:29:07Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 43
+   "found": 44
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 43
+   "found": 44
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 7
+   "found": 9
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -49,8 +50,9 @@
   },
   {
    "name": "KBC",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "name": "Ghetto Radio",
@@ -118,6 +120,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-21T10:52:30Z"
+  },
+  {
+   "id": "86de381aebbc",
+   "title": "Talanta v BB FC | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZmFGM1RMQ09wdW5HcWZLMVl0Z1VlRHM3eGJBRG85ZDBzRkExRjE0VzZCeGtRVC1seE5qbHIxVjZBSVk2QnJQQjh1bEtpYnEtS0ozS0lycHRobGpGdDluV00wWlNGU2tnSk5LMi1uS1ZYSDhPeUdPOFVDdlJibnJKNUFaSW0?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-20T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-22T10:29:07Z"
   },
   {
    "id": "24002c440776",
@@ -610,6 +624,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-17T10:04:09Z"
+  },
+  {
+   "id": "ac27bc3a7696",
+   "title": "Naivas v SPITFIRE FC | National Super League",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTTJUc3I4VnJBSkNaYmFickVYX2V6QW1Tc29VSGhGbzdtSWM2ajVKcTkxbU1hMXFwVVdEWnhPN3VBOWxCUHlvNjBQZjgwMU1oUk44WXc3Rk85Rkg4WDdNVFBiazR3eWNiUEsxNEJ2ejlFcHc2d0FUYU9JMlhOUVpjaW5EQjBRWThMbkdZ?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-17T01:25:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-22T10:29:07Z"
   },
   {
    "id": "b29528c0c4aa",

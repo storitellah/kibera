@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-21T21:09:22Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-22T02:44:06Z",
+ "new_in_last_run": 0,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 44
+   "found": 43
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 44
+   "found": 43
   },
   {
    "name": "Bing News",

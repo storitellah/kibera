@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-23T10:25:11Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-23T19:08:02Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 40
+   "found": 29
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 40
+   "found": 29
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 7
+   "found": 11
   },
   {
    "name": "GDELT",
@@ -60,6 +60,42 @@
   }
  ],
  "items": [
+  {
+   "id": "c3825a966e33",
+   "title": "KENYA-NAIROBI-BALLET PERFORMANCE-KIBERA SLUM",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHpiMlYzTG5uMHowaVBwM1JrSDR4QmNEQy1EbDk1QnpwcWxZb1JKQk1VV2tHQkZZMGtsWkFWWXpiVVB2WXJNQWZId3ZGMGtTUWgtWEhMNmhOMnBaZklBTmlSUkQ2RDZMTXRXbUR5RTJaZ21JdmVZTk82ZVNJc3RSX2RvYi1vMkpERjE1YzFDTmJXekpy?oc=5",
+   "source": "Big News Network.com",
+   "via": "Google News",
+   "published": "2026-12-23T17:46:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-23T19:08:02Z"
+  },
+  {
+   "id": "ff566918aa6c",
+   "title": "Young ballet dancers celebrate Christmas in Nairobi, in photos",
+   "url": "https://www.daytondailynews.com/nation-world/young-ballet-dancers-celebrate-christmas-in-nairobi-in-photos/article_6e72776f-91d6-5d02-942e-dee345f27758.html",
+   "source": "Bozeman Daily Chronicle",
+   "via": "Google News",
+   "published": "2026-12-23T12:04:19Z",
+   "date_estimated": false,
+   "summary": "Young dancers rehearse along railway tracks and sweep feather fans through the air during Project Elimu’s annual Christmas ballet celebration in Kibera, Nairobi.This is a photo gallery curated by AP ...",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-23T19:08:02Z"
+  },
+  {
+   "id": "2aedc5e4deed",
+   "title": "Senior Principal Kadhi Quits Judiciary After 14 Years To Pursue Politics",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93Z0NMcGY5dHBISWZZZGJHS05Oa0FURktHVk5RcUhVc0FmVnpvSTQzZVNMYXBrOHNjeDZ3WXctcTBkZktRWjdIa3B3YUlQQzY2cHAxdW90YS1XLUt6dXNzMjR6TWJvR0NBR0FSVVJVX19YazR0TlVBNFFPQ0U?oc=5",
+   "source": "The Kenya Times",
+   "via": "Google News",
+   "published": "2026-12-23T11:49:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-23T19:08:02Z"
+  },
   {
    "id": "a80c85e89cd0",
    "title": "Kibera Black Stars head coach on Jesse Were's effect in the dressing room",

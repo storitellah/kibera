@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-22T19:27:20Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-23T01:29:04Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 40
+   "found": 45
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 40
+   "found": 45
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 7
+   "found": 9
   },
   {
    "name": "GDELT",
@@ -70,6 +70,18 @@
    "summary": "",
    "category": "Crime & Security",
    "first_seen": "2026-12-21T21:09:22Z"
+  },
+  {
+   "id": "de8c0d1a57d6",
+   "title": "YouthConnekt: Imishinga 20 yahize indi ku rwego rw’intara yahembwe",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLS1WMF9SVVpiYi16XzdpR1RYZkJyWGFPc0w0QjY3RWZ3X1dacV9vZVE3UTFDTzNZMWVzdzFuV0ZTQ2Q3LU45TmpIMlFUTVBqbEh5WnNkTTg5cThUV0hyQVhnRWxDYkRRVVhhN3dMU1lhUnJoQ0lGZHBkWnkxM05CNHJJeEdZTzJhNXpWSXBoY2ZtbWFkMWVrUF9CQ1daR2xUQWtB?oc=5",
+   "source": "IGIHE",
+   "via": "Google News",
+   "published": "2026-12-21T12:28:22Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-23T01:29:04Z"
   },
   {
    "id": "ee791116ac4f",
@@ -166,6 +178,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-20T05:16:50Z"
+  },
+  {
+   "id": "0a328398030b",
+   "title": "Nairobi pipeline repairs to disrupt water for about 24 hours",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RdG9Qc0NTN3FiXzUtbWplUTBhVVZ1U1JiUnIwUEpGMmdtTjFFbERkVlhYVjN1anllbE1qVVItUnRna29laElZdkZhcngtbEpZbDhXSnVySjVzMUNFRjFCZ1BMUTZscEZldVNPTHBJWQ?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-19T21:27:40Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-23T01:29:04Z"
   },
   {
    "id": "1b50e461d3a3",

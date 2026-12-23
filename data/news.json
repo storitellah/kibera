@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-23T01:29:04Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-23T10:25:11Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 45
+   "found": 40
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 45
+   "found": 40
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 9
+   "found": 7
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -59,6 +60,18 @@
   }
  ],
  "items": [
+  {
+   "id": "a80c85e89cd0",
+   "title": "Kibera Black Stars head coach on Jesse Were's effect in the dressing room",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVdFai12VTlRMHpkVnRNTmVqZ2RGRjRocVdacE52WEh2d0xKaDgtb1BoQ3BranFaRUV1VmdpOEdMNFotVmtoWmVTWnVtT2Y2TGdKSldQbm8yaXRyNFBhcERxQVpIRGp5VTRTVzVhaTJ4eGp0eE5LWW9FdWdyVXFYclVXREVxMDhuY1lpTVktSmJZaTNXTmVQVWo5UTY4VWNmLVJDbVp6eWVFdVRuSVpQbFkyNjZtZ2Jjc3p5Wkg2OEo?oc=5",
+   "source": "Mozzart Sport Kenya",
+   "via": "Google News",
+   "published": "2026-12-23T06:23:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-23T10:25:11Z"
+  },
   {
    "id": "8bad13d64b4d",
    "title": "The Mwananchi Party's First Major Courtroom Intervention?",

@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-24T10:39:38Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-24T18:56:04Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 22
+   "found": 23
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 22
+   "found": 23
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 9
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -310,6 +311,30 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "1b4ba995c27b",
+   "title": "Kenyans in Diaspora Mobilize Christmas Support for Vulnerable Families in Kibera",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdU8tTlFoSjRMOXdZUy1BODBPelk4SWZoVEd1U0xpVW9rdG5WdXg5NmhyNjZvaGV1Mno2MEtidGxiM3hvX3h0aHlfd002dlZJWXVQM3BKc2J2TU1Ec2t5YWRjMDlZbzFuSUNPa0hiYk80S21hTnJtTlQ5ZjdJMXVfNVNta3Q2SGZNUEktc05DQTdmY0s1TWllZWdjWjZURVMzbHZqQklCdmtZQU5XQ3Y0c2NRcThMU3U2d2F4M1FZbmtac0JEU0F5ZTJuOTJsODRxUjNxbmRQN2ptdHpsN0E?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-19T15:02:51Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-24T18:56:04Z"
+  },
+  {
+   "id": "57458deacf7e",
+   "title": "Aliyeshtakiwa kwa kumuuwa nyanyake aachiliwa kwa dhamana baada ya kuzuiliwa siku 48",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcThBZDU5YW44cV8xQVFrbDYxal93OC0yeFhpU1BzWGJiOUhVWTljN3ZuOUFRZmlsbTJZRUlmOXdfd2hBdzhsY1FFQXpZSDN1U1ZXNDhwQ2hSM0dDNE5xZG1HM2lIc2paR3l0d2RuZXRfbFZEdjJKdDVCbDhyTzNSVlgzcFo4RnRpQm9ZdkZiN25xMlQwc2tWeDVFUWlIVmYxYUxZb0habVByQl9tcUQxMS1aaG5MWlhhYktoa1h3?oc=5",
+   "source": "Taifa Leo",
+   "via": "Google News",
+   "published": "2026-12-19T14:24:06Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-24T18:56:04Z"
   },
   {
    "id": "2a7e97a0d8f9",

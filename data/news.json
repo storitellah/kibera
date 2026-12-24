@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-23T19:08:02Z",
+ "generated_at": "2026-12-24T01:33:26Z",
  "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 29
+   "found": 26
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 29
+   "found": 26
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 10
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Capital FM",
@@ -45,8 +44,9 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
@@ -61,6 +61,18 @@
  ],
  "items": [
   {
+   "id": "41bdf9e792ce",
+   "title": "Ballet dancers from informal settlements perform during ballet show in Kibera slum in Nairobi, Kenya",
+   "url": "https://english.news.cn/20261224/a2fd367627c44f6b9e6496f7e50ec929/c.html",
+   "source": "Xinhua",
+   "via": "Google News",
+   "published": "2026-12-23T23:43:28Z",
+   "date_estimated": false,
+   "summary": "Ballet dancers from informal settlements perform during a ballet show in Kibera slum in Nairobi, the capital of Kenya, Dec. 22, 2026. (Photo by Henry Naminde/Xinhua) Ballet dancers from informal ...",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-24T01:33:26Z"
+  },
+  {
    "id": "c3825a966e33",
    "title": "KENYA-NAIROBI-BALLET PERFORMANCE-KIBERA SLUM",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHpiMlYzTG5uMHowaVBwM1JrSDR4QmNEQy1EbDk1QnpwcWxZb1JKQk1VV2tHQkZZMGtsWkFWWXpiVVB2WXJNQWZId3ZGMGtTUWgtWEhMNmhOMnBaZklBTmlSUkQ2RDZMTXRXbUR5RTJaZ21JdmVZTk82ZVNJc3RSX2RvYi1vMkpERjE1YzFDTmJXekpy?oc=5",
@@ -71,6 +83,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-23T19:08:02Z"
+  },
+  {
+   "id": "75016eafcb6d",
+   "title": "Young ballet dancers celebrate Christmas in Nairobi, in phot...",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWtzUld0aUJiQWhfWlZzT183Z2RxT1RKS2NieTJtWGhBeEdTNWpqV3VUdWY1b3BIbF9qSFlmb2ZRczNEZXcwd08weDRfQ2syQzJwMGRoclE3WG5SdzFsUW5LcVJhUWVCUjZacjdjNGR5OXhleVVfYmJGLWZKSWtOWnhqZ1FhVEtqVUxCbjNGbmRid0hmSUFoUXA2VEZrTUdpa2VRSC12Zl8?oc=5",
+   "source": "seMissourian",
+   "via": "Google News",
+   "published": "2026-12-23T12:25:39Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-24T01:33:26Z"
   },
   {
    "id": "ff566918aa6c",
@@ -299,6 +323,18 @@
    "summary": "",
    "category": "Arts & Culture",
    "first_seen": "2026-12-19T17:12:00Z"
+  },
+  {
+   "id": "26a44d190821",
+   "title": "Kisumu Safari Train returns with Kibera boarding through January 11",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XWi0wUFNhbExJeGNjNTZSTmllX0M5OW9vQUxNVHk1MzJkVTVrSnBTRU9qM0NtdUd4ODFGSnlkUVNQQUJEYmJMb09TbkdiekVvdlhQUmlWcEdCZUphMVhEMGEyWG1Cd3ZUZ2VpZUVncFlucy1qcUNyOA?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-19T12:17:41Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-24T01:33:26Z"
   },
   {
    "id": "1d33c5b64f08",

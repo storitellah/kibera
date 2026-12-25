@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-25T01:26:53Z",
- "new_in_last_run": 3,
+ "generated_at": "2026-12-25T10:47:18Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 28
+   "found": 26
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 28
+   "found": 26
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 9
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -50,16 +49,31 @@
   },
   {
    "name": "KBC",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "7196836bbfc1",
+   "title": "KOT Claps Back as Kalonzo Vows to Scrap Affordable Housing",
+   "url": "https://ghettoradio.co.ke/kot-claps-back-as-kalonzo-vows-to-scrap-affordable-housing/",
+   "source": "ghettoradio.co.ke",
+   "via": "GDELT",
+   "published": "2026-12-25T10:15:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Housing & Land",
+   "language": "English",
+   "first_seen": "2026-12-25T10:47:18Z"
+  },
   {
    "id": "22e7fd75ddd4",
    "title": "In Pics: Christmas ballet performance in Kenya's Kibera",
@@ -527,6 +541,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-19T09:25:41Z"
+  },
+  {
+   "id": "3aa240b45126",
+   "title": "MOFA Standings, Matches, Stats and Results",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UWl8yb2F4eDdEQi1jWFZzdnF5c1VCREktS3FUVS1zS05JSlh1bFN4MGVlR2M5Ujh3UEhGN0dEQ1RKVXB5TTNkWlJiR1dHMnRrZG1YOXRFUTE?oc=5",
+   "source": "APWin",
+   "via": "Google News",
+   "published": "2026-12-19T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-25T10:47:18Z"
   },
   {
    "id": "3e7720fd237d",

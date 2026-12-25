@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-25T10:47:18Z",
+ "generated_at": "2026-12-25T18:50:09Z",
  "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 26
+   "found": 25
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 26
+   "found": 25
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 9
+   "found": 7
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -44,8 +45,9 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
@@ -55,9 +57,8 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
@@ -73,6 +74,30 @@
    "category": "Housing & Land",
    "language": "English",
    "first_seen": "2026-12-25T10:47:18Z"
+  },
+  {
+   "id": "64297a24d890",
+   "title": "A tourist visits Nairobi’s Kibera - a local explains what happens to phone snatchers",
+   "url": "https://www.msn.com/en-us/news/other/a-tourist-visits-nairobi-s-kibera-a-local-explains-what-happens-to-phone-snatchers/vi-AA2kkLCJ",
+   "source": "Indigo Traveller",
+   "via": "Bing News",
+   "published": "2026-12-25T07:01:50Z",
+   "date_estimated": false,
+   "summary": "Indigo Traveller explores Nairobi’s Kibera neighborhood with a local guide who explains how residents deal with crime and safety concerns. He discovers shoes hanging from overhead cables, which ...",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-25T18:50:09Z"
+  },
+  {
+   "id": "380d913b6135",
+   "title": "A school in Nairobi’s Kibera educates 250 children and provides a home for 29 orphans",
+   "url": "https://www.msn.com/en-us/news/other/a-school-in-nairobi-s-kibera-educates-250-children-and-provides-a-home-for-29-orphans/vi-AA2kki3B",
+   "source": "Indigo Traveller",
+   "via": "Bing News",
+   "published": "2026-12-25T07:01:31Z",
+   "date_estimated": false,
+   "summary": "Indigo Traveller visits a community school in Nairobi’s Kibera neighborhood that educates approximately 250 children and provides accommodation for 29 orphans. Staff explain how free meals encourage ...",
+   "category": "Education",
+   "first_seen": "2026-12-25T18:50:09Z"
   },
   {
    "id": "22e7fd75ddd4",

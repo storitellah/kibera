@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-24T18:56:04Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-25T01:26:53Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 23
+   "found": 28
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 23
+   "found": 28
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 9
+   "found": 8
   },
   {
    "name": "GDELT",
@@ -60,6 +60,18 @@
   }
  ],
  "items": [
+  {
+   "id": "22e7fd75ddd4",
+   "title": "In Pics: Christmas ballet performance in Kenya's Kibera",
+   "url": "https://english.news.cn/20261225/cd4b582747964cec9d2011299cc7cf76/c.html",
+   "source": "Xinhua",
+   "via": "Google News",
+   "published": "2026-12-24T18:55:15Z",
+   "date_estimated": false,
+   "summary": "NAIROBI, Dec. 25 (Xinhua) -- A ballet performance held ahead of Christmas drew a large crowd Tuesday in Kibera, Kenya's largest informal settlement in the capital, Nairobi.",
+   "category": "General",
+   "first_seen": "2026-12-25T01:26:53Z"
+  },
   {
    "id": "41bdf9e792ce",
    "title": "Ballet dancers from informal settlements perform during ballet show in Kibera slum in Nairobi, Kenya",
@@ -7756,6 +7768,18 @@
    "first_seen": "2026-10-21T14:41:27Z"
   },
   {
+   "id": "2dfdd4968653",
+   "title": "How Kibera women turned water access into savings, business growth",
+   "url": "https://www.standardmedia.co.ke/nairobi/article/2001556451/how-kibera-women-turned-water-access-into-savings-business-growth",
+   "source": "standardmedia.co.ke",
+   "via": "Bing News",
+   "published": "2026-08-28T06:22:00Z",
+   "date_estimated": false,
+   "summary": "For Rosemary Akinyi, water was once a costly burden that ate into the modest earnings from her fish business. The trader, who lives and works in Makina, Kibera, used to walk about four kilometres in ...",
+   "category": "Water & Sanitation",
+   "first_seen": "2026-12-25T01:26:53Z"
+  },
+  {
    "id": "ca2a5dc860c3",
    "title": "Kibera group Heha Movers become internet sensation with their funny skits, memes go viral",
    "url": "https://www.msn.com/en-xl/africa/kenya/kibera-group-heha-movers-become-internet-sensation-with-their-funny-skits-memes-go-viral/ar-AA2aIAI4",
@@ -7838,6 +7862,18 @@
    "summary": "Isabella Juma did what every doting mother would do when pushed to the wall: brace the Middle East dream to fend for her children With the father of her children abandoning them at the hour of need, ...",
    "category": "Community & Development",
    "first_seen": "2026-11-03T02:58:00Z"
+  },
+  {
+   "id": "c83af687ee9f",
+   "title": "NSL: Kibera victory over Soy has Coach Juma purring",
+   "url": "https://citizen.digital/article/nsl-kibera-victory-over-soy-has-coach-juma-purring-n377566",
+   "source": "Citizen Digital",
+   "via": "Bing News",
+   "published": "2026-02-15T21:45:00Z",
+   "date_estimated": false,
+   "summary": "Kibera Black Stars assistant coach Tom Juma, has hailed his side’s strong start to the second half of the season after securing a crucial victory 1-0 over Soy in the National Super League at the ...",
+   "category": "Sports",
+   "first_seen": "2026-12-25T01:26:53Z"
   },
   {
    "id": "a583f546d4f4",

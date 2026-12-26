@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-26T01:19:26Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-26T10:17:37Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 25
+   "found": 19
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 25
+   "found": 19
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 10
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "name": "Capital FM",
@@ -45,22 +44,35 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",
-   "ok": false,
-   "found": 0,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "f5c9c5a89042",
+   "title": "Hanifa kicks off youth voter registration push in Kibra, Mathare, Mukuru and Korogocho",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTNzMFpEMjR1TkRaNHpLZThjMi1yT3Y1eXFBSHdzb2FSREJ3ZENLd3pPTDJvLTRCSEV1bFpBa3dmd2o2a1hDSUlLdTA2eHgtMWtEaW4zdlZHa0h3dUtXYVlZeFUtTXpfOXlRaE14ZXpFaV85WmZIX3Q3VVBuNkZBU19JYXExSEtIRm9VS2JYckRHNjd2WTBobXJQUnkxNERBYmZ5d3A0alcyUlhCWVVYUi00ZkN1YnVCZ004ZkNveS03M25ibGpj?oc=5",
+   "source": "K24 Digital",
+   "via": "Google News",
+   "published": "2026-12-26T09:26:57Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-26T10:17:37Z"
+  },
   {
    "id": "7196836bbfc1",
    "title": "KOT Claps Back as Kalonzo Vows to Scrap Affordable Housing",
@@ -85,6 +97,18 @@
    "summary": "Indigo Traveller explores Nairobi’s Kibera neighborhood with a local guide who explains how residents deal with crime and safety concerns. He discovers shoes hanging from overhead cables, which ...",
    "category": "Crime & Security",
    "first_seen": "2026-12-25T18:50:09Z"
+  },
+  {
+   "id": "4be301204113",
+   "title": "A tourist visits Nairobi’s Kibera - locals show him what life is like for children growing up there",
+   "url": "https://www.msn.com/en-in/news/other/a-tourist-visits-nairobi-s-kibera-locals-show-him-what-life-is-like-for-children-growing-up-there/vi-AA2kk7IX",
+   "source": "Indigo Traveller",
+   "via": "Bing News",
+   "published": "2026-12-25T07:01:50Z",
+   "date_estimated": false,
+   "summary": "Indigo Traveller explores Nairobi’s Kibera neighborhood, visiting family homes and learning about the conditions in which local children grow up. His guide Kevin introduces him to the community and ...",
+   "category": "Community & Development",
+   "first_seen": "2026-12-26T10:17:37Z"
   },
   {
    "id": "380d913b6135",

@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-26T10:17:37Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-26T17:44:51Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 19
+   "found": 17
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 19
+   "found": 17
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 8
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -44,9 +45,8 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
@@ -55,9 +55,8 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
@@ -133,6 +132,18 @@
    "summary": "NAIROBI, Dec. 25 (Xinhua) -- A ballet performance held ahead of Christmas drew a large crowd Tuesday in Kibera, Kenya's largest informal settlement in the capital, Nairobi.",
    "category": "General",
    "first_seen": "2026-12-25T01:26:53Z"
+  },
+  {
+   "id": "a3a1c1497346",
+   "title": "Action in Kibera slum, Nairobi, Kenya (2018) by JR - For Sale",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHZmxKYUNUOE9JYnQyNkd4ejVrb3NEcms1WjgtdGhMNHk2bUU1Z2hZS2dHNmszRWQ4dDVMRWZ6TVNtSDNOckV4bmg3Y0E5Rm5YTEV3cXVrWjkwVk0yMUpxXzMyWUpVenEyT1JGSTBUUmhmYjFEbGxIMHV3?oc=5",
+   "source": "Artsy",
+   "via": "Google News",
+   "published": "2026-12-24T18:09:29Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-26T17:44:51Z"
   },
   {
    "id": "41bdf9e792ce",

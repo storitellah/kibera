@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T18:50:09Z",
- "new_in_last_run": 2,
+ "generated_at": "2026-12-26T01:19:26Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
@@ -15,7 +15,7 @@
   {
    "name": "Bing News",
    "ok": true,
-   "found": 7
+   "found": 10
   },
   {
    "name": "GDELT",
@@ -45,15 +45,14 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
    "ok": false,
    "found": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "name": "Ghetto Radio",
@@ -7841,6 +7840,18 @@
    "summary": "Heha Movers, a Kibera-based moving company, steals hearts with a viral mock-interview skit blending humour and a genuine call for Nairobi’s youth to unite.",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-11-11T17:16:12Z"
+  },
+  {
+   "id": "b10c8d31243c",
+   "title": "Nairobi is bulldozing the Kibera settlement for a housing project, but who really benefits?",
+   "url": "https://scroll.in/article/1094744/nairobi-is-bulldozing-the-kibera-settlement-for-a-housing-project-but-who-really-benefits",
+   "source": "Scroll",
+   "via": "Bing News",
+   "published": "2026-08-10T14:59:00Z",
+   "date_estimated": false,
+   "summary": "Residents of Soweto Zone D clear the remains of demolished structures following government-planned demolitions carried out to make space for a state affordable housing programme at the Kibera informal ...",
+   "category": "Housing & Land",
+   "first_seen": "2026-12-26T01:19:26Z"
   },
   {
    "id": "5c191e8c43c7",

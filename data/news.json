@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:44:51Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-26T22:02:23Z",
+ "new_in_last_run": 0,
  "sources": [
   {
    "name": "Google News",
@@ -15,13 +15,13 @@
   {
    "name": "Bing News",
    "ok": true,
-   "found": 8
+   "found": 11
   },
   {
    "name": "GDELT",
    "ok": false,
    "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Capital FM",
@@ -45,8 +45,9 @@
   },
   {
    "name": "Nation",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KBC",

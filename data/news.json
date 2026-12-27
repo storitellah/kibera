@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T13:37:09Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-27T19:52:45Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
@@ -15,7 +15,7 @@
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 10
   },
   {
    "name": "GDELT",
@@ -229,6 +229,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-23T10:25:11Z"
+  },
+  {
+   "id": "e1b81e67425c",
+   "title": "Afristar boosts maternal and newborn healthcare in Kibera",
+   "url": "https://www.the-star.co.ke/news/2026-11-29-afristar-boosts-maternal-and-newborn-healthcare-in-kibera",
+   "source": "The Star",
+   "via": "Bing News",
+   "published": "2026-12-22T16:01:00Z",
+   "date_estimated": false,
+   "summary": "A double dose of joy! Afristar’s Executive General Manger Mr. Zhou Jian, fondly known as James, cradles baby James as his beaming mother, Christine Akinyi, proudly holds her Toto Care Box./HANDOUT ...",
+   "category": "Health",
+   "first_seen": "2026-12-27T19:52:45Z"
   },
   {
    "id": "8bad13d64b4d",
@@ -1106,6 +1118,18 @@
    "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
    "category": "Community & Development",
    "first_seen": "2026-12-16T08:41:49Z"
+  },
+  {
+   "id": "44e85a12d630",
+   "title": "BBC reports challenges facing families in Nairobi’s Kibera slum",
+   "url": "https://newsrescue.com/kibera-families-facing-challenges-bbc/",
+   "source": "NewsRescue",
+   "via": "Bing News",
+   "published": "2026-12-15T16:00:00Z",
+   "date_estimated": false,
+   "summary": "BBC News identifies crime, teenage pregnancy and a lack of safe spaces for children among challenges for families in Nairobi’s Kibera slum.",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-27T19:52:45Z"
   },
   {
    "id": "31fd7141f283",

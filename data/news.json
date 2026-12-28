@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-28T01:21:13Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-28T11:51:20Z",
+ "new_in_last_run": 12,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 15
+   "found": 22
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 15
+   "found": 22
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 10
+   "found": 11
   },
   {
    "name": "GDELT",
@@ -62,6 +62,78 @@
  ],
  "items": [
   {
+   "id": "f41925b0f40c",
+   "title": "Diaspora community brings Christmas cheer to vulnerable families and children in Kibera",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWEdIdTBDWGdvMzV2OXp0Y3lUYkppemV0YjJVRDVEV1duZnRuSnZSQ0dsNnNzUWtfbHltYUloRGhxN3Iyem12U0h3UnhnNTQxd0I0SVFkUUVSdGhNS3JaLXVkWkJmdEZXWmxuTTJvb3VtZEtwX1VwTVM0NGFRQTU3N29xdHNtdnlBeGFydDNDdWEzYmo2S05PSGotek02WFFsQjlWWU1WLVlwNDZSMHpydExsUWp0QnNQcFBuVWFCdzRlS0ZGTHdNNDRmbw?oc=5",
+   "source": "The Kenyan Diaspora Media",
+   "via": "Google News",
+   "published": "2026-12-28T09:05:02Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "35124ba8c569",
+   "title": "Kenya Railways Announces Fares for Kisumu Safari Train Ahead of New Year 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdGhtQUJSdWFuMHRsUS1zSkU5SU1yeGVzNUhzVmxQTmNObDlsNHhkb29JbE9OWFhZeEU1UzV4b0RPeUc0Vzc2TTBEOF9JNVl5SGtwczNZc3lScG1UaEZkZ0Q4TEllUVd2VjlPdXhCNXFldnNlaXhyVXQ4Q2RZU2I2cU9uTGtpYkdMRjNLTU8wMEVWT2JOdThWTk12Q1d1R05IcUw5QnEtejdqUTQ4ZllNMTlMNG5MWnZR?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-28T04:22:33Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "6e61953ca9fd",
+   "title": "Kisumu Safari train to run from Kibera until January 11",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50UWh1OE5SMFlWYmNmd0xLMk1mTnBIbGFzZWx1TnRGQW96REtXajJuUlRtZGFMTm9HNGZBeXBWQ0dCbkdQQnMwR25CQ1EtNGNxN2IybFFSbjBGYTRuLW1SSzBrcHpFNVFaOFk3MUhnQXpJblhP?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-28T04:13:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "fbd6beabd9c8",
+   "title": "Latifa murder case puts Kenya’s femicide law gap in focus",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FaWZnOUFaamNUVEZhVlNxTW90OWNkZU1WWEk3dnhCeDJqX2xwZWJHd2tlZF9uZGdjTE1QdTFtN1hpcGdfSXp3MkotR1FUY3N4UlpKZXVtdTJjU1RiZGNDZC1ZcjJHMmYyaWE5eThuVQ?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-27T20:57:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "6a844b66d627",
+   "title": "Game on! Test runs start tomorrow on new Talanta rail line ahead of Bayern-Ajax",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGF4b2VCT3VnX3FGcFBCUURrM0NldEgyem54R0hhRTBtTDhKaVhaQjd6QXJIUlUzYUlEc2N0NVJZUW5zX2RnQ0RobUdEWnJzcFNGUTZfUUo2NmE2LVpfaC1lbjZCcEozbjdjdnkxdTFMWXFHNnVBNUtYZ3k1OGNSbzBzSnNaQ04yUzJvSDlPMUhFVVdHRndCS2hkaUFobzRLZFBZZDVDZw?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-27T20:01:06Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "c549159528fc",
+   "title": "Kenya Railways sets Talanta match train fares and booking date",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xOWVHSFZBRkplMVUwZ1RzeWwzTjRTNDR5bUpmXzc0TEp5SlBWOW92eXpiaVdDZ1FKRGhVSmoxNEpfclh1SjNKdkhOcElJUFkyUmZuM0N5R3EycWtYaVJoNFU5RXlSMWxYZ0FNakd1bzc3eDhh?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-27T08:07:55Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
    "id": "f5c9c5a89042",
    "title": "Hanifa kicks off youth voter registration push in Kibra, Mathare, Mukuru and Korogocho",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTNzMFpEMjR1TkRaNHpLZThjMi1yT3Y1eXFBSHdzb2FSREJ3ZENLd3pPTDJvLTRCSEV1bFpBa3dmd2o2a1hDSUlLdTA2eHgtMWtEaW4zdlZHa0h3dUtXYVlZeFUtTXpfOXlRaE14ZXpFaV85WmZIX3Q3VVBuNkZBU19JYXExSEtIRm9VS2JYckRHNjd2WTBobXJQUnkxNERBYmZ5d3A0alcyUlhCWVVYUi00ZkN1YnVCZ004ZkNveS03M25ibGpj?oc=5",
@@ -72,6 +144,18 @@
    "summary": "",
    "category": "Community & Development",
    "first_seen": "2026-12-26T10:17:37Z"
+  },
+  {
+   "id": "8abcd10cc750",
+   "title": "Kenya Railways sets Sh50 one-way fare for Bayern-Ajax match",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLS25nNnRoRGotTVhDSXhET2hnTGhQbF8wMkdNU1Y1STBZUDJGSVlxZkVuVzJZRjE3OWZJTmdXWkZzcVFpRWVmdnJuSk1CdzFoSWZtY3JpVENUcUl1bVBDRzljdENJYm9iMjdsNm5B?oc=5",
+   "source": "5050 Markets",
+   "via": "Google News",
+   "published": "2026-12-26T07:47:19Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-28T11:51:20Z"
   },
   {
    "id": "7196836bbfc1",
@@ -159,6 +243,30 @@
    "first_seen": "2026-12-26T17:44:51Z"
   },
   {
+   "id": "14db2e947d34",
+   "title": "C2 Schools In Nairobi And Kiambu Available For Grade 10 Selection In 2026",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEtOY2U4V0JjcHdaY05zWTJwZHUxRTRyLVpMZ3dIOUFCU3hrbXNfSDlJa0g4c1pSMXJoWk1VT0F4bmNfY0tqSm1VQmZrbk1nWXUzM1l5dXVDOXd0TUVTeUlQTjYzeHlQMUd5YU81TGRyZ2I1QVUxdEVqXzl5aVhKVEk4aWRyaFh2djNHV1V1MUpkaVZpZDdFVFJvTmxVTWptZ0JnM2piRmxYZXJPNFE?oc=5",
+   "source": "The Kenya Times",
+   "via": "Google News",
+   "published": "2026-12-24T13:59:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Education",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "2f474e1b9524",
+   "title": "The top photos of the day by AP's photojournalists",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEljeFZGWVZzZTE3RnlRWFlCakd6QXlvMEY1VHNrR2hKUUEwdTZ2NXZfbUdQN1I4YkVId1VFSFhwTzV4Z1lUdUZNMkFEX2FFYWZRaG5VNEp3akhVRnk2ZmM4YWhWV25LOXlUTU1DMzdWVFcwcnJON2tPZ0ttWVlBTWNpWi1LYmw0WmhyektaZTVvLUFNaWJzN2QwcjE?oc=5",
+   "source": "Midland Reporter-Telegram",
+   "via": "Google News",
+   "published": "2026-12-24T08:19:46Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
    "id": "41bdf9e792ce",
    "title": "Ballet dancers from informal settlements perform during ballet show in Kibera slum in Nairobi, Kenya",
    "url": "https://english.news.cn/20261224/a2fd367627c44f6b9e6496f7e50ec929/c.html",
@@ -195,6 +303,18 @@
    "first_seen": "2026-12-24T01:33:26Z"
   },
   {
+   "id": "1092801569dc",
+   "title": "Senior Principal Kadhi Muktar Billow Salat tenders resignation to vie for Lafey MP seat",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPODR2SGE4aEdhRWpuSG5ZeVQ1S1V2YmJFQVBKSmtEbVducWlVRXZLcTBJYVNRUV8yQ2M2VVk2ZnloY2NUeTI2OXpvdWpKRndtWktlbFI3MEFBbm84bXkyT1l4MHgwOXJ4U0RzWnoyczFfM0hUSzFZcUVja1NkT0ZKTG4zcmNhN0UyTnpETVhlNmRReXhfVGhhcGlIcTZtZFN5X3BRbHVfbDRsUjA3MlpndUEzV3dlSmRIeFFSSG92bkV4c1BrMEtobWhzVlJ1MlVhbUpn?oc=5",
+   "source": "Pulse Kenya",
+   "via": "Google News",
+   "published": "2026-12-23T12:11:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Politics & Governance",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
    "id": "ff566918aa6c",
    "title": "Young ballet dancers celebrate Christmas in Nairobi, in photos",
    "url": "https://www.daytondailynews.com/nation-world/young-ballet-dancers-celebrate-christmas-in-nairobi-in-photos/article_6e72776f-91d6-5d02-942e-dee345f27758.html",
@@ -219,6 +339,18 @@
    "first_seen": "2026-12-23T19:08:02Z"
   },
   {
+   "id": "dba13ba57deb",
+   "title": "Babu Owino Sparks Laughter in Court After Requesting Magistrate Release 21 Rolls of Bhang to Accused",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdkkwWnB3RW1ObllhS1B1anNXeEJrOW1Od3NIMC1rVW5ZcFZGeXJkQ1BDeEZFLS1BUkYwTWtXa3ZfWW81Sm9SdnFydHEtTDlpN25LdTBuWFAtaGJYWkJwMUFFemJ4dTU0ZDVCUlFxcjg0UFFmVnE2VUZ2dUdvMEU0aXN5MEtDeWJoWVFZang3RWNlaWs?oc=5",
+   "source": "Pulse Kenya",
+   "via": "Google News",
+   "published": "2026-12-23T09:06:09Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
    "id": "a80c85e89cd0",
    "title": "Kibera Black Stars head coach on Jesse Were's effect in the dressing room",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVdFai12VTlRMHpkVnRNTmVqZ2RGRjRocVdacE52WEh2d0xKaDgtb1BoQ3BranFaRUV1VmdpOEdMNFotVmtoWmVTWnVtT2Y2TGdKSldQbm8yaXRyNFBhcERxQVpIRGp5VTRTVzVhaTJ4eGp0eE5LWW9FdWdyVXFYclVXREVxMDhuY1lpTVktSmJZaTNXTmVQVWo5UTY4VWNmLVJDbVp6eWVFdVRuSVpQbFkyNjZtZ2Jjc3p5Wkg2OEo?oc=5",
@@ -229,6 +361,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-23T10:25:11Z"
+  },
+  {
+   "id": "e950f2371008",
+   "title": "Winter solstice at Stonehenge and Mount Semeru erupts: photos of the day – Tuesday",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMTVNaDU2dWY3SUE0YjAwaGhLNDNQNFc5VzE4a1ZRUlZTV0JhLU5wMmpSRTA2OTNLeGtWNkFmeFd2U3lRRVZxdVROZmczbEZocnNsNGhQWW5BaHhyUTgteUJoNEQybGNma25wVWJCOE9BRURZU1h4RTVUMjlmVTh2TGRWUjNTNGVrcS1fUUFhQXJLc2hTYS05QlFkbkU1OURIQVdfN1Rhb0NFOTYwYTNmYWVycTlpQUdZRUs2alBKOUJuSG8?oc=5",
+   "source": "The Guardian",
+   "via": "Google News",
+   "published": "2026-12-22T22:31:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-28T11:51:20Z"
   },
   {
    "id": "e1b81e67425c",

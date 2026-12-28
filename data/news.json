@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T11:51:20Z",
- "new_in_last_run": 12,
+ "generated_at": "2026-12-28T22:41:15Z",
+ "new_in_last_run": 7,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 22
+   "found": 29
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 22
+   "found": 29
   },
   {
    "name": "Bing News",
@@ -45,9 +45,8 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
@@ -62,6 +61,66 @@
  ],
  "items": [
   {
+   "id": "cddd693383e2",
+   "title": "Afribit Kibera Pays Workers in Bitcoin as Local Merchants Accept It",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtOXdYd1JNeXFMbEVXNE5KbXplMm1saVNPODlIUFh4aVZvUDR5Tm45M0tEQjRKRmUxQ01ucGt5YzdZbUljZ3FsSUotaFlUQkN0RXpId3VraGFiaGc?oc=5",
+   "source": "TOKENPOST",
+   "via": "Google News",
+   "published": "2026-12-28T17:00:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "9f9fb9afcfee",
+   "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV01PYXhiSFdKdzVqTzFmTHRtQmFUWmlPVTZ4aGZIMWRLejVwb2ZWVm9aQy00WmhNUzhSeEZRbk1ZdGZCOXh5am1PaDgyR2ZsczVzUWt1emI1ekVKaGZwRm5nb2ltX3RXZUtWelVVVWxDQkxfeGxQRDZuT3hCenlXRnYyN2pDeFowQkFoU3VJeDVzN3V1WmpyWk1xZDdSZVItUVdzQ0tUNUh3U3gyTndBejZDVmVkMmtiSFgzU0F4MV80R3RoNEFFVExOUkFMR24xQUlab3V3TQ?oc=5",
+   "source": "Bitcoin Magazine",
+   "via": "Google News",
+   "published": "2026-12-28T16:57:19Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Business & Jobs",
+   "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "6168011c9107",
+   "title": "Citizen TV's Hassan Mugambi and Wife Mwanaidy Shishi Announce Pregnancy, Share Photos",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzlVN0puZHUteXUwNENxZ0ZJQmQ1UGhoVjUxVU1yU015UkYzOE9iZ3VydndQeWlJQlBBOU43VVZWZHZlcGRJODRxLUhVZFZxQ2EzcTB3UFg0enlDc1VpRV83a25kenNuRTM2NF9rY3BDb1ZrbUtnR0h6c2ptZ1FhQnhRZXFnNkpOUlFPSU91Q1UtaFZJYmRDdjZDYmhlWU9yN1FST3JaYjNRLXVsSEo1aHFQRE0tcnVQQW9RYXlIaGpENU1JZ0RkM3hsaGxselg0a1E?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-28T13:05:42Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "004351cfb3bc",
+   "title": "Diaspora Community Brings Food and Sanitary Towels to Kibera Families on Christmas Day",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjdPOUVYQ1BXZFY4MFlKSldYOGVmaml4TThhM2xpMTM2WUZMRGhNY0dFd3RheWRjU0cxYkhidDJ3ZUcwUm5scE5iX29lNEtBZ3BEbzR2cEcwdWVNbHV0Q1FGbVNmMGM2WkVmUzZPcFV0a3VoaHItZG0wWFhIYi1fR29MM05WSDFLY05SRTQ5c21EOXBSNWtjUzZwczRBay03ZzJxUm1vZVJxcElCaDZOUDhPcDZYSkFWU2E4cE1n?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-28T12:47:44Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "b0eaa946ffeb",
+   "title": "Francis Ocholla set to take over as Kibera Soccer head coach",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTlNVVVPY2dtQUVQVXpaRzRMMnlHbzUxczlhX0NyOUZqeHV6b3piZXNpX3FyZGdJRjNPcEtWdDlfVEtJTnNaeEVXc0hlSHcyRnYyMEh0RGpPaFZTaG5veGpYMTVjNUd2RE5qTGlkSFI4STRLSDd1enZrV19WendVeDhQVHRONWVCSVc0UFR5X1hUZTZzczZGQTZhMUhGWmQ0TWc?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-28T12:21:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Sports",
+   "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
    "id": "f41925b0f40c",
    "title": "Diaspora community brings Christmas cheer to vulnerable families and children in Kibera",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWEdIdTBDWGdvMzV2OXp0Y3lUYkppemV0YjJVRDVEV1duZnRuSnZSQ0dsNnNzUWtfbHltYUloRGhxN3Iyem12U0h3UnhnNTQxd0I0SVFkUUVSdGhNS3JaLXVkWkJmdEZXWmxuTTJvb3VtZEtwX1VwTVM0NGFRQTU3N29xdHNtdnlBeGFydDNDdWEzYmo2S05PSGotek02WFFsQjlWWU1WLVlwNDZSMHpydExsUWp0QnNQcFBuVWFCdzRlS0ZGTHdNNDRmbw?oc=5",
@@ -74,14 +133,26 @@
    "first_seen": "2026-12-28T11:51:20Z"
   },
   {
-   "id": "35124ba8c569",
+   "id": "89e12c57deea",
+   "title": "Alonso hails Joao Pedro as one of world's best strikers",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVFnRU1ZRHRtRE1YYUIxN2g3UkVSWnlGZ1ZndV9WWnM3OEw1T05LTkU3b1Facjh6SEpTc250cF9Tc18xaTladzI4TmF3eFVrdEZRUzV5SW5WaTkwbFY5VkIxMWxzQlVVMW1oZnVoRm9xZ0dHVnZCZzZWWk8zNVNIWENJVkllYnBBVGM2MTduTU5ZNncyZFV2STl3?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-28T06:21:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "9e7bcb2dd484",
    "title": "Kenya Railways Announces Fares for Kisumu Safari Train Ahead of New Year 2027",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdGhtQUJSdWFuMHRsUS1zSkU5SU1yeGVzNUhzVmxQTmNObDlsNHhkb29JbE9OWFhZeEU1UzV4b0RPeUc0Vzc2TTBEOF9JNVl5SGtwczNZc3lScG1UaEZkZ0Q4TEllUVd2VjlPdXhCNXFldnNlaXhyVXQ4Q2RZU2I2cU9uTGtpYkdMRjNLTU8wMEVWT2JOdThWTk12Q1d1R05IcUw5QnEtejdqUTQ4ZllNMTlMNG5MWnZR?oc=5",
+   "url": "https://www.msn.com/en-xl/africa/kenya/kenya-railways-announces-fares-for-kisumu-safari-train-ahead-of-new-year-2027/ar-AA2krORo",
    "source": "Tuko News",
    "via": "Google News",
    "published": "2026-12-28T04:22:33Z",
    "date_estimated": false,
-   "summary": "",
+   "summary": "Kisumu Safari train runs from Kibera to Kisumu, economy KSh 900, first class KSh 2,400, across eight trips. Tickets are available at Nairobi and Kibera stations.",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-28T11:51:20Z"
   },
@@ -96,6 +167,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "ae71dee3e1c7",
+   "title": "SpaceX Donates Shares to Millions of Children's Trump Accounts: How Citizen and Non-Citizen Families Qualify",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjJWYVhFTWw2Z2stb195Mi0yT3pqME9DYTl5WF9IdEhaMVVRYVhSbTUxS0ZPMk5pVXRCa1lLOUNFS2g2NXJXaW00bGNETXBmYXY0U2RLR0JzbjY1ZnpONTR1clAzMGtybjYwUjB4bGhxbXg4UTRxTFJzdEtTb0lNeTAzLXg0RXhZQjA4U3c2c1NoMElaNXBPTG1ZSExOZnFpWXVZNlpLTDFaSFR4aTFZaVUweXJyLXk1OE5Oeg?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-28T01:44:26Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-28T22:41:15Z"
   },
   {
    "id": "fbd6beabd9c8",

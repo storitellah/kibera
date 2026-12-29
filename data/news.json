@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-29T07:22:38Z",
- "new_in_last_run": 4,
+ "generated_at": "2026-12-29T17:23:33Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 26
+   "found": 28
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 26
+   "found": 28
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "name": "GDELT",
@@ -59,6 +59,18 @@
   }
  ],
  "items": [
+  {
+   "id": "fe455c9179e2",
+   "title": "Afribit Kibera says decade-built community trus...",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZi1faUk3NFdnZjVWd0dWbmdBbWlZbXB4X2ZQQlJIaXlXNkNMOXhzNFZUUGNhQTYwd2N1X05KbGdnWEFHVk02WnNZM290RmNzRExIc2VIbWtzeFZzYUR1Q28tc1plUGp4ZEVuV1g1THFYdDJWSmFSX25Ydm9yenBySA?oc=5",
+   "source": "Pluang",
+   "via": "Google News",
+   "published": "2026-12-28T20:34:08Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Community & Development",
+   "first_seen": "2026-12-29T17:23:33Z"
+  },
   {
    "id": "cddd693383e2",
    "title": "Afribit Kibera Pays Workers in Bitcoin as Local Merchants Accept It",

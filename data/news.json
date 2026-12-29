@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T22:41:15Z",
- "new_in_last_run": 7,
+ "generated_at": "2026-12-29T07:22:38Z",
+ "new_in_last_run": 4,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 29
+   "found": 26
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 29
+   "found": 26
   },
   {
    "name": "Bing News",
@@ -19,9 +19,8 @@
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 4
   },
   {
    "name": "Capital FM",
@@ -95,6 +94,18 @@
    "summary": "",
    "category": "Health",
    "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "e37746a9612c",
+   "title": "Hassan Mugambi and Wife Mwanaidy Shishi Announce Pregnancy, Share Photos",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTBWTmJFYVdLSWhyVDd6NDVZTzlBaVRvMVp2Vzc2Q2RTLXF4dG9Nbmt2dXgtQTFaWmdzbFdCMzctRlJ0cnc0X3BGdFJnNWFtaVZPTElsUk43emM5SlZ6OGZOMkNVRUhQaVRxUzBtTnkwTWtJdGlibklnVkxLVGpaNUhBM3Z0ZjhBSU9CTzAtbW53RXBKUDllU1ZyZlhRWU43aTVZWlhVTk9jWEhLNzlfbDVYZkpYMGs5Qng5QWhzZk9zdw?oc=5",
+   "source": "Tuko News",
+   "via": "Google News",
+   "published": "2026-12-28T13:05:42Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-12-29T07:22:38Z"
   },
   {
    "id": "004351cfb3bc",
@@ -181,6 +192,19 @@
    "first_seen": "2026-12-28T22:41:15Z"
   },
   {
+   "id": "418d85e23661",
+   "title": "Key happenings that shaped Kenya education sector in 2026",
+   "url": "https://www.the-star.co.ke/news/2026-12-27-key-happenings-that-shaped-kenyas-education-sector-in-2026",
+   "source": "the-star.co.ke",
+   "via": "GDELT",
+   "published": "2026-12-27T21:15:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Education",
+   "language": "English",
+   "first_seen": "2026-12-29T07:22:38Z"
+  },
+  {
    "id": "fbd6beabd9c8",
    "title": "Latifa murder case puts Kenya’s femicide law gap in focus",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FaWZnOUFaamNUVEZhVlNxTW90OWNkZU1WWEk3dnhCeDJqX2xwZWJHd2tlZF9uZGdjTE1QdTFtN1hpcGdfSXp3MkotR1FUY3N4UlpKZXVtdTJjU1RiZGNDZC1ZcjJHMmYyaWE5eThuVQ?oc=5",
@@ -203,6 +227,32 @@
    "summary": "",
    "category": "Arts & Culture",
    "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "7c9327e2fd72",
+   "title": "China increasingly attractive to young Africans seeking study , career opportunities",
+   "url": "https://sundayworld.co.za/big-reads/china-increasingly-attractive-to-young-africans-seeking-study-career-opportunities/",
+   "source": "sundayworld.co.za",
+   "via": "GDELT",
+   "published": "2026-12-27T18:45:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "language": "English",
+   "first_seen": "2026-12-29T07:22:38Z"
+  },
+  {
+   "id": "f939349e79ae",
+   "title": "Xinhua Headlines : China increasingly attractive to young Africans seeking study , career opportunities",
+   "url": "http://www.sierraleonetimes.com/news/279527594/xinhua-headlines-china-increasingly-attractive-to-young-africans-seeking-study-career-opportunities",
+   "source": "sierraleonetimes.com",
+   "via": "GDELT",
+   "published": "2026-12-27T10:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "language": "English",
+   "first_seen": "2026-12-29T07:22:38Z"
   },
   {
    "id": "c549159528fc",

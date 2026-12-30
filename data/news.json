@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-30T17:08:30Z",
- "new_in_last_run": 8,
+ "generated_at": "2026-12-30T23:45:27Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 29
+   "found": 30
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 29
+   "found": 30
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 4
   },
   {
    "name": "Capital FM",
@@ -50,9 +49,8 @@
   },
   {
    "name": "KBC",
-   "ok": false,
-   "found": 0,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Ghetto Radio",
@@ -61,6 +59,30 @@
   }
  ],
  "items": [
+  {
+   "id": "92df455bc131",
+   "title": "Strathmore Uni. Simba Apparel",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3dTSU14b0I0TGRBZERaT1J6blhGRU5Ddmk5aWllWFZWVW9nQWJZUVNLYTVFcnU5S2paVk9CWXF0S1BQX09HRDVHcFRHQUFLSVJfZ0NFSTRFRWpEVy1leHZCX0RiX0ZDV29HUTEzSEU4TV80TTNOeWkyb3VLZGZ3UG92UFZna0diMHQ3Z2tUTnRxOTVQUHI4Xw?oc=5",
+   "source": "Football Kenya Federation",
+   "via": "Google News",
+   "published": "2026-12-30T18:12:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T23:45:27Z"
+  },
+  {
+   "id": "28d148a943b5",
+   "title": "15 minutes by rail, hours by road: Fans’ travel choices for Bayern-Ajax",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdTdCVEJQSGlmYkd0cTBzdmRHcy13Skpfb1RQaXhBdVQ0YnJuRWwxMXRyOS1JdEoyTUZmUi1LbklKZV9YczU2WDFzY3g4YUdZN3hjNUdUTlpTRVl5NXZWaEdxdDNGTGN2NGFuYWtCOENDY2tiZDVxcVpYa1Q1R3l3UUZWRU5TLVh1MEZ0X2JmcEpEUTBLa0NLNURZb3BsMTBaSklXUV9KdGNUWDZ1SjQtRjJnQ2dtaU5jakxzcGV3?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2026-12-30T08:00:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-30T23:45:27Z"
+  },
   {
    "id": "fe455c9179e2",
    "title": "Afribit Kibera says decade-built community trus...",
@@ -375,6 +397,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "9c786a21f3d0",
+   "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world: photos",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdjl4eUhaWHBuRjVKSWk0QlJDOU5MdTBOTUVFVXllei1QSFpWSk52dmRfOC1ZWVRLT0V2bnRvWmpKRmx2cHpoX1NwQUdHMkxrU0diUS1oMm9VYkQ0UVZmQnRueUZTOHJWV3VMbm1mZkk3ZXU1RWJvMGI3QU1NTWpxWDFGNXdHWl9JODF5UFNsR0oyNDJLUDdSdzJiVHFCblJRdDBaSUgzcFVrV2k1aXRUMEY4Z3RlNFl5UzRSNUlBZUdHUjRaTDRQNG9FV2FuNld2clQ1MzE5ZGFDUUtx?oc=5",
+   "source": "New York Post",
+   "via": "Google News",
+   "published": "2026-12-25T16:08:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T23:45:27Z"
   },
   {
    "id": "bfa025dd0edc",

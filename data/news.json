@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:46:43Z",
+ "generated_at": "2026-12-30T06:48:23Z",
  "new_in_last_run": 0,
  "sources": [
   {
@@ -19,9 +19,8 @@
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 4
   },
   {
    "name": "Capital FM",

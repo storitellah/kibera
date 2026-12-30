@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-30T06:48:23Z",
- "new_in_last_run": 0,
+ "generated_at": "2026-12-30T17:08:30Z",
+ "new_in_last_run": 8,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 24
+   "found": 29
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 24
+   "found": 29
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 4
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -49,8 +50,9 @@
   },
   {
    "name": "KBC",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "name": "Ghetto Radio",
@@ -70,6 +72,18 @@
    "summary": "",
    "category": "Community & Development",
    "first_seen": "2026-12-29T17:23:33Z"
+  },
+  {
+   "id": "233caac2b56c",
+   "title": "OpenAI plans to drive revenue growth in 2027 through sales of its own AI chips and other businesses",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHdwRzVWZzRDTkp4MVNoWWIwenhmczRiQWUyNWNrYy1DbHJaNDFOOXpCRkYtNkthczEzdHF3dk13cGZCbnVlenl5YWdJRWZHTmEyMVRNWTZRbkpYUXFFT3dldWlKWVpaeUpXOThPa3JMcEdFUXg2bEJoMkRKcVVCUTFpX2ZlZW5oTElLaUZZOGxFbzZhcmxXSXlHNDlCWkJFQzhlcXQ4R2NxVDRkUFFySi1yQkxCX1RIUzlmWkt5TlBkb3NndHkyRS01UDN3VEE1Z09iZmdadDlqOGFhNG1zNEozcndjUHVySkRRZWFB?oc=5",
+   "source": "WEEX",
+   "via": "Google News",
+   "published": "2026-12-28T17:55:28Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Business & Jobs",
+   "first_seen": "2026-12-30T17:08:30Z"
   },
   {
    "id": "cddd693383e2",
@@ -94,6 +108,18 @@
    "summary": "",
    "category": "Business & Jobs",
    "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "6ab56698314c",
+   "title": "Deaths in U.S. Immigration Custody Reach Record High in 2026",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDNIeWlqQlJQS2xQeTMwWlhaSnBQUC1zWnhDZVlFZWdyaExrXzhhU0NwZUVpbGwzN0tfbkxKRFVURXE1bUlDaXpxa1FESXVtQnhwa2I0QVRFUHFiN0xnamRmNTNpOUh6OWlTU0xrWV82TXJuS2p6QXJKUE1oSkk0NmlnOGxJNWJHeE8xbkhNRWJwUzlGYnlITlFuVmc5Zw?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-28T16:37:36Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T17:08:30Z"
   },
   {
    "id": "6168011c9107",
@@ -142,6 +168,18 @@
    "summary": "",
    "category": "Sports",
    "first_seen": "2026-12-28T22:41:15Z"
+  },
+  {
+   "id": "f89b40f2f4e0",
+   "title": "NTSA Sets December 31 Deadline for Motorists to Collect Logbooks or Pay Ksh2,550",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFBPVHlnZVZfNTBvZU4yRmYzZHNXX0VxTWxGTTZzb1A5ZUp3UkNSZmd6YTUxYjVBY3dLOEd1alNnTFdCVUV3RE9KRWpPLXlBYzZTM2ZIMlRzc3E0MFpYOWV0X2dSZXJlc2FTVWJtSWhUeVpfMWtTckUwZDBpRmV4NUcxTkhYX1F5Y05vckgzWlBQVWE1TTlvcS1ia0RneV9IVUotNXlFVDBsdTJ0VnAxZG1Ta2JDRHg5UUE?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-28T11:34:17Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T17:08:30Z"
   },
   {
    "id": "f41925b0f40c",
@@ -254,6 +292,18 @@
    "first_seen": "2026-12-29T07:22:38Z"
   },
   {
+   "id": "bf3ebd2f1fa6",
+   "title": "Mombasa derby ends all square as Coast Stima, Rangers share the spoils",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmVmUHVJUGRyZ0ljV3Q3M3BKYnpjaGhkYk1IaWhyNzZkNGJlejJsS0VneEFfMGtKV3l3OG91eE1IejV3M3pqVTQtRkJ0R1hWVHFJWFJEenUwc3VMdk9oSDk3bjh6V01HS1ZQY1Zpcl9LelZTRk1YREtxaU1xTnpuZWdHTDcydTVlc1pzMVN3cElrOEdWeU9fckhDWC05UQ?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-27T15:12:13Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T17:08:30Z"
+  },
+  {
    "id": "f939349e79ae",
    "title": "Xinhua Headlines : China increasingly attractive to young Africans seeking study , career opportunities",
    "url": "http://www.sierraleonetimes.com/news/279527594/xinhua-headlines-china-increasingly-attractive-to-young-africans-seeking-study-career-opportunities",
@@ -279,6 +329,30 @@
    "first_seen": "2026-12-28T11:51:20Z"
   },
   {
+   "id": "3eb16c19cd65",
+   "title": "Why shared toilets in slums may pose serious health risk",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNW1PcEZQV3ctZkJ5X2M4c1pnakhaWnRmSDloWEppckc3M20wTVh4bjZUc0diT3lxMkx6RkkxcEliT2c5YVRMRFBFejYtb2ZtUEZkTlhzbW1GYjlGQkJydGdNWndtcTgzaDdaTXp2N281UmU5c0hMRDVtNDl5Y3FkQll3X0xyeFZ1MHhBWnlpU1dRREZxWWN1WlJia0lEbllVWnFLSEN6aw?oc=5",
+   "source": "www.the-star.co.ke",
+   "via": "Google News",
+   "published": "2026-12-26T17:20:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Health",
+   "first_seen": "2026-12-30T17:08:30Z"
+  },
+  {
+   "id": "96ef4caa3abf",
+   "title": "USCIS Releases Fee Waiver Form for Immigrants Unable to Pay Filing Costs",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnRXaWdhRE9OTm55SzVsSkZPazMzRXN2Z3R2dERXT0U2dUh1RzdnaDBrOGN0TEhldkVIYVd2YS1PTDBIZ1VDVUlqS1NkdklKOFp2c0ZoUWttQWlFeHdQdHo0U2dpWGJvbVk0blo3RW1rMlVqVzUwcmtwQlliMDFuZU0zV2lMU2JtRmNLNXpfVC1tOFUxcmZiLXprZ2ZIQXlfM1Rzbm5vWVpscmFTWUgxeg?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-26T16:25:11Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T17:08:30Z"
+  },
+  {
    "id": "f5c9c5a89042",
    "title": "Hanifa kicks off youth voter registration push in Kibra, Mathare, Mukuru and Korogocho",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTNzMFpEMjR1TkRaNHpLZThjMi1yT3Y1eXFBSHdzb2FSREJ3ZENLd3pPTDJvLTRCSEV1bFpBa3dmd2o2a1hDSUlLdTA2eHgtMWtEaW4zdlZHa0h3dUtXYVlZeFUtTXpfOXlRaE14ZXpFaV85WmZIX3Q3VVBuNkZBU19JYXExSEtIRm9VS2JYckRHNjd2WTBobXJQUnkxNERBYmZ5d3A0alcyUlhCWVVYUi00ZkN1YnVCZ004ZkNveS03M25ibGpj?oc=5",
@@ -301,6 +375,18 @@
    "summary": "",
    "category": "Infrastructure & Transport",
    "first_seen": "2026-12-28T11:51:20Z"
+  },
+  {
+   "id": "bfa025dd0edc",
+   "title": "Year-in-Review: The unthinkable fall of Vihiga Queens",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPakw0XzBLV1FDbWEzRHVZWFcwQUs4N0t5NG9KazNFb0VtMThfdnBOMnQ4SHZ5RkZLU2tDdS1wNTNsMEtPMHYtX0Y3anpXWlZ4NXB5MWpXVVpYZjNQZEN1VkNBLVhkSHJqeXV4RDUwLW90Q0dOLXpxTVFZNGdUaTUwalY4RjRBMmxkUy02Y1M5ZGlqTUN0QU5V?oc=5",
+   "source": "Citizen Digital",
+   "via": "Google News",
+   "published": "2026-12-25T11:01:16Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2026-12-30T17:08:30Z"
   },
   {
    "id": "7196836bbfc1",
@@ -386,6 +472,18 @@
    "summary": "",
    "category": "General",
    "first_seen": "2026-12-26T17:44:51Z"
+  },
+  {
+   "id": "7a4f5d83976a",
+   "title": "Nakuru Family Buries Banana Stalk After Son Is Killed in Russia-Ukraine War",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0I1QVRYbTBFOUg2dE5YYlh1ZVBpRmhZNEhVUjB5aTh2cEFIZTEtTnJYOERkQ1VFd3NGeU1Ca0hPNzZQSEZuU2xtVFlsLURMaDM4Q2xlUEZvZER0WENkZHJpWkJSTHRLSXR4dnZqWFU1TGx5cG5pcm1yNEQ2YnNnbk1lS1JoeG1iUUZsNTZJTDBnOFVJcTJMUjBPNjBWeXpmVkUyTDlqWWZ1T3ZGXzBCN29wTS0?oc=5",
+   "source": "Mwakilishi.com",
+   "via": "Google News",
+   "published": "2026-12-24T15:32:18Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Crime & Security",
+   "first_seen": "2026-12-30T17:08:30Z"
   },
   {
    "id": "14db2e947d34",

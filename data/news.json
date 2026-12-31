@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-31T17:20:28Z",
- "new_in_last_run": 1,
+ "generated_at": "2026-12-31T23:43:17Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 26
+   "found": 24
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 26
+   "found": 24
   },
   {
    "name": "Bing News",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "name": "GDELT",
    "ok": true,
-   "found": 4
+   "found": 5
   },
   {
    "name": "Capital FM",
@@ -44,24 +44,46 @@
   },
   {
    "name": "Nation",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "KBC",
-   "ok": false,
-   "found": 0,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "found": 0
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
+  {
+   "id": "41e7ead81465",
+   "title": "Seven Kenyan Creators Who Dominated Kenya Pop Culture in 2026",
+   "url": "https://kenya-today.com/report-seven-kenyan-creators-who-dominated-kenyas-pop-culture-in-2026-49832/",
+   "source": "kenya-today.com",
+   "via": "GDELT",
+   "published": "2026-12-31T19:45:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "language": "English",
+   "first_seen": "2026-12-31T23:43:17Z"
+  },
+  {
+   "id": "c4e0e730f817",
+   "title": "Kenya Railways finishes 13km Talanta line ahead of Bayern Munich match",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakZUR0ltNGwySjJQZENJZDlDZ1Vhb2NwVmdHU0tTc0d1X2NsTXNfZk05Z2NtOGwtRlBJeUtnTFhCRjR3RGQtZ3phTHduZ0NicnJjT3JWcjZfOG13b25CWmJUTjhzWlR0Y1BVYUExVnNKOGpGUEV1S1hmazBhNkpqeElDTlFxcHRpUXpQRzlSVWpfaWFDUmxpMi1aLTZaQW1pRnJEYlFhTTZrZDVjb0h1S0ctU0l2THFtR09wVg?oc=5",
+   "source": "Mjengo Hub",
+   "via": "Google News",
+   "published": "2026-12-31T19:16:23Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2026-12-31T23:43:17Z"
+  },
   {
    "id": "56470adb64a6",
    "title": "Home boyz – HOME BOYZ KUBONDA 2026",

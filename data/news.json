@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T07:13:10Z",
- "new_in_last_run": 0,
+ "generated_at": "2027-01-01T17:35:55Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 5
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -59,6 +60,42 @@
   }
  ],
  "items": [
+  {
+   "id": "71bb6bdec679",
+   "title": "From Kibera slums to a prison in Turkey!! BRIDGET ACHIENG’s story before she started selling Kenyan LADIES to men in Istanbul (VIDEO)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa05ZME9nQ1BZRVNYSWFsdkJ6WjRjV052Nzg5Vk9fUHNKX2tXUG1xeWRLLTBtbG82NnJ1cXdlWjNXYkRtYW9xNWM0SFl4Um5aaUxkQjFhNDEyZHEtc1N1TXJDY1hUUzY1Y2J6Ml84SDBucTRwWFZhc1o5ckNzUnBrZWpacnE?oc=5",
+   "source": "DAILY POST",
+   "via": "Google News",
+   "published": "2027-01-01T15:23:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2027-01-01T17:35:55Z"
+  },
+  {
+   "id": "b4820cf9d5ab",
+   "title": "Exceptional El Niño Set to Peak in January as East Africa Faces Heightened Flood Risk",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZS1kSGplNjVieHpsTzV0ZjdVVDlBMTdISG56cTBKMWJTNUVvYzJlYTFsbDhfdGh3alhBMUxRNGRneTdWQk5GQVV0NmRUWjBoc2N2a0J6MVRlUlFBTmdYTDhOQncyM09xZjdSMlk3UThSOVJzZFhFX1ZweS11MTFEWEZLVDcwRlJuUzY3VEVFUDVZOHBYbFI2RmRzckhyck5oeGhnTFpUbWlGekduWWJJOTZhRkpmUlBjQzh2SVJiQVYyWVV1YTR1SA?oc=5",
+   "source": "Garowe Online",
+   "via": "Google News",
+   "published": "2027-01-01T13:37:31Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Fire & Emergencies",
+   "first_seen": "2027-01-01T17:35:55Z"
+  },
+  {
+   "id": "9a54b3a4dba4",
+   "title": "A mother’s sacrifice can change a child’s future. The Last Bell of Kibera an emotional story of hope, courage and love. ‎#TheLastBellOfKibera #AfricanFilm #EmotionalStory #MotherLove #ShortFilm",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPdldnUWw5SEFrcW5hblpmcVhfS1FoV05lWnhPUmtyT3hFRDR5TTJPRG5jNWlOaklQZlA0bGZUdkNCWGUwaEh3TW9BRVdhdEMyYUp2Q0Q0eVVkVWtjNkVrRVBCblBKTzA1M0NzZ3pUM25CZXBaLW9QZE5FMjRNenRfMmxjR1BLUkRRVnB5dUtMVDBmS2Z0aGpZZnN1dk1wa25UOXZvc0FaaUd5RHcyb0tiLVFfcVd3bWFzaDh4UnZocmU4ekFEeW5vbkV3eUNwMFJmT0NJb3JUWldRTHpHS2h1ekNtWEpYNXotRFhad3VUd3B4X3MtVE5jQnhtbVhhOHJNQ2t6NThaUnp0WjJJcDUtX3FnSFVFbDUzTzloQ3ZQbzRDbFRXVEJtZzVEUFJ5ZVRUNUJaX0UyTEJsM1BDT1kySGR1UE9mN3BSLW9NVC1aWjc5WklnV2tmRDBSY0hqOEthZks2Y2RB?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2027-01-01T01:10:46Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2027-01-01T17:35:55Z"
+  },
   {
    "id": "41e7ead81465",
    "title": "Seven Kenyan Creators Who Dominated Kenya Pop Culture in 2026",

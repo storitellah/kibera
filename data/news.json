@@ -1,21 +1,22 @@
 {
- "generated_at": "2027-01-01T17:35:55Z",
- "new_in_last_run": 3,
+ "generated_at": "2027-01-01T23:51:07Z",
+ "new_in_last_run": 1,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 22
+   "found": 21
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 22
+   "found": 21
   },
   {
    "name": "Bing News",
-   "ok": true,
-   "found": 12
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
   },
   {
    "name": "GDELT",
@@ -168,6 +169,18 @@
    "summary": "",
    "category": "Community & Development",
    "first_seen": "2026-12-29T17:23:33Z"
+  },
+  {
+   "id": "9d50f089467d",
+   "title": "A woman washes her clothes as a man works out in a makeshift gym in the sprawling Kibera slum near Nairobi",
+   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQdWdnZm8zZERHQ21ZWDhIUWVzUkY2ZnRwcno4SnZ3NkZCeWEtejltRnJrbWZfMzFOUVNLeGc0UERYSnZ5aDZPREtfSklRWEZ0RUYwNjhGX3UwOTNiaVZwR0IxN3gwbVBjdEVOaFAzZ2ZPM2FLNlpKcGpQckVZYnNXZ1FBc0VCWWE0bTZvdmV2XzdqZjdGTVFkVWI5a3ZlODVBMWtCdGtrbktNUWlRbzBONHJ2bXkzN01IZUxoZWhfU2ZBMmFiemh3eUlrU3J4WTNWN2lyU3pOMTdsRkpmRUxxYTByYmtIVDJKSUxLcDZvbmVVNjNqOUlxeVZmT3BRc3NoSWFpVGNuUS1PbFY2OG93c0NnRG9JM1BpSEhkLUJfZktHMmZnOXhCZEdlT0c0LU5OVFU2TnphbUhWVnZsZ3Z3UWF2eVV6V2xGczNSX1M4LWtPTks0VUl6RWVqcFdKcGdSZ3RUeHNVZDNTS2FieEg0d21MM1BkaGdQTWQ5VjhyZ2Z3ZEZwY0EtWkhVVlk?oc=5",
+   "source": "Reuters Connect",
+   "via": "Google News",
+   "published": "2026-12-28T18:07:40Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2027-01-01T23:51:07Z"
   },
   {
    "id": "233caac2b56c",

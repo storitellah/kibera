@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T23:51:07Z",
- "new_in_last_run": 1,
+ "generated_at": "2027-01-02T06:44:07Z",
+ "new_in_last_run": 3,
  "sources": [
   {
    "name": "Google News",
@@ -14,15 +14,13 @@
   },
   {
    "name": "Bing News",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "found": 10
   },
   {
    "name": "GDELT",
-   "ok": false,
-   "found": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 5
   },
   {
    "name": "Capital FM",
@@ -56,11 +54,49 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "found": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ],
  "items": [
+  {
+   "id": "8167ddb5bd9f",
+   "title": "Five lessons Kenya must carry forward from 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXBfSl82UHVTT0U1ZFBPdzkyYWkzMm8tbWlEU3JKZHFPV0F2YmNrbEhMamJRb2tveHhNX2dtSVdlR1BJTmhINFRqZW44bVRsNDNEck5aeWRFMk5qQ1UwYl9CSnBxT3JOam1zWk1Bb3FMN0Y4T2VLZWRQTG1tV05jRy0wSnU2SXZ2MnprN05zTDA1Rl9DckMwQ2RiWGJZXzVqS0VRNTJYTQ?oc=5",
+   "source": "Daily Nation",
+   "via": "Google News",
+   "published": "2027-01-02T04:49:32Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "first_seen": "2027-01-02T06:44:07Z"
+  },
+  {
+   "id": "28b7392d903f",
+   "title": "'Everyday Africa': Street photography beyond the stereotypes",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVm5id0xBNlJaUjV6dGM5bTBaRWxHNjlJOEo0NDNQMW9QRUstVjFtRnVEWGlFYUFhNEdaNVRTWFcwck53SDFPMGVPYUZReVBmWk5LZnpLWldtOWwtazMxaWRjdnlYVVBycldjd1dSQVpJdm45bDhya3E0N05rWHNqQ0x2dUUwVlFMTFc2dU9oM1RDM0VK?oc=5",
+   "source": "DW.com",
+   "via": "Google News",
+   "published": "2027-01-01T20:34:38Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Arts & Culture",
+   "first_seen": "2027-01-02T06:44:07Z"
+  },
+  {
+   "id": "8a3872e22bcd",
+   "title": "New Year Eve celebrations ring in 2027 around the world . See the photos .",
+   "url": "https://www.wwaytv3.com/new-years-eve-celebrations-ring-in-2027-around-the-world-see-the-photos/",
+   "source": "wwaytv3.com",
+   "via": "GDELT",
+   "published": "2027-01-01T15:45:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "General",
+   "language": "English",
+   "first_seen": "2027-01-02T06:44:07Z"
+  },
   {
    "id": "71bb6bdec679",
    "title": "From Kibera slums to a prison in Turkey!! BRIDGET ACHIENG’s story before she started selling Kenyan LADIES to men in Istanbul (VIDEO)",

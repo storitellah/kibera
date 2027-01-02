@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-02T06:44:07Z",
- "new_in_last_run": 3,
+ "generated_at": "2027-01-02T16:25:43Z",
+ "new_in_last_run": 2,
  "sources": [
   {
    "name": "Google News",
    "ok": true,
-   "found": 21
+   "found": 19
   },
   {
    "name": "Google News (Swahili)",
    "ok": true,
-   "found": 21
+   "found": 19
   },
   {
    "name": "Bing News",
@@ -19,8 +19,9 @@
   },
   {
    "name": "GDELT",
-   "ok": true,
-   "found": 5
+   "ok": false,
+   "found": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Capital FM",
@@ -54,12 +55,23 @@
   },
   {
    "name": "Ghetto Radio",
-   "ok": false,
-   "found": 0,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "ok": true,
+   "found": 0
   }
  ],
  "items": [
+  {
+   "id": "84d32cfb5626",
+   "title": "Clean water for Kenya's Kibera slum",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53aDNTQ1h0c0F0MVR5TWhYNllWaDl3RGNJOC1iSE5CYUNwMVptcTQ5U2NkdU9iaXpXVzNCaDhpLXZacmpDdzJ2bDhGUDJaSHNhVFZlX0dEdG9RNlhpMUVZXzdYUG1MRU1uYjRWVjZCNGRicVVzR01mY05KVQ?oc=5",
+   "source": "DW.com",
+   "via": "Google News",
+   "published": "2027-01-02T08:08:55Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Water & Sanitation",
+   "first_seen": "2027-01-02T16:25:43Z"
+  },
   {
    "id": "8167ddb5bd9f",
    "title": "Five lessons Kenya must carry forward from 2026",
@@ -96,6 +108,18 @@
    "category": "General",
    "language": "English",
    "first_seen": "2027-01-02T06:44:07Z"
+  },
+  {
+   "id": "7b2c5899ee73",
+   "title": "Alitupeleka kwa wanaume Turkey tukauze MECHI….. More LADIES who were scammed by BRIDGET ACHIENG come out (VIDEO)",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3RFUlMwSlVXMlVBd1Z0bUkxMkNEMjVxejhiSkh6bEtWSWs5bWxsN3F6TE0zS1NHdVNzT05aVFFYZjI5WDh1NWxZY0U0N1BMeUl0ZjhNTXhtUzFOY1NrcXgxSVFqeDNXNTdqTndseWxJMVM0ekdOME9mVl9KejFTOVAtdzIzUQ?oc=5",
+   "source": "DAILY POST",
+   "via": "Google News",
+   "published": "2027-01-01T15:37:00Z",
+   "date_estimated": false,
+   "summary": "",
+   "category": "Infrastructure & Transport",
+   "first_seen": "2027-01-02T16:25:43Z"
   },
   {
    "id": "71bb6bdec679",
